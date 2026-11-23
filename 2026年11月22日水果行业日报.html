@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.11.22</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.11.22</b> 星期日</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">11</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">11</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">6</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">5</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">11</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">进口车厘子进入空运集中上市期，南京首批智利桑提娜5公斤装720—800元/箱、同比降100元，丹东草莓和云南蓝莓价格也低于去年同期，业者预计11月底至12月初海运大货到港后继续下行。苹果端，陕甘1500万亩果园年产约2400万吨、占全国近半，全球每2个苹果就有1个中国产。加工端，湖北福滋源百万吨级果蔬深加工项目投产、年产浓缩汁1.5万吨，山东果汁企业加速转向蜜雪冰城、瑞幸等新茶饮供应链。贸易端，深圳口岸前10个月进口APEC经济体水果78.22万吨、货值108.25亿元，天津口岸首次进口韩国甜柿4.4吨；上产季智利车厘子出口56.9万吨、87%销往中国。气象方面，法国埃罗省持续降雨致有机苹果损失逾50%，浙江临海11月22日晨山区0—2℃霜冻、果树需防寒。</div></section>
+
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="南非核果季提前三周开启，空运成本高企、中国李市场成长期机会 shev io 11月22日报道，南非西开普核果季因暖冬提前最多三周开启，但空运成本高、海运最长60天，制约中东销售；李子在2026/27季占南非核果对美出口的90%—95%，美国12.5%关税对各国一致，中国被视为长期新增李子市场，同时面临中国李子竞争和意大利angeleno库存压力。 南非核果产业 shev io" style="--acc:var(--s2)"><a class="n-title" href="https://shev.io/en/news/airfreight-costs-restrict-south-african-stonefruit-middle-east" target="_blank" rel="noopener noreferrer">南非核果季提前三周开启，空运成本高企、中国李市场成长期机会</a><p class="n-sum">Shev IO 11月22日报道，南非西开普核果季因暖冬提前最多三周开启，但空运成本高、海运最长60天，制约中东销售；李子在2026/27季占南非核果对美出口的90%—95%，美国12.5%关税对各国一致，中国被视为长期新增李子市场，同时面临中国李子竞争和意大利Angeleno库存压力。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">南非核果产业</span><span>Shev IO</span><span>·</span><span>2026-11-22</span><a class="n-link" href="https://shev.io/en/news/airfreight-costs-restrict-south-african-stonefruit-middle-east" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="陕西用作物模型绘制苹果“抗逆图纸”，应对暖冬、倒春寒与伏旱 陕西省果业中心11月22日转载陕西农村报报道，陕西省农业遥感与经济作物气象服务中心牵头，用stics作物模型为苹果设计“理想型”性状：深根汲水、叶幕适中、花抗春寒；团队在洛川、富平、兴平定点监测红富士、秦脆、瑞雪等品种。报道提及2018年花期冻害致全省苹果减产近一成，部分低洼、风口果园减产达七八成。 陕西苹果产区 陕西农村报（陕西省果业中心转载）" style="--acc:var(--s3)"><a class="n-title" href="http://www.guoye.sn.cn/mtbd/49902.jhtml" target="_blank" rel="noopener noreferrer">陕西用作物模型绘制苹果“抗逆图纸”，应对暖冬、倒春寒与伏旱</a><p class="n-sum">陕西省果业中心11月22日转载陕西农村报报道，陕西省农业遥感与经济作物气象服务中心牵头，用STICS作物模型为苹果设计“理想型”性状：深根汲水、叶幕适中、花抗春寒；团队在洛川、富平、兴平定点监测红富士、秦脆、瑞雪等品种。报道提及2018年花期冻害致全省苹果减产近一成，部分低洼、风口果园减产达七八成。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">陕西苹果产区</span><span>陕西农村报（陕西省果业中心转载）</span><span>·</span><span>2026-11-22</span><a class="n-link" href="http://www.guoye.sn.cn/mtbd/49902.jhtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="陕甘1500万亩苹果园年产约2400万吨，全球每2个苹果就有1个中国产 11月22日报道，陕甘两省苹果园面积达1500万亩、年产约2400万吨，产量占全国近半，两省苹果全产业链产值超2000亿元；报道称全球每2个苹果中约有1个产自中国。 陕甘苹果产业 腾讯新闻" style="--acc:var(--s3)"><a class="n-title" href="https://news.qq.com/rain/a/20261122A063UW00" target="_blank" rel="noopener noreferrer">陕甘1500万亩苹果园年产约2400万吨，全球每2个苹果就有1个中国产</a><p class="n-sum">11月22日报道，陕甘两省苹果园面积达1500万亩、年产约2400万吨，产量占全国近半，两省苹果全产业链产值超2000亿元；报道称全球每2个苹果中约有1个产自中国。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">陕甘苹果产业</span><span>腾讯新闻</span><span>·</span><span>2026-11-22</span><a class="n-link" href="https://news.qq.com/rain/a/20261122A063UW00" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="湖北福滋源百万吨级果蔬深加工项目投产，年产浓缩果汁1.5万吨 11月21日报道，湖北福滋源食品有限公司百万吨级绿色生态果蔬深加工及智慧冷链项目在宜昌（安福寺）食品工业园投产，总投资23.7亿元、占地106亩；每天需柑橘原果1200吨、日产浓缩果汁80吨，年产浓缩汁1.5万吨，产品出口欧洲、东南亚。 湖北福滋源 宜昌市人民政府" style="--acc:var(--s4)"><a class="n-title" href="http://www.yichang.gov.cn/html/zhengwuyizhantong/zhengwuzixun/jinriyaowen/2026/1121/1080590.html" target="_blank" rel="noopener noreferrer">湖北福滋源百万吨级果蔬深加工项目投产，年产浓缩果汁1.5万吨</a><p class="n-sum">11月21日报道，湖北福滋源食品有限公司百万吨级绿色生态果蔬深加工及智慧冷链项目在宜昌（安福寺）食品工业园投产，总投资23.7亿元、占地106亩；每天需柑橘原果1200吨、日产浓缩果汁80吨，年产浓缩汁1.5万吨，产品出口欧洲、东南亚。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">湖北福滋源</span><span>宜昌市人民政府</span><span>·</span><span>2026-11-21</span><a class="n-link" href="http://www.yichang.gov.cn/html/zhengwuyizhantong/zhengwuzixun/jinriyaowen/2026/1121/1080590.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="processing" data-region="国内" data-search="山东果汁生意转向新茶饮幕后：唯可鲜上半年营收增25%、净利降23% 11月22日报道，山东果汁企业从汇源式台前品牌转向蜜雪冰城、瑞幸、沪上阿姨等新茶饮原料供应链，并向盒马、胖东来供应hpp即饮饮品；唯可鲜2025年营收8.69亿元，其中蜜雪冰城约3.23亿元、瑞幸约1.85亿元，2026年上半年营收5.04亿元、同比增25.23%，归母净利润同比降22.77%。 汇源、唯可鲜 同花顺财经（大众日报）" style="--acc:var(--s4)"><a class="n-title" href="http://news.10jqka.com.cn/20261122/c682074736.shtml" target="_blank" rel="noopener noreferrer">山东果汁生意转向新茶饮幕后：唯可鲜上半年营收增25%、净利降23%</a><p class="n-sum">11月22日报道，山东果汁企业从汇源式台前品牌转向蜜雪冰城、瑞幸、沪上阿姨等新茶饮原料供应链，并向盒马、胖东来供应HPP即饮饮品；唯可鲜2025年营收8.69亿元，其中蜜雪冰城约3.23亿元、瑞幸约1.85亿元，2026年上半年营收5.04亿元、同比增25.23%，归母净利润同比降22.77%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">汇源、唯可鲜</span><span>同花顺财经（大众日报）</span><span>·</span><span>2026-11-22</span><a class="n-link" href="http://news.10jqka.com.cn/20261122/c682074736.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="南京秋冬水果集中上市：5公斤装智利车厘子720—800元，同比降100元 11月21日报道，南京众彩市场首批智利空运桑提娜车厘子5公斤装720—800元/箱（合144—160元/公斤），较去年同期每箱降100元，本月底至12月初海运大货到港后预计继续下行；丹东草莓批发价60—120元/公斤、同比降幅超三成，云南蓝莓1.5公斤装100—160元、每箱降10—20元。 南京众彩市场 新浪财经（南京日报）" style="--acc:var(--s7)"><a class="n-title" href="https://finance.sina.com.cn/wm/2026-11-21/doc-inizmwam5160462.shtml" target="_blank" rel="noopener noreferrer">南京秋冬水果集中上市：5公斤装智利车厘子720—800元，同比降100元</a><p class="n-sum">11月21日报道，南京众彩市场首批智利空运桑提娜车厘子5公斤装720—800元/箱（合144—160元/公斤），较去年同期每箱降100元，本月底至12月初海运大货到港后预计继续下行；丹东草莓批发价60—120元/公斤、同比降幅超三成，云南蓝莓1.5公斤装100—160元、每箱降10—20元。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">南京众彩市场</span><span>新浪财经（南京日报）</span><span>·</span><span>2026-11-21</span><a class="n-link" href="https://finance.sina.com.cn/wm/2026-11-21/doc-inizmwam5160462.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="深圳口岸前10月进口apec经济体水果78.22万吨，货值108.25亿元 深圳特区报11月21日报道，今年前10个月经深圳口岸进口apec其他经济体新鲜水果3.84万批、78.22万吨，货值108.25亿元；其中秘鲁蓝莓进口6112.77吨、同比增24.47%，智利鲜鳄梨进口8656.9吨（深圳湾口岸占94.9%），一批约90吨泰国香水椰也在大铲湾口岸通关。 深圳口岸、秘鲁蓝莓/智利鳄梨进口商 深圳特区报" style="--acc:var(--s8)"><a class="n-title" href="https://sztqb.sznews.com/PC/content/202611/21/content_3493125.html" target="_blank" rel="noopener noreferrer">深圳口岸前10月进口APEC经济体水果78.22万吨，货值108.25亿元</a><p class="n-sum">深圳特区报11月21日报道，今年前10个月经深圳口岸进口APEC其他经济体新鲜水果3.84万批、78.22万吨，货值108.25亿元；其中秘鲁蓝莓进口6112.77吨、同比增24.47%，智利鲜鳄梨进口8656.9吨（深圳湾口岸占94.9%），一批约90吨泰国香水椰也在大铲湾口岸通关。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">深圳口岸、秘鲁蓝莓/智利鳄梨进口商</span><span>深圳特区报</span><span>·</span><span>2026-11-21</span><a class="n-link" href="https://sztqb.sznews.com/PC/content/202611/21/content_3493125.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="relations" data-region="国际" data-search="一颗智利车厘子的跨洋之旅：上产季出口56.9万吨，87%销往中国 新华社11月21日播发图片报道，梳理智利车厘子从产地预冷、气调保鲜到“车厘子快线”海运直达中国的全链路；智利农业部数据显示，2025/2026产季智利出口车厘子约56.9万吨，其中约87%销往中国。中智同为apec成员，车厘子已成为两国经贸合作的代表性单品。 智利车厘子产业 新华社（云南网转载）" style="--acc:var(--s8)"><a class="n-title" href="https://picture.yunnan.cn/system/2026/11/21/034199975.shtml" target="_blank" rel="noopener noreferrer">一颗智利车厘子的跨洋之旅：上产季出口56.9万吨，87%销往中国</a><p class="n-sum">新华社11月21日播发图片报道，梳理智利车厘子从产地预冷、气调保鲜到“车厘子快线”海运直达中国的全链路；智利农业部数据显示，2025/2026产季智利出口车厘子约56.9万吨，其中约87%销往中国。中智同为APEC成员，车厘子已成为两国经贸合作的代表性单品。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">智利车厘子产业</span><span>新华社（云南网转载）</span><span>·</span><span>2026-11-21</span><a class="n-link" href="https://picture.yunnan.cn/system/2026/11/21/034199975.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="relations" data-region="国际" data-search="天津口岸首次进口韩国甜柿，4.4吨货物享1.11万元关税减让 天津日报11月21日报道，4.4吨韩国鲜食甜柿在天津新港海关监管下顺利通关，为天津口岸首次进口韩国甜柿；借助中韩自贸协定，该批货物享受1.11万元关税减让，抵达高碑店农产品交易中心后将迅速运往各大商超和生鲜平台。 天津新港海关、高碑店 天津日报" style="--acc:var(--s8)"><a class="n-title" href="https://tianjinwe.tjyun.com/tjrb/html/2026-11/21/content_143084_4034946.htm" target="_blank" rel="noopener noreferrer">天津口岸首次进口韩国甜柿，4.4吨货物享1.11万元关税减让</a><p class="n-sum">天津日报11月21日报道，4.4吨韩国鲜食甜柿在天津新港海关监管下顺利通关，为天津口岸首次进口韩国甜柿；借助中韩自贸协定，该批货物享受1.11万元关税减让，抵达高碑店农产品交易中心后将迅速运往各大商超和生鲜平台。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">天津新港海关、高碑店</span><span>天津日报</span><span>·</span><span>2026-11-21</span><a class="n-link" href="https://tianjinwe.tjyun.com/tjrb/html/2026-11/21/content_143084_4034946.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国际" data-search="法国埃罗省持续降雨，有机苹果损失逾50%、8公顷黄心猕猴桃受威胁 ici 11月22日报道，法国南部埃罗省自夏末以来反复降雨，马斯德穆尔格80公顷果园中，有机苹果已损失500吨、超过本季收成的50%；剩余粉红佳人苹果延迟且过熟，8公顷黄心猕猴桃根系泡水、面临死亡风险，当地苹果种植者亦报告不同程度损失。 法国埃罗省果业 ici" style="--acc:var(--s9)"><a class="n-title" href="https://www.ici.fr/occitanie/herault-34/marsillargues/pluies-a-repetition-les-maraichers-et-arboriculteurs-heraultais-durement-touches-8309852" target="_blank" rel="noopener noreferrer">法国埃罗省持续降雨，有机苹果损失逾50%、8公顷黄心猕猴桃受威胁</a><p class="n-sum">ICI 11月22日报道，法国南部埃罗省自夏末以来反复降雨，马斯德穆尔格80公顷果园中，有机苹果已损失500吨、超过本季收成的50%；剩余粉红佳人苹果延迟且过熟，8公顷黄心猕猴桃根系泡水、面临死亡风险，当地苹果种植者亦报告不同程度损失。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">法国埃罗省果业</span><span>ICI</span><span>·</span><span>2026-11-22</span><a class="n-link" href="https://www.ici.fr/occitanie/herault-34/marsillargues/pluies-a-repetition-les-maraichers-et-arboriculteurs-heraultais-durement-touches-8309852" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国内" data-search="浙江临海发布霜冻蓝色预警，11月22日晨山区0—2℃需防果树冻害 临海市气象台11月21日16时10分继续发布霜冻蓝色预警（ⅳ级），预计11月22日早晨中西部各镇最低3—5℃、局部有霜或暗霜，括苍、白水洋、河头、汇溪、尤溪、涌泉等山区最低0—2℃、有霜冻，要求做好茶叶、蔬菜、果树等农林作物防护。 浙江临海果区 新浪新闻（国家预警信息发布中心）" style="--acc:var(--s9)"><a class="n-title" href="https://k.sina.cn/article_2090512390_7c9ab00602003l6w2.html" target="_blank" rel="noopener noreferrer">浙江临海发布霜冻蓝色预警，11月22日晨山区0—2℃需防果树冻害</a><p class="n-sum">临海市气象台11月21日16时10分继续发布霜冻蓝色预警（Ⅳ级），预计11月22日早晨中西部各镇最低3—5℃、局部有霜或暗霜，括苍、白水洋、河头、汇溪、尤溪、涌泉等山区最低0—2℃、有霜冻，要求做好茶叶、蔬菜、果树等农林作物防护。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">浙江临海果区</span><span>新浪新闻（国家预警信息发布中心）</span><span>·</span><span>2026-11-21</span><a class="n-link" href="https://k.sina.cn/article_2090512390_7c9ab00602003l6w2.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-11-22 17:35 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>

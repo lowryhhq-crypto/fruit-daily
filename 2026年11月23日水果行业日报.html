@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.11.23</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.11.23</b> 星期一</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">14</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">14</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">11</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">3</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">14</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">智利车厘子新产季首批货已抵深圳并上市，空运到货增多推动价格从第46周高位回落，首批海运柜预计11月底至12月初到港；苹果入库基本结束，全国主产区冷库库存989.63万吨、同比增28%，西部低价果走货略快、山东冷库暂无主流成交价。柑橘集中上市后价格走弱，浙江衢州提示超强厄尔尼诺下“暖冬速冻”风险，中央气象台预计23—24日及26—28日中东部大风降温。中国—东盟建立全面战略伙伴关系5周年，前10个月双边贸易7.68万亿元、同比增24.2%，自贸区3.0版将于12月1日生效。陕西“双十一”水果网络零售额35.17亿元、同比增10.55%，直播电商成主要增量。</div></section>
+
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="全国苹果冷库库存989.63万吨，同比增28%处历史同期高位 截至11月18日，全国主产区苹果冷库库存989.63万吨，较上周增加22.83万吨、较去年同期增加216.47万吨，增幅28.00%；陕西、甘肃冷库陆续出库但整体进度偏慢，广东三大批发市场日均到车量环比下降8.4%，终端消费偏弱。 苹果产区、冷库 华泰期货（新浪财经）" style="--acc:var(--s3)"><a class="n-title" href="https://finance.sina.cn/futuremarket/qsyw/2026-11-23/detail-inizsuwh2265515.d.html" target="_blank" rel="noopener noreferrer">全国苹果冷库库存989.63万吨，同比增28%处历史同期高位</a><p class="n-sum">截至11月18日，全国主产区苹果冷库库存989.63万吨，较上周增加22.83万吨、较去年同期增加216.47万吨，增幅28.00%；陕西、甘肃冷库陆续出库但整体进度偏慢，广东三大批发市场日均到车量环比下降8.4%，终端消费偏弱。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">苹果产区、冷库</span><span>华泰期货（新浪财经）</span><span>·</span><span>2026-11-23</span><a class="n-link" href="https://finance.sina.cn/futuremarket/qsyw/2026-11-23/detail-inizsuwh2265515.d.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="苹果现货：西部低价果走货转快，山东冷库暂无主流成交价 中果网11月23日行情：西部冷库交易集中在陕西旬邑及周边，价格低、走货快；洛川库存果农好统货2.80—3.00元/斤、地窖统货1.50—1.80元/斤。山东栖霞地面交易基本结束，冷库客商零星、暂无主流成交价，纸袋晚富士80#一二级2.30—2.50元/斤。 陕西洛川、山东栖霞 中果网" style="--acc:var(--s3)"><a class="n-title" href="https://www.pingguo7.cn/hq/show-htm-itemid-24102.html" target="_blank" rel="noopener noreferrer">苹果现货：西部低价果走货转快，山东冷库暂无主流成交价</a><p class="n-sum">中果网11月23日行情：西部冷库交易集中在陕西旬邑及周边，价格低、走货快；洛川库存果农好统货2.80—3.00元/斤、地窖统货1.50—1.80元/斤。山东栖霞地面交易基本结束，冷库客商零星、暂无主流成交价，纸袋晚富士80#一二级2.30—2.50元/斤。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">陕西洛川、山东栖霞</span><span>中果网</span><span>·</span><span>2026-11-23</span><a class="n-link" href="https://www.pingguo7.cn/hq/show-htm-itemid-24102.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="10万斤洛川苹果经铁路冷链抵尼泊尔，已销往12个国家和地区 人民铁道报11月23日报道，今年共有10万斤优质洛川苹果经“铁路冷链+公路接驳”运抵尼泊尔加德满都，全程约3800公里、实现“仓库直达口岸”；洛川苹果已远销越南、菲律宾、尼泊尔、阿联酋等12个国家和地区。 洛川优洛有机果业 人民铁道报" style="--acc:var(--s3)"><a class="n-title" href="https://www.peoplerail.com/newszb/html/2026-11/23/content_2_69734.htm" target="_blank" rel="noopener noreferrer">10万斤洛川苹果经铁路冷链抵尼泊尔，已销往12个国家和地区</a><p class="n-sum">人民铁道报11月23日报道，今年共有10万斤优质洛川苹果经“铁路冷链+公路接驳”运抵尼泊尔加德满都，全程约3800公里、实现“仓库直达口岸”；洛川苹果已远销越南、菲律宾、尼泊尔、阿联酋等12个国家和地区。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">洛川优洛有机果业</span><span>人民铁道报</span><span>·</span><span>2026-11-23</span><a class="n-link" href="https://www.peoplerail.com/newszb/html/2026-11/23/content_2_69734.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="2026中国柑橘产业年会在福建永春启动，芦柑品牌价值57.71亿元 11月22日，2026中国柑橘产业年会暨永春芦柑品牌文化推介活动在福建永春启动，现场举行产销对接、两岸合作等项目签约；2026年永春芦柑品牌价值达57.71亿元，位列全国果品区域公用品牌第16位。 永春芦柑 中新网福建" style="--acc:var(--s3)"><a class="n-title" href="http://www.fj.chinanews.com.cn/news/2026/2026-11-23/594127.html" target="_blank" rel="noopener noreferrer">2026中国柑橘产业年会在福建永春启动，芦柑品牌价值57.71亿元</a><p class="n-sum">11月22日，2026中国柑橘产业年会暨永春芦柑品牌文化推介活动在福建永春启动，现场举行产销对接、两岸合作等项目签约；2026年永春芦柑品牌价值达57.71亿元，位列全国果品区域公用品牌第16位。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">永春芦柑</span><span>中新网福建</span><span>·</span><span>2026-11-23</span><a class="n-link" href="http://www.fj.chinanews.com.cn/news/2026/2026-11-23/594127.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="山南首批5000罐矮化苹果果酱出口沙特，货值2.25万美元 西藏山南首批5000罐矮化苹果果酱从上海海运运往沙特利雅得，货值22500美元；这是山南矮化苹果首次以“加工品”身份出口，填补当地特色农产品加工外贸出口空白。 山南徽藏耕牧农业 西藏新闻网" style="--acc:var(--s4)"><a class="n-title" href="https://www.xzxw.com/xw/xzyw/2026-11/23/content_6976729.html" target="_blank" rel="noopener noreferrer">山南首批5000罐矮化苹果果酱出口沙特，货值2.25万美元</a><p class="n-sum">西藏山南首批5000罐矮化苹果果酱从上海海运运往沙特利雅得，货值22500美元；这是山南矮化苹果首次以“加工品”身份出口，填补当地特色农产品加工外贸出口空白。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">山南徽藏耕牧农业</span><span>西藏新闻网</span><span>·</span><span>2026-11-23</span><a class="n-link" href="https://www.xzxw.com/xw/xzyw/2026-11/23/content_6976729.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-ecommerce" data-title="🛍️ 电商" style="--acc:var(--s6)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s6)"></span>🛍️ 电商</div></div><div class="seg-list"><article class="n-card" data-seg="ecommerce" data-region="国内" data-search="陕西“双十一”水果网销35.17亿元，直播电商8.90亿元增22% 陕西11月23日发布数据：10月20日至11月11日全省水果网络零售额35.17亿元，同比增长10.55%；鲜食水果网销32.53亿元、增12.84%。猕猴桃、苹果、枣为爆款，分别销售8.32亿元、6.90亿元、3.99亿元；直播零售额8.90亿元、同比增长22.04%。 陕西果业 陕西日报（网易转载）" style="--acc:var(--s6)"><a class="n-title" href="https://shanxi.news.163.com/26/1123/09/LCDK5F8K04199A31.html" target="_blank" rel="noopener noreferrer">陕西“双十一”水果网销35.17亿元，直播电商8.90亿元增22%</a><p class="n-sum">陕西11月23日发布数据：10月20日至11月11日全省水果网络零售额35.17亿元，同比增长10.55%；鲜食水果网销32.53亿元、增12.84%。猕猴桃、苹果、枣为爆款，分别销售8.32亿元、6.90亿元、3.99亿元；直播零售额8.90亿元、同比增长22.04%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">陕西果业</span><span>陕西日报（网易转载）</span><span>·</span><span>2026-11-23</span><a class="n-link" href="https://shanxi.news.163.com/26/1123/09/LCDK5F8K04199A31.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="新产季首批智利车厘子抵达深圳上市，三种通道最快4小时上架 11月22日报道，2026—2027产季首批智利车厘子已到达深圳并上市销售。深圳口岸现有三种进境方式：海运到香港后经陆路口岸进境、最快4小时可上架；空运直飞约3天；海运“车厘子快线”约23天，广州南沙承接全国约三成进口量。 深圳口岸、智利车厘子 大湾区之声（央视）" style="--acc:var(--s7)"><a class="n-title" href="https://news.qq.com/rain/a/20261122A08AHI00" target="_blank" rel="noopener noreferrer">新产季首批智利车厘子抵达深圳上市，三种通道最快4小时上架</a><p class="n-sum">11月22日报道，2026—2027产季首批智利车厘子已到达深圳并上市销售。深圳口岸现有三种进境方式：海运到香港后经陆路口岸进境、最快4小时可上架；空运直飞约3天；海运“车厘子快线”约23天，广州南沙承接全国约三成进口量。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">深圳口岸、智利车厘子</span><span>大湾区之声（央视）</span><span>·</span><span>2026-11-22</span><a class="n-link" href="https://news.qq.com/rain/a/20261122A08AHI00" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="秋冬“贵族水果”集体降价，丹东草莓批发价同比降超三成 11月23日南京众彩市场走访：丹东草莓批发价60—120元/公斤、南京地产草莓14—26元/公斤，去年同期刚上市分别为100—180元和20—40元，整体降幅均超三成；赣南脐橙稳定在3—7元/斤。产量增加与产地直发、社区团购等新渠道共同压缩中间环节利润。 丹东草莓、赣南脐橙 扬子晚报（网易转载）" style="--acc:var(--s7)"><a class="n-title" href="https://www.163.com/dy/article/LCDJ9HFE05568W0A.html" target="_blank" rel="noopener noreferrer">秋冬“贵族水果”集体降价，丹东草莓批发价同比降超三成</a><p class="n-sum">11月23日南京众彩市场走访：丹东草莓批发价60—120元/公斤、南京地产草莓14—26元/公斤，去年同期刚上市分别为100—180元和20—40元，整体降幅均超三成；赣南脐橙稳定在3—7元/斤。产量增加与产地直发、社区团购等新渠道共同压缩中间环节利润。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">丹东草莓、赣南脐橙</span><span>扬子晚报（网易转载）</span><span>·</span><span>2026-11-23</span><a class="n-link" href="https://www.163.com/dy/article/LCDJ9HFE05568W0A.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="8柜凉山葡萄乘“甬凉号”冷链班列一柜直达菲律宾 11月21日，“甬凉号”乡村振兴班列搭载8柜葡萄从西昌南驶出，经宁波港下海预计7—8天抵达马尼拉；采用“背包式”海运冷藏箱“一柜到底”，中途不换箱，可节省近1天倒装时间并降低葡萄损耗。 凉山葡萄、成都铁路物流中心 四川经济网" style="--acc:var(--s7)"><a class="n-title" href="https://www.scjjrb.cn/2026/11/22/99478922.html" target="_blank" rel="noopener noreferrer">8柜凉山葡萄乘“甬凉号”冷链班列一柜直达菲律宾</a><p class="n-sum">11月21日，“甬凉号”乡村振兴班列搭载8柜葡萄从西昌南驶出，经宁波港下海预计7—8天抵达马尼拉；采用“背包式”海运冷藏箱“一柜到底”，中途不换箱，可节省近1天倒装时间并降低葡萄损耗。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">凉山葡萄、成都铁路物流中心</span><span>四川经济网</span><span>·</span><span>2026-11-22</span><a class="n-link" href="https://www.scjjrb.cn/2026/11/22/99478922.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="中国—东盟建立全面战略伙伴关系5周年，前10月贸易增24.2% 2026年11月22日是中国—东盟建立全面战略伙伴关系5周年。2025年双边贸易额突破1万亿美元，2026年前10个月中国与东盟贸易总值7.68万亿元、同比增长24.2%；中国—东盟自贸区3.0版升级议定书将于12月1日正式生效，友谊关等口岸持续承接泰国、越南、柬埔寨水果进口。 中国—东盟 新华社（网易转载）" style="--acc:var(--s8)"><a class="n-title" href="https://www.163.com/dy/article/LC9QDCV005568W0A.html" target="_blank" rel="noopener noreferrer">中国—东盟建立全面战略伙伴关系5周年，前10月贸易增24.2%</a><p class="n-sum">2026年11月22日是中国—东盟建立全面战略伙伴关系5周年。2025年双边贸易额突破1万亿美元，2026年前10个月中国与东盟贸易总值7.68万亿元、同比增长24.2%；中国—东盟自贸区3.0版升级议定书将于12月1日正式生效，友谊关等口岸持续承接泰国、越南、柬埔寨水果进口。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">中国—东盟</span><span>新华社（网易转载）</span><span>·</span><span>2026-11-22</span><a class="n-link" href="https://www.163.com/dy/article/LC9QDCV005568W0A.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="relations" data-region="国际" data-search="人民日报财经观：一颗车厘子看apec供应链，深圳港今年新开30条apec航线 人民日报11月23日财经观以本产季首批智利车厘子抵深为例：智利“车厘子快线”中途不停靠、航程21—23天；今年10月中智海关签署鲜食水果输华检疫补充谅解备忘录，简化标签、优化冷处理规则；深圳港今年新开通30条途经apec经济体航线。 深圳港、智利车厘子 人民日报" style="--acc:var(--s8)"><a class="n-title" href="http://yn.people.com.cn/n2/2026/1123/c378440-41757728.html" target="_blank" rel="noopener noreferrer">人民日报财经观：一颗车厘子看APEC供应链，深圳港今年新开30条APEC航线</a><p class="n-sum">人民日报11月23日财经观以本产季首批智利车厘子抵深为例：智利“车厘子快线”中途不停靠、航程21—23天；今年10月中智海关签署鲜食水果输华检疫补充谅解备忘录，简化标签、优化冷处理规则；深圳港今年新开通30条途经APEC经济体航线。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">深圳港、智利车厘子</span><span>人民日报</span><span>·</span><span>2026-11-23</span><a class="n-link" href="http://yn.people.com.cn/n2/2026/1123/c378440-41757728.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="relations" data-region="国际" data-search="钱凯港开港两年：钱凯—上海海运缩至23天，出口货值增57% 秘鲁钱凯港开港两年，“钱凯—上海”直航把海运时间从35—40天缩短至23天、物流成本降低逾20%；2026年前9个月经钱凯港出口货物总额27.68亿美元、同比增长57.27%，牛油果、蓝莓、香蕉等拉美农产品更快进入中国市场。 钱凯港、秘鲁蓝莓 南美侨报网" style="--acc:var(--s8)"><a class="n-title" href="https://www.br-cn.com/static/content/home/mainnews/2026-11-23/1574343349215832826.html" target="_blank" rel="noopener noreferrer">钱凯港开港两年：钱凯—上海海运缩至23天，出口货值增57%</a><p class="n-sum">秘鲁钱凯港开港两年，“钱凯—上海”直航把海运时间从35—40天缩短至23天、物流成本降低逾20%；2026年前9个月经钱凯港出口货物总额27.68亿美元、同比增长57.27%，牛油果、蓝莓、香蕉等拉美农产品更快进入中国市场。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">钱凯港、秘鲁蓝莓</span><span>南美侨报网</span><span>·</span><span>2026-11-23</span><a class="n-link" href="https://www.br-cn.com/static/content/home/mainnews/2026-11-23/1574343349215832826.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="衢州柑橘农技预警：超强厄尔尼诺下警惕“暖冬速冻” 衢州市农业农村局11月23日发布柑橘农技预警：受超强厄尔尼诺影响，今冬呈“前冬偏暖、后冬气温震荡回落”，强寒潮突发性强，暖冬易致树体虚旺，遇寒潮可能“暖冬速冻”；山地果园、幼龄果园和留树挂果园风险最高，同时需防树脂病、炭疽病等。 衢州柑橘 衢州市农业农村局" style="--acc:var(--s9)"><a class="n-title" href="http://nyncj.qz.gov.cn/col/col1594263/art/2026/art_927e25e89ee14082ab2abd57f6397323.html" target="_blank" rel="noopener noreferrer">衢州柑橘农技预警：超强厄尔尼诺下警惕“暖冬速冻”</a><p class="n-sum">衢州市农业农村局11月23日发布柑橘农技预警：受超强厄尔尼诺影响，今冬呈“前冬偏暖、后冬气温震荡回落”，强寒潮突发性强，暖冬易致树体虚旺，遇寒潮可能“暖冬速冻”；山地果园、幼龄果园和留树挂果园风险最高，同时需防树脂病、炭疽病等。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">衢州柑橘</span><span>衢州市农业农村局</span><span>·</span><span>2026-11-23</span><a class="n-link" href="http://nyncj.qz.gov.cn/col/col1594263/art/2026/art_927e25e89ee14082ab2abd57f6397323.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国内" data-search="中央气象台：未来十天冷空气频繁，23—24日、26—28日中东部大风降温 中央气象台11月23日全国农业气象周报指出，未来十天冷空气频繁、气温起伏大；23—24日和26—28日受冷空气影响，中东部地区有大风降温，东北等地有降雪，对设施农业和畜牧业不利，设施大棚需做好保暖通风。 全国农业气象 中央气象台" style="--acc:var(--s9)"><a class="n-title" href="https://www.163.com/dy/article/LCDPTGVD05568W0A.html" target="_blank" rel="noopener noreferrer">中央气象台：未来十天冷空气频繁，23—24日、26—28日中东部大风降温</a><p class="n-sum">中央气象台11月23日全国农业气象周报指出，未来十天冷空气频繁、气温起伏大；23—24日和26—28日受冷空气影响，中东部地区有大风降温，东北等地有降雪，对设施农业和畜牧业不利，设施大棚需做好保暖通风。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">全国农业气象</span><span>中央气象台</span><span>·</span><span>2026-11-23</span><a class="n-link" href="https://www.163.com/dy/article/LCDPTGVD05568W0A.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-11-23 17:35 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>
