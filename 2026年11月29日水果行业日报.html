@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.11.29</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.11.29</b> 星期日</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">14</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">1</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">12</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">2</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">13</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">11月28日，第五届赣南脐橙国际博览会在江西寻乌开幕、廉江红橙产业大会同日启幕，两大产区产销对接活跃——廉江首日签约10个项目共2.88亿元，赣南脐橙品牌价值695.79亿元、连续12年居全国水果类区域公用品牌首位。渠道端，永辉启动2026“缤纷草莓季”，丹东东港红颜批量进入全国门店，上一产季草莓销售超1.2亿元、本季目标2亿元；盒马、小象、七鲜、叮咚的红颜草莓零售价降至43—50元/斤，300g标准装29.9元，月内跌幅超40%。进口端，首批17.8吨海运智利车厘子经深圳湾口岸入境，海运运费仅约空运十分之一；越南榴莲到货减少，广州江南市场泰国金枕优质大箱报价950元/箱。外贸与气象方面，越中鲜果供应链对接论坛在越南谅山举行；超强厄尔尼诺影响加强，南非鲜食葡萄、核果出口预期分别下调10%和12%，浙江兰溪发布霜冻蓝色预警。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="第五届赣南脐橙国际博览会在寻乌开幕，品牌价值695.79亿元 11月28日，以“‘橙’心联天下 融湾通四海”为主题的博览会在赣州寻乌开幕。赣南脐橙种植面积达190万亩、年产量210万吨，2026年品牌价值695.79亿元，连续12年居全国水果类区域公用品牌榜首。寻乌依托盒马鲜生、天猫甄选等平台建成直采基地和47条脐橙直发专线，每年近四成果品从产地直达湾区；开幕式上还举行境外客商、果业招商与采购项目集中签约。 新华网" style="--acc:var(--s1)"><a class="n-title" href="http://jx.news.cn/20261128/cc2a8fa453df48209335fe366cd0fdd5/c.html" target="_blank" rel="noopener noreferrer">第五届赣南脐橙国际博览会在寻乌开幕，品牌价值695.79亿元</a><p class="n-sum">11月28日，以“‘橙’心联天下 融湾通四海”为主题的博览会在赣州寻乌开幕。赣南脐橙种植面积达190万亩、年产量210万吨，2026年品牌价值695.79亿元，连续12年居全国水果类区域公用品牌榜首。寻乌依托盒马鲜生、天猫甄选等平台建成直采基地和47条脐橙直发专线，每年近四成果品从产地直达湾区；开幕式上还举行境外客商、果业招商与采购项目集中签约。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>新华网</span><span>·</span><span>2026-11-28</span><a class="n-link" href="http://jx.news.cn/20261128/cc2a8fa453df48209335fe366cd0fdd5/c.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="domestic" data-region="国内" data-search="廉江红橙产业大会启幕，首日签约10个项目共2.88亿元 11月28日，以“廉江红橙50年·国宴佳果进湾区”为主题的红橙产业大会在廉江开幕，现场10个签约项目总金额2.88亿元，覆盖鲜果采购、深加工产品开发等领域，并启动2026廉江红橙出口仪式。目前廉江红橙全产业链年产值突破25亿元，带动近十万群众增收；12月将走进广州、深圳、东莞等9个大湾区城市巡回推介。 南方财经网" style="--acc:var(--s1)"><a class="n-title" href="https://www.sfccn.com/2026/11-28/5OMDE0NzNfMjMyMDk5OA.html" target="_blank" rel="noopener noreferrer">廉江红橙产业大会启幕，首日签约10个项目共2.88亿元</a><p class="n-sum">11月28日，以“廉江红橙50年·国宴佳果进湾区”为主题的红橙产业大会在廉江开幕，现场10个签约项目总金额2.88亿元，覆盖鲜果采购、深加工产品开发等领域，并启动2026廉江红橙出口仪式。目前廉江红橙全产业链年产值突破25亿元，带动近十万群众增收；12月将走进广州、深圳、东莞等9个大湾区城市巡回推介。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>南方财经网</span><span>·</span><span>2026-11-28</span><a class="n-link" href="https://www.sfccn.com/2026/11-28/5OMDE0NzNfMjMyMDk5OA.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="厄尔尼诺与洪灾双重冲击，南非水果出口承压 南非鲜食葡萄行业协会本周将截至2027年3月的出口季预测下调至同比减少10%，原因是天气导致葡萄提前采收、早熟品种减产；hortgro亦将2026—2027产季核果出口预期下调12%。年中东开普省和西开普省洪灾叠加港口运力受限，南部非洲柑橘种植者协会已下调2026年柑橘出口预测。南非2025年农产品出口额达创纪录的151亿美元，其中柑橘25亿美元、鲜食葡萄11亿美元；业内警告2027年农业可能转为整体负增长。 中国新闻网" style="--acc:var(--s2)"><a class="n-title" href="https://finance.sina.com.cn/roll/2026-11-29/doc-inkakpup3830163.shtml" target="_blank" rel="noopener noreferrer">厄尔尼诺与洪灾双重冲击，南非水果出口承压</a><p class="n-sum">南非鲜食葡萄行业协会本周将截至2027年3月的出口季预测下调至同比减少10%，原因是天气导致葡萄提前采收、早熟品种减产；Hortgro亦将2026—2027产季核果出口预期下调12%。年中东开普省和西开普省洪灾叠加港口运力受限，南部非洲柑橘种植者协会已下调2026年柑橘出口预测。南非2025年农产品出口额达创纪录的151亿美元，其中柑橘25亿美元、鲜食葡萄11亿美元；业内警告2027年农业可能转为整体负增长。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span>中国新闻网</span><span>·</span><span>2026-11-29</span><a class="n-link" href="https://finance.sina.com.cn/roll/2026-11-29/doc-inkakpup3830163.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="陕西澄城樱桃亮相上海，10万亩产区综合产值34亿元 11月27日至28日，“印象渭南·北纬35°黄金带澄城樱桃”品牌活动在上海中国金融信息中心举行。澄城樱桃连片种植10万亩、年产量9万吨、综合产值34亿元，产品稳定进入盒马、永辉、百果园等主流渠道，并实现陕西樱桃出口“零”的突破。当地以智慧大棚、日光温室和大田栽培梯次搭配，把鲜果供应期从1月拉到7月、长达200天；现场两组签约共8个项目落地。 百果园 新华网" style="--acc:var(--s3)"><a class="n-title" href="http://sn.xinhuanet.com/20261128/3db4b1b5bd1440d8a9c617c9fe1b55ae/c.html" target="_blank" rel="noopener noreferrer">陕西澄城樱桃亮相上海，10万亩产区综合产值34亿元</a><p class="n-sum">11月27日至28日，“印象渭南·北纬35°黄金带澄城樱桃”品牌活动在上海中国金融信息中心举行。澄城樱桃连片种植10万亩、年产量9万吨、综合产值34亿元，产品稳定进入盒马、永辉、百果园等主流渠道，并实现陕西樱桃出口“零”的突破。当地以智慧大棚、日光温室和大田栽培梯次搭配，把鲜果供应期从1月拉到7月、长达200天；现场两组签约共8个项目落地。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">百果园</span><span>新华网</span><span>·</span><span>2026-11-28</span><a class="n-link" href="http://sn.xinhuanet.com/20261128/3db4b1b5bd1440d8a9c617c9fe1b55ae/c.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="黑龙江七台河：日光温室“存热过冬”，寒地草莓错峰上市 11月28日央视《中国三农报道》关注黑龙江七台河寒地草莓生产：当地利用日光温室蓄热保温“存热过冬”，让草莓在冬季错峰上市，避开集中上市期、提升种植收益。 央视网" style="--acc:var(--s3)"><a class="n-title" href="https://tv.cctv.com/2026/11/28/VIDEGUby3Q9GqVOmJDR1jenv261128.shtml" target="_blank" rel="noopener noreferrer">黑龙江七台河：日光温室“存热过冬”，寒地草莓错峰上市</a><p class="n-sum">11月28日央视《中国三农报道》关注黑龙江七台河寒地草莓生产：当地利用日光温室蓄热保温“存热过冬”，让草莓在冬季错峰上市，避开集中上市期、提升种植收益。</p><div class="n-meta"><span class="tag 国内">国内</span><span>央视网</span><span>·</span><span>2026-11-28</span><a class="n-link" href="https://tv.cctv.com/2026/11/28/VIDEGUby3Q9GqVOmJDR1jenv261128.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="丹江口柑桔榨汁厂启动首榨，达产后年消化柑橘6万吨 11月26日，丹江口市国润食品有限公司柑桔榨汁厂启动首次工厂化榨汁，首条生产线日榨能力300吨；第二条线预计12月中下旬完成调试，两条线同时生产时日产能可达600吨。项目达产后年可收购柑桔原料6万吨、产出榨汁产品2.4万吨，产品经急冻储存后加工为hpp果汁和高浓度汽水，销往北京、上海、深圳，并为次果、尾果提供稳定收购渠道。 十堰广电网" style="--acc:var(--s4)"><a class="n-title" href="http://k.syiptv.com/article/show/346397" target="_blank" rel="noopener noreferrer">丹江口柑桔榨汁厂启动首榨，达产后年消化柑橘6万吨</a><p class="n-sum">11月26日，丹江口市国润食品有限公司柑桔榨汁厂启动首次工厂化榨汁，首条生产线日榨能力300吨；第二条线预计12月中下旬完成调试，两条线同时生产时日产能可达600吨。项目达产后年可收购柑桔原料6万吨、产出榨汁产品2.4万吨，产品经急冻储存后加工为HPP果汁和高浓度汽水，销往北京、上海、深圳，并为次果、尾果提供稳定收购渠道。</p><div class="n-meta"><span class="tag 国内">国内</span><span>十堰广电网</span><span>·</span><span>2026-11-28</span><a class="n-link" href="http://k.syiptv.com/article/show/346397" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-supermarket" data-title="🏪 商超" style="--acc:var(--s5)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s5)"></span>🏪 商超</div></div><div class="seg-list"><article class="n-card" data-seg="supermarket" data-region="国内" data-search="永辉启动2026“缤纷草莓季”，丹东东港红颜批量进店 11月27日，永辉超市2026“缤纷草莓季”启动，丹东东港红颜草莓批量进入全国门店。永辉披露上一产季草莓品类销售额超1.2亿元、本季销售预期2亿元，并给出量化收货标准：糖度10度以上、单果15—30克、采后2—5小时预冷至0—5℃、产地到店最快约36小时。后续安徽长丰、江苏溧水、四川双流等产区接续，山东香野、白草莓淡雪、章姬等品种轮番上市。 证券日报" style="--acc:var(--s5)"><a class="n-title" href="https://www.sohu.com/a/1107563739_121857546" target="_blank" rel="noopener noreferrer">永辉启动2026“缤纷草莓季”，丹东东港红颜批量进店</a><p class="n-sum">11月27日，永辉超市2026“缤纷草莓季”启动，丹东东港红颜草莓批量进入全国门店。永辉披露上一产季草莓品类销售额超1.2亿元、本季销售预期2亿元，并给出量化收货标准：糖度10度以上、单果15—30克、采后2—5小时预冷至0—5℃、产地到店最快约36小时。后续安徽长丰、江苏溧水、四川双流等产区接续，山东香野、白草莓淡雪、章姬等品种轮番上市。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>证券日报</span><span>·</span><span>2026-11-28</span><a class="n-link" href="https://www.sohu.com/a/1107563739_121857546" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-ecommerce" data-title="🛍️ 电商" style="--acc:var(--s6)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s6)"></span>🛍️ 电商</div></div><div class="seg-list"><article class="n-card" data-seg="ecommerce" data-region="国内" data-search="红颜草莓零售价月内跌超40%，300g标准装降至29.9元 11月下旬红颜草莓零售、批发两端同步回落：盒马、小象、七鲜、叮咚买菜等平台售价43—50元/斤，300g标准装当前29.9元，而上市初期超过50元/斤，月内降幅超40%。一亩田数据显示，11月26日产地批发均价24.5元/斤，11月初超过50元，月内“腰斩”；丹东普通红颜批发25元/斤、精品27元/斤，安徽长丰精品27—28元/斤、同比回落近三成。产地批发商预计12月中下旬大规模上市后价格还会下降。 青州广电" style="--acc:var(--s6)"><a class="n-title" href="https://news.qq.com/rain/a/20261128A0DB9Q00" target="_blank" rel="noopener noreferrer">红颜草莓零售价月内跌超40%，300g标准装降至29.9元</a><p class="n-sum">11月下旬红颜草莓零售、批发两端同步回落：盒马、小象、七鲜、叮咚买菜等平台售价43—50元/斤，300g标准装当前29.9元，而上市初期超过50元/斤，月内降幅超40%。一亩田数据显示，11月26日产地批发均价24.5元/斤，11月初超过50元，月内“腰斩”；丹东普通红颜批发25元/斤、精品27元/斤，安徽长丰精品27—28元/斤、同比回落近三成。产地批发商预计12月中下旬大规模上市后价格还会下降。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>青州广电</span><span>·</span><span>2026-11-28</span><a class="n-link" href="https://news.qq.com/rain/a/20261128A0DB9Q00" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="首批17.8吨海运智利车厘子经深圳湾口岸入境 新产季首批海运智利车厘子共3500余件、约17.8吨，10月27日从智利瓦尔帕莱索港启航，11月23日经香港中转运抵深圳湾口岸，航程约27天。海运成本仅为空运约十分之一：5公斤空运运费约200元、占终端售价四成以上，同规格海运仅20多元。业内预计12月大量海运货到港后价格明显回落，12月中旬大概率进入全年低价区间。 搜狐" style="--acc:var(--s7)"><a class="n-title" href="https://www.sohu.com/a/1107960074_162758" target="_blank" rel="noopener noreferrer">首批17.8吨海运智利车厘子经深圳湾口岸入境</a><p class="n-sum">新产季首批海运智利车厘子共3500余件、约17.8吨，10月27日从智利瓦尔帕莱索港启航，11月23日经香港中转运抵深圳湾口岸，航程约27天。海运成本仅为空运约十分之一：5公斤空运运费约200元、占终端售价四成以上，同规格海运仅20多元。业内预计12月大量海运货到港后价格明显回落，12月中旬大概率进入全年低价区间。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>搜狐</span><span>·</span><span>2026-11-29</span><a class="n-link" href="https://www.sohu.com/a/1107960074_162758" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="首批空运车厘子抵汉，零售端39.8—119.8元/斤 11月26日走访显示，武汉车厘子零售价从39.8元至119.8元/斤不等：社区水果店2j约98元/斤，批发市场空运拿货价约90元/斤；盒马250克装1j售价19.9元（折合39.8元/斤）、2j 35.9元（71.8元/斤）、4j 59.9元（119.8元/斤），另有1公斤装3j礼盒169元、2.5公斤装2j礼盒299元。空运到武汉约需四五天，海运约一个半月，部分社区店因价高暂未进货。 楚天都市报" style="--acc:var(--s7)"><a class="n-title" href="http://news.cnhubei.com/content/2026-11/28/content_20307672.html" target="_blank" rel="noopener noreferrer">首批空运车厘子抵汉，零售端39.8—119.8元/斤</a><p class="n-sum">11月26日走访显示，武汉车厘子零售价从39.8元至119.8元/斤不等：社区水果店2J约98元/斤，批发市场空运拿货价约90元/斤；盒马250克装1J售价19.9元（折合39.8元/斤）、2J 35.9元（71.8元/斤）、4J 59.9元（119.8元/斤），另有1公斤装3J礼盒169元、2.5公斤装2J礼盒299元。空运到武汉约需四五天，海运约一个半月，部分社区店因价高暂未进货。</p><div class="n-meta"><span class="tag 国内">国内</span><span>楚天都市报</span><span>·</span><span>2026-11-28</span><a class="n-link" href="http://news.cnhubei.com/content/2026-11/28/content_20307672.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="11月28日榴莲行情：七大市场338柜，广州江南60柜 大数跨境监测显示，11月28日国内七大榴莲市场暂计到货338柜，广州江南市场60柜（泰国4柜、越南56柜），当前走货30%—40%、预计全天50%—60%。越南金枕优质货供应偏紧、价格支撑较强，干尧在广州新增15柜；泰国金枕广州优质大箱报价950元/箱，越南干尧8.5公斤开价230—240元/箱。 大数跨境" style="--acc:var(--s7)"><a class="n-title" href="https://www.10100.com/article/991642656" target="_blank" rel="noopener noreferrer">11月28日榴莲行情：七大市场338柜，广州江南60柜</a><p class="n-sum">大数跨境监测显示，11月28日国内七大榴莲市场暂计到货338柜，广州江南市场60柜（泰国4柜、越南56柜），当前走货30%—40%、预计全天50%—60%。越南金枕优质货供应偏紧、价格支撑较强，干尧在广州新增15柜；泰国金枕广州优质大箱报价950元/箱，越南干尧8.5公斤开价230—240元/箱。</p><div class="n-meta"><span class="tag 国内">国内</span><span>大数跨境</span><span>·</span><span>2026-11-28</span><a class="n-link" href="https://www.10100.com/article/991642656" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="越中鲜果供应链对接论坛在越南谅山举行 11月28日，越南工贸部与谅山省人民委员会在谅山联合举办越中鲜果供应链对接论坛，两国主管部门、行业协会及进出口、物流企业参会，议题覆盖产区到消费市场的采收、加工、冷链、检疫和通关全链条。谅山日均约2000辆进出口货车通行、高峰期超2300辆，农产品运输车辆占比超70%；2026年前11个月经该省口岸进出口总额近1183亿美元，约占越南全国10%。友谊关智慧口岸试点预计12月初试运行；广西前10个月鲜果、干果、瓜类及坚果进口额近13.6亿美元。 越南《时代》报" style="--acc:var(--s8)"><a class="n-title" href="https://shidai.thoidai.com.vn/detail-article-761378.html" target="_blank" rel="noopener noreferrer">越中鲜果供应链对接论坛在越南谅山举行</a><p class="n-sum">11月28日，越南工贸部与谅山省人民委员会在谅山联合举办越中鲜果供应链对接论坛，两国主管部门、行业协会及进出口、物流企业参会，议题覆盖产区到消费市场的采收、加工、冷链、检疫和通关全链条。谅山日均约2000辆进出口货车通行、高峰期超2300辆，农产品运输车辆占比超70%；2026年前11个月经该省口岸进出口总额近1183亿美元，约占越南全国10%。友谊关智慧口岸试点预计12月初试运行；广西前10个月鲜果、干果、瓜类及坚果进口额近13.6亿美元。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span>越南《时代》报</span><span>·</span><span>2026-11-28</span><a class="n-link" href="https://shidai.thoidai.com.vn/detail-article-761378.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="超强厄尔尼诺影响加强，今冬冷暖起伏大 11月28日新华社报道，当前厄尔尼诺已发展为有监测记录以来最强事件，10—12月处于峰值期、强度约3.3—3.5℃。国家气候中心预计今冬全国气温总体偏高，但寒潮频次略偏多、冷暖起伏大，北方强降温降雪、南方阶段性低温雨雪冰冻风险突出；江南和华南北部冬季降水偏多5—8成，明春江南、华南春汛风险高。农业农村部已发布应对超强厄尔尼诺的农业防灾减灾技术意见。 新华社" style="--acc:var(--s9)"><a class="n-title" href="https://m.gmw.cn/2026-11/28/content_1304590218.htm" target="_blank" rel="noopener noreferrer">超强厄尔尼诺影响加强，今冬冷暖起伏大</a><p class="n-sum">11月28日新华社报道，当前厄尔尼诺已发展为有监测记录以来最强事件，10—12月处于峰值期、强度约3.3—3.5℃。国家气候中心预计今冬全国气温总体偏高，但寒潮频次略偏多、冷暖起伏大，北方强降温降雪、南方阶段性低温雨雪冰冻风险突出；江南和华南北部冬季降水偏多5—8成，明春江南、华南春汛风险高。农业农村部已发布应对超强厄尔尼诺的农业防灾减灾技术意见。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>新华社</span><span>·</span><span>2026-11-28</span><a class="n-link" href="https://m.gmw.cn/2026-11/28/content_1304590218.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国内" data-search="浙江兰溪发布霜冻蓝色预警，山区果蔬需防冻 11月28日16时34分，浙江金华兰溪市发布霜冻蓝色预警：受冷空气和辐射降温影响，预计29日早晨黄店、女埠、柏社、马涧、横溪、梅江、灵洞等乡镇山区最低气温降至4℃以下，有霜或霜冻，提示对茶叶、果蔬、花卉及时采取防冻害措施。 北京青年报" style="--acc:var(--s9)"><a class="n-title" href="https://news.qq.com/rain/a/20261128A0CLOU00" target="_blank" rel="noopener noreferrer">浙江兰溪发布霜冻蓝色预警，山区果蔬需防冻</a><p class="n-sum">11月28日16时34分，浙江金华兰溪市发布霜冻蓝色预警：受冷空气和辐射降温影响，预计29日早晨黄店、女埠、柏社、马涧、横溪、梅江、灵洞等乡镇山区最低气温降至4℃以下，有霜或霜冻，提示对茶叶、果蔬、花卉及时采取防冻害措施。</p><div class="n-meta"><span class="tag 国内">国内</span><span>北京青年报</span><span>·</span><span>2026-11-28</span><a class="n-link" href="https://news.qq.com/rain/a/20261128A0CLOU00" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-11-29 17:39 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>

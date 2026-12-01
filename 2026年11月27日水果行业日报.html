@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.11.27</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.11.27</b> 星期五</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">11</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">11</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">8</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">3</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">10</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">11月27日农产品批发价格200指数113.14、比昨天升0.18点，6种水果均价6.72元/公斤持平，巨峰葡萄涨3.3%，菠萝、鸭梨分别跌2.6%、2.2%。海运车厘子到港后价格开始松动：空运货2.5kg装2J约240—300元/件、3J约300—360元/件，较上周中后段下降10%—15%，首批17.8吨海运货已进境，12月大量到货后有望明显回落。柑橘走势分化，赣南脐橙产地价1.55—1.98元/斤横盘、秭归0.74—1.43元/斤，砂糖橘尚未放量；云南蓝莓因到货减少反弹10%—20%，越南金枕A3升至360—420元/件。外贸端，秘鲁蓝莓对华出口同比降45.3%，越南榴莲前9个月对华出口占其出口额95.5%；四川简阳柠檬、浙江秀洲阳光玫瑰新季出口接连启动。中央气象台27日继续发布大风蓝色预警，27—28日中东部降温6—8℃、局地10℃以上，果园防冻和运输受阻风险需关注。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="11月27日农产品批发价格200指数113.14，6种水果均价6.72元/公斤持平 农业农村部监测显示，11月27日“农产品批发价格200指数”为113.14，比昨天上升0.18点；“菜篮子”指数113.00、上升0.21点。重点监测的6种水果平均价格6.72元/公斤，与昨天持平；46个品种中巨峰葡萄涨幅居前、上涨3.3%，菠萝、鸭梨分别下降2.6%、2.2%。 农业农村部 农业农村部" style="--acc:var(--s1)"><a class="n-title" href="https://www.moa.gov.cn/xw/zxfb/202611/t20261127_6489804.htm" target="_blank" rel="noopener noreferrer">11月27日农产品批发价格200指数113.14，6种水果均价6.72元/公斤持平</a><p class="n-sum">农业农村部监测显示，11月27日“农产品批发价格200指数”为113.14，比昨天上升0.18点；“菜篮子”指数113.00、上升0.21点。重点监测的6种水果平均价格6.72元/公斤，与昨天持平；46个品种中巨峰葡萄涨幅居前、上涨3.3%，菠萝、鸭梨分别下降2.6%、2.2%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">农业农村部</span><span>农业农村部</span><span>·</span><span>2026-11-27</span><a class="n-link" href="https://www.moa.gov.cn/xw/zxfb/202611/t20261127_6489804.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="秘鲁蓝莓对华出口同比降45.3%，经香港中转量增65.7% 据trackberry基于sunat记录的数据，截至2026/27产季第41周，秘鲁蓝莓对中国内地出口量同比下降45.3%，对香港出口量增长65.7%，两地合计下降29%；香港在两地合计中的份额由约15%升至34.3%，内地仍是最大直接目的地。 秘鲁蓝莓产业 freshplaza" style="--acc:var(--s2)"><a class="n-title" href="https://www.freshplaza.cn/article/9895552/mi-lu-dui-hua-lan-mei-chu-kou-liang-xia-jiang-45-3/" target="_blank" rel="noopener noreferrer">秘鲁蓝莓对华出口同比降45.3%，经香港中转量增65.7%</a><p class="n-sum">据Trackberry基于SUNAT记录的数据，截至2026/27产季第41周，秘鲁蓝莓对中国内地出口量同比下降45.3%，对香港出口量增长65.7%，两地合计下降29%；香港在两地合计中的份额由约15%升至34.3%，内地仍是最大直接目的地。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">秘鲁蓝莓产业</span><span>FreshPlaza</span><span>·</span><span>2026-11-27</span><a class="n-link" href="https://www.freshplaza.cn/article/9895552/mi-lu-dui-hua-lan-mei-chu-kou-liang-xia-jiang-45-3/" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="overseas" data-region="国际" data-search="越南榴莲前9个月出口34.5亿美元，对华占比升至95.5% 越南果蔬协会数据显示，2026年前9个月越南榴莲出口总额约34.5亿美元、同比增长25%，其中对华出口收入占比升至95.5%，较去年同期提高2个百分点。中国仍是越南榴莲几乎唯一的鲜果出口市场，单一市场依赖度进一步上升。 越南榴莲产业 国际商报" style="--acc:var(--s2)"><a class="n-title" href="https://www.farmchina.org.cn/ShowArticles.php?url=VWkDZlw8BjMHNVE0BjECbgdm" target="_blank" rel="noopener noreferrer">越南榴莲前9个月出口34.5亿美元，对华占比升至95.5%</a><p class="n-sum">越南果蔬协会数据显示，2026年前9个月越南榴莲出口总额约34.5亿美元、同比增长25%，其中对华出口收入占比升至95.5%，较去年同期提高2个百分点。中国仍是越南榴莲几乎唯一的鲜果出口市场，单一市场依赖度进一步上升。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">越南榴莲产业</span><span>国际商报</span><span>·</span><span>2026-11-27</span><a class="n-link" href="https://www.farmchina.org.cn/ShowArticles.php?url=VWkDZlw8BjMHNVE0BjECbgdm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="11月27日柑橘行情：赣南脐橙产地价1.55—1.98元/斤横盘，砂糖橘尚未放量 赣南四县产地报价集中在1.55—1.98元/斤（信丰1.98、宁都1.97、寻乌1.76、安远1.55），秭归七个点从0.74铺到1.43元/斤；砂糖橘仅3个销地市场且标注“未放量”，广西早熟产区报价1.60—2.01元/斤。脐橙集中上量但产地价已横盘，销地价格承压。 赣南脐橙、秭归脐橙产区 农资与市场" style="--acc:var(--s3)"><a class="n-title" href="http://www.enongzi.com/news/details/c4d12648-b9a6-46d3-93ef-bfa807cb9665" target="_blank" rel="noopener noreferrer">11月27日柑橘行情：赣南脐橙产地价1.55—1.98元/斤横盘，砂糖橘尚未放量</a><p class="n-sum">赣南四县产地报价集中在1.55—1.98元/斤（信丰1.98、宁都1.97、寻乌1.76、安远1.55），秭归七个点从0.74铺到1.43元/斤；砂糖橘仅3个销地市场且标注“未放量”，广西早熟产区报价1.60—2.01元/斤。脐橙集中上量但产地价已横盘，销地价格承压。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">赣南脐橙、秭归脐橙产区</span><span>农资与市场</span><span>·</span><span>2026-11-27</span><a class="n-link" href="http://www.enongzi.com/news/details/c4d12648-b9a6-46d3-93ef-bfa807cb9665" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="浙江秀洲阳光玫瑰首单出口越南，地头价约12元/公斤 嘉兴秀洲区王店镇晨星农场今年首单水果出口订单启动，精品“阳光玫瑰”葡萄经tir国际专线冷链车直发越南，价格约每公斤12元。农场已取得出境水果果园和出境水果包装厂资质。 晨星农场 看秀洲" style="--acc:var(--s3)"><a class="n-title" href="https://finance.sina.cn/2026-11-26/detail-inizzftp1466161.d.html" target="_blank" rel="noopener noreferrer">浙江秀洲阳光玫瑰首单出口越南，地头价约12元/公斤</a><p class="n-sum">嘉兴秀洲区王店镇晨星农场今年首单水果出口订单启动，精品“阳光玫瑰”葡萄经TIR国际专线冷链车直发越南，价格约每公斤12元。农场已取得出境水果果园和出境水果包装厂资质。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">晨星农场</span><span>看秀洲</span><span>·</span><span>2026-11-26</span><a class="n-link" href="https://finance.sina.cn/2026-11-26/detail-inizzftp1466161.d.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="四川简阳柠檬新季开摘，2025年出口约8000吨、出口额超1亿元 简阳雷家镇柠檬进入2026采摘季，雷家农副产品出口总部基地正分拣包装；产品已进入俄罗斯、泰国、新加坡、马来西亚等20多个国家，2025年组织出口约8000吨、出口额超1亿元。自动化分拣线日处理七八万斤，最快采摘当天即可报关报检。 简阳市格林兰农业开发有限公司 中国新闻网" style="--acc:var(--s3)"><a class="n-title" href="https://finance.sina.com.cn/roll/2026-11-27/doc-inkacvhk7940321.shtml" target="_blank" rel="noopener noreferrer">四川简阳柠檬新季开摘，2025年出口约8000吨、出口额超1亿元</a><p class="n-sum">简阳雷家镇柠檬进入2026采摘季，雷家农副产品出口总部基地正分拣包装；产品已进入俄罗斯、泰国、新加坡、马来西亚等20多个国家，2025年组织出口约8000吨、出口额超1亿元。自动化分拣线日处理七八万斤，最快采摘当天即可报关报检。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">简阳市格林兰农业开发有限公司</span><span>中国新闻网</span><span>·</span><span>2026-11-27</span><a class="n-link" href="https://finance.sina.com.cn/roll/2026-11-27/doc-inkacvhk7940321.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="广西灵山首条nfc果浆果汁线满产，拿下日本130吨订单 钦州市首条nfc果浆果汁生产线在灵山县武利镇钦惠农业果浆厂全速运转，配套建成钦州首条hpp超高压低温灭菌线，可加工30多种果蔬。产品直供国内头部茶饮品牌，并已获日本企业130吨订单；工厂今年4月投产，目前产值达2000万元。 钦惠农业 国际在线" style="--acc:var(--s4)"><a class="n-title" href="https://gx.cri.cn/n/20261127/1ae497a9-88fc-4658-b94b-239620d7a999.html" target="_blank" rel="noopener noreferrer">广西灵山首条NFC果浆果汁线满产，拿下日本130吨订单</a><p class="n-sum">钦州市首条NFC果浆果汁生产线在灵山县武利镇钦惠农业果浆厂全速运转，配套建成钦州首条HPP超高压低温灭菌线，可加工30多种果蔬。产品直供国内头部茶饮品牌，并已获日本企业130吨订单；工厂今年4月投产，目前产值达2000万元。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">钦惠农业</span><span>国际在线</span><span>·</span><span>2026-11-27</span><a class="n-link" href="https://gx.cri.cn/n/20261127/1ae497a9-88fc-4658-b94b-239620d7a999.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="首批海运智利车厘子到港，12月大量到货后价格有望明显回落 首批17.8吨海运智利车厘子11月23日经深圳湾口岸进境，海运成本约为空运的十分之一（5公斤箱运费20多元，空运约200元）。12月起车厘子快船陆续到港，市场预计大量到货后价格明显回落。 智利车厘子进口商 央视财经" style="--acc:var(--s7)"><a class="n-title" href="https://news.fznews.com.cn/gngj/20261127/CtJa03DTIg.shtml" target="_blank" rel="noopener noreferrer">首批海运智利车厘子到港，12月大量到货后价格有望明显回落</a><p class="n-sum">首批17.8吨海运智利车厘子11月23日经深圳湾口岸进境，海运成本约为空运的十分之一（5公斤箱运费20多元，空运约200元）。12月起车厘子快船陆续到港，市场预计大量到货后价格明显回落。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">智利车厘子进口商</span><span>央视财经</span><span>·</span><span>2026-11-27</span><a class="n-link" href="https://news.fznews.com.cn/gngj/20261127/CtJa03DTIg.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="第48周进口水果行情：空运车厘子降价10%—15%，云南蓝莓、越南榴莲反弹 智利空运车厘子到货量大增，2.5kg装2j约240—300元/件、3j约300—360元/件，较上周中后段下降10%—15%。云南蓝莓因到货减少，18mm+规格回升至95—100元/件、整体涨10%—20%；越南金枕a3升至360—420元/件，同样上涨10%—20%。 进口水果批发市场 freshplaza" style="--acc:var(--s7)"><a class="n-title" href="https://www.freshplaza.cn/article/9897007/kong-yun-che-li-zi-da-liang-dao-huo-lan-mei-xing-qing-shang-yang/" target="_blank" rel="noopener noreferrer">第48周进口水果行情：空运车厘子降价10%—15%，云南蓝莓、越南榴莲反弹</a><p class="n-sum">智利空运车厘子到货量大增，2.5kg装2J约240—300元/件、3J约300—360元/件，较上周中后段下降10%—15%。云南蓝莓因到货减少，18mm+规格回升至95—100元/件、整体涨10%—20%；越南金枕A3升至360—420元/件，同样上涨10%—20%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">进口水果批发市场</span><span>FreshPlaza</span><span>·</span><span>2026-11-27</span><a class="n-link" href="https://www.freshplaza.cn/article/9897007/kong-yun-che-li-zi-da-liang-dao-huo-lan-mei-xing-qing-shang-yang/" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="中国—东盟经贸中心组织东盟采购商赴川渝对接，达成190余项合作意向 30余家东盟采购商11月18—21日赴成都、重庆对接，围绕电子信息、汽摩零部件、储能和大宗农产品等达成合作意向190余项。成都“出海东盟（泰国、越南）”专场形成70项意向，重庆对接会达成120余项；重庆市贸促会还与菲律宾达沃市、卡加延德奥罗市工商会签约。 中国—东盟经贸中心 人民网广西频道" style="--acc:var(--s8)"><a class="n-title" href="http://gx.people.com.cn/n2/2026/1126/c390645-41762017.html" target="_blank" rel="noopener noreferrer">中国—东盟经贸中心组织东盟采购商赴川渝对接，达成190余项合作意向</a><p class="n-sum">30余家东盟采购商11月18—21日赴成都、重庆对接，围绕电子信息、汽摩零部件、储能和大宗农产品等达成合作意向190余项。成都“出海东盟（泰国、越南）”专场形成70项意向，重庆对接会达成120余项；重庆市贸促会还与菲律宾达沃市、卡加延德奥罗市工商会签约。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">中国—东盟经贸中心</span><span>人民网广西频道</span><span>·</span><span>2026-11-26</span><a class="n-link" href="http://gx.people.com.cn/n2/2026/1126/c390645-41762017.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="中央气象台：冷空气继续影响中东部，局地降温10℃以上 11月27—28日，内蒙古中东部、华北、东北、黄淮、江淮等地气温下降6—8℃，东北地区东部局地降温10℃以上，并伴4—6级风、阵风7—9级；新疆北部、黑龙江、吉林北部等地有小到中雪或雨夹雪，局地大到暴雪。中央气象台27日继续发布大风蓝色预警。 中央气象台 中国气象局" style="--acc:var(--s9)"><a class="n-title" href="https://m.gmw.cn/2026-11/27/content_1304589765.htm" target="_blank" rel="noopener noreferrer">中央气象台：冷空气继续影响中东部，局地降温10℃以上</a><p class="n-sum">11月27—28日，内蒙古中东部、华北、东北、黄淮、江淮等地气温下降6—8℃，东北地区东部局地降温10℃以上，并伴4—6级风、阵风7—9级；新疆北部、黑龙江、吉林北部等地有小到中雪或雨夹雪，局地大到暴雪。中央气象台27日继续发布大风蓝色预警。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">中央气象台</span><span>中国气象局</span><span>·</span><span>2026-11-27</span><a class="n-link" href="https://m.gmw.cn/2026-11/27/content_1304589765.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-11-27 18:14 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>

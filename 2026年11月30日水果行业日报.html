@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.11.30</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.11.30</b> 星期一</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">12</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">2</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">11</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">1</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">12</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">11月30日，柑橘进入集中上市期：丹江口30万亩武当蜜橘总产量突破42万吨，当地设立1000万元产业基金、国企按不低于0.35元/斤托底收购；全国柑橘销地均价6.01元/公斤，砂糖橘13个市场报价4—18元/公斤。车厘子方面，东方海外OOCL“Chancay”轮11月28日在智利圣安东尼奥装货、30日离港，本季计划开行6班直航上海、航程约23天。加工端，湖北福滋源23.7亿元果蔬深加工项目投产，日需柑橘原果1200吨。渠道端，拼多多“新鲜日期”服务规范30日生效，百果园深圳创始店重装为“月亮综合店”。出口与气象方面，永春芦柑首批42吨发往印度尼西亚、新产季开启；福建永安发布霜冻蓝色预警。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="百果园深圳创始店重装为“月亮综合店”，六大业态融合 11月29日报道，百果园将深圳创始店重新装修为“月亮综合店”，在水果零售之外新增果切果饮、果咖、水果烘焙、精品果礼和休闲区五大板块，合计覆盖六大业态。报道提及公司近两年累计亏损约7亿元、累计关闭1600多家门店，此次改造意在用消费频次更高、毛利空间更大的品类调整单店收入结构。 百果园 山东财经网" style="--acc:var(--s1)"><a class="n-title" href="https://www.sdenews.cn/html/2026/11/29/542852.shtml" target="_blank" rel="noopener noreferrer">百果园深圳创始店重装为“月亮综合店”，六大业态融合</a><p class="n-sum">11月29日报道，百果园将深圳创始店重新装修为“月亮综合店”，在水果零售之外新增果切果饮、果咖、水果烘焙、精品果礼和休闲区五大板块，合计覆盖六大业态。报道提及公司近两年累计亏损约7亿元、累计关闭1600多家门店，此次改造意在用消费频次更高、毛利空间更大的品类调整单店收入结构。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">百果园</span><span>山东财经网</span><span>·</span><span>2026-11-29</span><a class="n-link" href="https://www.sdenews.cn/html/2026/11/29/542852.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="oocl“chancay”轮启运智利樱桃，本季6班直航上海 11月28日，东方海外（oocl）运营的集装箱船“chancay”轮驶抵智利圣安东尼奥国际码头，开始装载出口亚洲市场的智利樱桃，计划11月30日离港。该轮投入2026—2027产季cherry express樱桃快运服务，本季计划从圣安东尼奥港安排6个班次连接中国上海，海上运输约23天，船舶配备约2000个冷藏箱插座。 维度网" style="--acc:var(--s2)"><a class="n-title" href="https://www.wedoany.com/shortnews/529246.html" target="_blank" rel="noopener noreferrer">OOCL“Chancay”轮启运智利樱桃，本季6班直航上海</a><p class="n-sum">11月28日，东方海外（OOCL）运营的集装箱船“Chancay”轮驶抵智利圣安东尼奥国际码头，开始装载出口亚洲市场的智利樱桃，计划11月30日离港。该轮投入2026—2027产季Cherry Express樱桃快运服务，本季计划从圣安东尼奥港安排6个班次连接中国上海，海上运输约23天，船舶配备约2000个冷藏箱插座。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span>维度网</span><span>·</span><span>2026-11-30</span><a class="n-link" href="https://www.wedoany.com/shortnews/529246.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="丹江口42万吨武当蜜橘集中上市，国企0.35元/斤托底收购 11月29日，丹江口市召开2026武当蜜橘销售第二场新闻发布会：今年全市30万亩柑橘总产量突破42万吨，涉及2.8万户近10万橘农。当地设立1000万元柑橘产业专项基金，市属国企对困难橘农按不低于0.35元/斤应收尽收，并推出柑橘价格保险、扩容深加工（明年全市加工能力接近15万吨）；武当蜜橘经海关绿色通道出口俄罗斯、哈萨克斯坦，出口量已达往年全年的1.8倍。 极目新闻" style="--acc:var(--s3)"><a class="n-title" href="https://www.ctdsb.net/c1676_202611/2917849.html" target="_blank" rel="noopener noreferrer">丹江口42万吨武当蜜橘集中上市，国企0.35元/斤托底收购</a><p class="n-sum">11月29日，丹江口市召开2026武当蜜橘销售第二场新闻发布会：今年全市30万亩柑橘总产量突破42万吨，涉及2.8万户近10万橘农。当地设立1000万元柑橘产业专项基金，市属国企对困难橘农按不低于0.35元/斤应收尽收，并推出柑橘价格保险、扩容深加工（明年全市加工能力接近15万吨）；武当蜜橘经海关绿色通道出口俄罗斯、哈萨克斯坦，出口量已达往年全年的1.8倍。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>极目新闻</span><span>·</span><span>2026-11-29</span><a class="n-link" href="https://www.ctdsb.net/c1676_202611/2917849.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="云南盐津近万亩柑橘错峰上市，金秋砂糖橘10月底开园 11月29日报道，云南昭通盐津县庙坝镇、柿子镇近万亩柑橘陆续成熟。庙坝镇主打10月底开园的金秋砂糖橘，果径可达50—60毫米、大于普通砂糖橘的25—30毫米；柿子镇晚熟椪柑11月底接续采收，形成错峰上市。果园同步打通线下采摘、同城配送、快递外销等多条渠道。 农民日报客户端" style="--acc:var(--s3)"><a class="n-title" href="https://www.farmer.com.cn/2026/11/29/991035204.html" target="_blank" rel="noopener noreferrer">云南盐津近万亩柑橘错峰上市，金秋砂糖橘10月底开园</a><p class="n-sum">11月29日报道，云南昭通盐津县庙坝镇、柿子镇近万亩柑橘陆续成熟。庙坝镇主打10月底开园的金秋砂糖橘，果径可达50—60毫米、大于普通砂糖橘的25—30毫米；柿子镇晚熟椪柑11月底接续采收，形成错峰上市。果园同步打通线下采摘、同城配送、快递外销等多条渠道。</p><div class="n-meta"><span class="tag 国内">国内</span><span>农民日报客户端</span><span>·</span><span>2026-11-29</span><a class="n-link" href="https://www.farmer.com.cn/2026/11/29/991035204.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="贵州三都1.96万亩砂糖橘上市，产业路716公里直通果园 11月29日报道，贵州三都水族自治县砂糖橘陆续成熟上市，全县橘类种植面积1.96万亩、预计亩产1620公斤、较去年增长2.6%。全县建成产业路716公里，鲜果即采即运，主要销往东北、北京、上海、广州、深圳；周覃镇种植大户今年果园产量约150万斤。 黔南日报" style="--acc:var(--s3)"><a class="n-title" href="http://paper.qntv.net/html/2026-11/29/content_52008_20063804.htm" target="_blank" rel="noopener noreferrer">贵州三都1.96万亩砂糖橘上市，产业路716公里直通果园</a><p class="n-sum">11月29日报道，贵州三都水族自治县砂糖橘陆续成熟上市，全县橘类种植面积1.96万亩、预计亩产1620公斤、较去年增长2.6%。全县建成产业路716公里，鲜果即采即运，主要销往东北、北京、上海、广州、深圳；周覃镇种植大户今年果园产量约150万斤。</p><div class="n-meta"><span class="tag 国内">国内</span><span>黔南日报</span><span>·</span><span>2026-11-29</span><a class="n-link" href="http://paper.qntv.net/html/2026-11/29/content_52008_20063804.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="湖北福滋源百万吨果蔬深加工项目投产，日消化柑橘1200吨 11月30日报道，湖北福滋源食品百万吨级绿色生态果蔬深加工及智慧冷链物流仓储项目在枝江安福寺食品工业园正式投产，总投资23.7亿元、占地106亩。鲜橙经分选、清洗、杯榨、浓缩等工序制成nfc果汁和浓缩果汁，每天需柑橘原果1200吨、日产浓缩果汁80吨、年产量可达1.5万吨，产品出口欧洲、东南亚等地。 新浪财经（枝江发布）" style="--acc:var(--s4)"><a class="n-title" href="https://finance.sina.com.cn/wm/2026-11-30/doc-inkannmr3247955.shtml" target="_blank" rel="noopener noreferrer">湖北福滋源百万吨果蔬深加工项目投产，日消化柑橘1200吨</a><p class="n-sum">11月30日报道，湖北福滋源食品百万吨级绿色生态果蔬深加工及智慧冷链物流仓储项目在枝江安福寺食品工业园正式投产，总投资23.7亿元、占地106亩。鲜橙经分选、清洗、杯榨、浓缩等工序制成NFC果汁和浓缩果汁，每天需柑橘原果1200吨、日产浓缩果汁80吨、年产量可达1.5万吨，产品出口欧洲、东南亚等地。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>新浪财经（枝江发布）</span><span>·</span><span>2026-11-30</span><a class="n-link" href="https://finance.sina.com.cn/wm/2026-11-30/doc-inkannmr3247955.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-supermarket" data-title="🏪 商超" style="--acc:var(--s5)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s5)"></span>🏪 商超</div></div><div class="seg-list"><article class="n-card" data-seg="supermarket" data-region="国内" data-search="12月1日起龙眼、柠檬、冬枣等一批水果国标实施 11月30日食品伙伴网更新标准汇总，12月1日起一批水果推荐性国家标准实施，包括gb/t 31735-2026《龙眼》、gb/t 29370-2026《柠檬》、gb/t 27659-2026《无籽西瓜分等分级》、gb/t 19970-2026《无核白葡萄》、gb/t 32714-2026《冬枣》、gb/t 47736-2026《山楂等级规格》，内容涉及质量要求、分等分级、检验规则及包装标识，适用于鲜果收购、销售和商品流通。 食品伙伴网" style="--acc:var(--s5)"><a class="n-title" href="https://down.foodmate.net/info/sort/5/46562.html" target="_blank" rel="noopener noreferrer">12月1日起龙眼、柠檬、冬枣等一批水果国标实施</a><p class="n-sum">11月30日食品伙伴网更新标准汇总，12月1日起一批水果推荐性国家标准实施，包括GB/T 31735-2026《龙眼》、GB/T 29370-2026《柠檬》、GB/T 27659-2026《无籽西瓜分等分级》、GB/T 19970-2026《无核白葡萄》、GB/T 32714-2026《冬枣》、GB/T 47736-2026《山楂等级规格》，内容涉及质量要求、分等分级、检验规则及包装标识，适用于鲜果收购、销售和商品流通。</p><div class="n-meta"><span class="tag 国内">国内</span><span>食品伙伴网</span><span>·</span><span>2026-11-30</span><a class="n-link" href="https://down.foodmate.net/info/sort/5/46562.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-ecommerce" data-title="🛍️ 电商" style="--acc:var(--s6)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s6)"></span>🛍️ 电商</div></div><div class="seg-list"><article class="n-card" data-seg="ecommerce" data-region="国内" data-search="拼多多“新鲜日期”服务规范11月30日生效，覆盖新鲜蔬果 拼多多新增“新鲜日期”服务条款自11月30日生效，适用于粮油米面、南北干货、调味品、零食坚果、咖啡麦片、奶粉辅食、茶、水产肉类及新鲜蔬果等类目。平台按保质期分级设定签收时点与生产日期间隔：保质期15天及以内不得超过1/2，16—30天不得超过1/3，超过30天不得超过1/5；商家未履约可支持退款，并按实付金额10%赔付，最低3元、最高20元。 拼多多 新浪科技（亿邦动力）" style="--acc:var(--s6)"><a class="n-title" href="https://finance.sina.cn/tech/2026-11-30/detail-inkanwzh8034709.d.html" target="_blank" rel="noopener noreferrer">拼多多“新鲜日期”服务规范11月30日生效，覆盖新鲜蔬果</a><p class="n-sum">拼多多新增“新鲜日期”服务条款自11月30日生效，适用于粮油米面、南北干货、调味品、零食坚果、咖啡麦片、奶粉辅食、茶、水产肉类及新鲜蔬果等类目。平台按保质期分级设定签收时点与生产日期间隔：保质期15天及以内不得超过1/2，16—30天不得超过1/3，超过30天不得超过1/5；商家未履约可支持退款，并按实付金额10%赔付，最低3元、最高20元。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">拼多多</span><span>新浪科技（亿邦动力）</span><span>·</span><span>2026-11-30</span><a class="n-link" href="https://finance.sina.cn/tech/2026-11-30/detail-inkanwzh8034709.d.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="11月30日柑橘行情：砂糖橘集中铺开，销地均价6.01元/公斤 11月30日，农产品批发价格200指数113.57、涨0.43点；重点监测6种水果均价6.67元/公斤、环比跌0.7%，由持平转跌。柑橘111条销地报价算术均值6.01元/公斤；砂糖橘13个市场报价4.00—18.00元/公斤，蜜桔1.20—11.00元/公斤，柚子最低0.95元/公斤。当日有效报价132行，为上一交易日65行的两倍，砂糖橘成为品类中差价最大者。 农资与市场" style="--acc:var(--s7)"><a class="n-title" href="https://www.enongzi.com/news/details?id=cd4cf0f2-ffc7-4433-a888-1f8adcd39985" target="_blank" rel="noopener noreferrer">11月30日柑橘行情：砂糖橘集中铺开，销地均价6.01元/公斤</a><p class="n-sum">11月30日，农产品批发价格200指数113.57、涨0.43点；重点监测6种水果均价6.67元/公斤、环比跌0.7%，由持平转跌。柑橘111条销地报价算术均值6.01元/公斤；砂糖橘13个市场报价4.00—18.00元/公斤，蜜桔1.20—11.00元/公斤，柚子最低0.95元/公斤。当日有效报价132行，为上一交易日65行的两倍，砂糖橘成为品类中差价最大者。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>农资与市场</span><span>·</span><span>2026-11-30</span><a class="n-link" href="https://www.enongzi.com/news/details?id=cd4cf0f2-ffc7-4433-a888-1f8adcd39985" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="苹果冷库出库慢于去年同期，广东三大市场到车仅50—60辆 11月30日我的钢铁网周报显示，11月19—25日全国苹果现货市场稳中偏弱，冷库出库量低于去年同期；西部产区价格略有走弱、交易氛围冷清，山东产区库内交易不多，广东三大批发市场到车量维持在50—60辆区间、终端消费疲弱。报告判断库存拐点已确认、现货稳中偏弱。 我的钢铁网（东方财富转载）" style="--acc:var(--s7)"><a class="n-title" href="https://qhweb.eastmoney.com/news/202611303942873614.html" target="_blank" rel="noopener noreferrer">苹果冷库出库慢于去年同期，广东三大市场到车仅50—60辆</a><p class="n-sum">11月30日我的钢铁网周报显示，11月19—25日全国苹果现货市场稳中偏弱，冷库出库量低于去年同期；西部产区价格略有走弱、交易氛围冷清，山东产区库内交易不多，广东三大批发市场到车量维持在50—60辆区间、终端消费疲弱。报告判断库存拐点已确认、现货稳中偏弱。</p><div class="n-meta"><span class="tag 国内">国内</span><span>我的钢铁网（东方财富转载）</span><span>·</span><span>2026-11-30</span><a class="n-link" href="https://qhweb.eastmoney.com/news/202611303942873614.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国内" data-search="永春芦柑新产季出口开启，首批42吨发往印度尼西亚 11月30日报道，经泉州海关监管，福建省永春聚富果品有限公司一批42吨永春芦柑装柜启运，发往印度尼西亚，标志着2026—2027年永春柑橘出口新产季正式开启。2025—2026年产季，泉州海关共监管出口永春柑橘7.03万吨、同比增长30.2%，创近5个出口产季新高；通过推广沃柑等晚熟品种，柑橘出口期由4个多月延长至8个多月。 泉州晚报" style="--acc:var(--s8)"><a class="n-title" href="https://www.qzwb.com/gb/content/2026-11/30/content_9264545.htm" target="_blank" rel="noopener noreferrer">永春芦柑新产季出口开启，首批42吨发往印度尼西亚</a><p class="n-sum">11月30日报道，经泉州海关监管，福建省永春聚富果品有限公司一批42吨永春芦柑装柜启运，发往印度尼西亚，标志着2026—2027年永春柑橘出口新产季正式开启。2025—2026年产季，泉州海关共监管出口永春柑橘7.03万吨、同比增长30.2%，创近5个出口产季新高；通过推广沃柑等晚熟品种，柑橘出口期由4个多月延长至8个多月。</p><div class="n-meta"><span class="tag 国内">国内</span><span>泉州晚报</span><span>·</span><span>2026-11-30</span><a class="n-link" href="https://www.qzwb.com/gb/content/2026-11/30/content_9264545.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="福建永安发布霜冻蓝色预警，高海拔乡镇最低气温低于4℃ 11月30日17时16分，福建三明永安市气象台继续发布霜冻蓝色预警信号：受冷空气影响，预计当天夜里到次日早晨，上坪乡、青水畲族乡、罗坊乡等高海拔乡镇最低气温低于4℃，有霜或霜冻，提示对农作物、果蔬、花卉及时采取防冻害措施。 中央气象台" style="--acc:var(--s9)"><a class="n-title" href="http://m.nmc.cn/publish/alarm/35048141600000_20261130171600.html" target="_blank" rel="noopener noreferrer">福建永安发布霜冻蓝色预警，高海拔乡镇最低气温低于4℃</a><p class="n-sum">11月30日17时16分，福建三明永安市气象台继续发布霜冻蓝色预警信号：受冷空气影响，预计当天夜里到次日早晨，上坪乡、青水畲族乡、罗坊乡等高海拔乡镇最低气温低于4℃，有霜或霜冻，提示对农作物、果蔬、花卉及时采取防冻害措施。</p><div class="n-meta"><span class="tag 国内">国内</span><span>中央气象台</span><span>·</span><span>2026-11-30</span><a class="n-link" href="http://m.nmc.cn/publish/alarm/35048141600000_20261130171600.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-11-30 17:37 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>
