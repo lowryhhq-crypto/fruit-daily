@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.12.10</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.12.10</b> 星期四</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">15</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">14</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">12</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">3</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">14</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">12月10日，智利海运车厘子集中到货，宁波首批海运黄车（J级、8.8斤装）批发价660元/箱，黄车“雷尼尔”2J由上市初2,000元/箱跌至约750元、跌超六成，商家预计12月13日下一船到港后继续下探。苹果高库存压力未解，截至12月9日全国主产区冷库库存975.35万吨、周减4.94万吨，去库仍慢；柑橘同步放量，12月10日全国97处销地均价6.07元/公斤、内地20省5.16元/公斤，行情缺乏上涨动力。产业端，宜昌柑橘前11个月出口22.1万吨、同比增81.1%至36国，河南草莓种植20余万亩、全产业链产值破百亿元，云南芒市9,300余亩冬季蓝莓进入采收。国际上，佳沛董事会批准首个自花授粉绿果品种Green146商业化、2027年4月发放350公顷授权；南非零关税实施后第三季度对华农产品出口同比增约48%。寒潮持续影响产区，宜昌200多万亩柑橘园开展涂白培土防冻，土耳其科赞柑橘产区气温降至-1℃、果农连夜防霜。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="宏辉果蔬拟回购1亿—1.5亿元，价格上限11.70元/股 12月10日晚间宏辉果蔬公告，董事会审议通过以集中竞价交易方式回购股份，资金总额不低于1亿元、不高于1.5亿元，回购价格不超过11.70元/股，用于员工持股计划或股权激励，实施期限不超过12个月；按上限测算预计回购约1,282.05万股、约占公司总股本2.11%。 宏辉果蔬 搜狐财经" style="--acc:var(--s1)"><a class="n-title" href="https://news.sohu.com/a/1112980221_120988533" target="_blank" rel="noopener noreferrer">宏辉果蔬拟回购1亿—1.5亿元，价格上限11.70元/股</a><p class="n-sum">12月10日晚间宏辉果蔬公告，董事会审议通过以集中竞价交易方式回购股份，资金总额不低于1亿元、不高于1.5亿元，回购价格不超过11.70元/股，用于员工持股计划或股权激励，实施期限不超过12个月；按上限测算预计回购约1,282.05万股、约占公司总股本2.11%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">宏辉果蔬</span><span>搜狐财经</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://news.sohu.com/a/1112980221_120988533" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="domestic" data-region="国内" data-search="安德利果汁12月9日回购9.6万股a股，耗资418.04万元 12月9日安德利果汁（02218.hk）在上海证券交易所回购96,000股a股，耗资418.04万元，回购股份拟作为库存股用于员工持股计划或股权激励。 安德利果汁 壹览商业" style="--acc:var(--s1)"><a class="n-title" href="https://www.yilantop.com/news/114266" target="_blank" rel="noopener noreferrer">安德利果汁12月9日回购9.6万股A股，耗资418.04万元</a><p class="n-sum">12月9日安德利果汁（02218.HK）在上海证券交易所回购96,000股A股，耗资418.04万元，回购股份拟作为库存股用于员工持股计划或股权激励。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">安德利果汁</span><span>壹览商业</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://www.yilantop.com/news/114266" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="佳沛董事会批准green146商业化，2027年4月发放350公顷授权 12月10日佳沛（zespri）宣布，董事会正式批准向新西兰种植户授权全新绿果品种green146。该品种在最大规模商业化前试验中产量高于现有绿果、更耐暖气候、口感更甜且更稳定，是佳沛首个实现商业化的雌雄同花（自花授粉）品种；公司将于2027年4月通过固定价格分配机制发放总计350公顷种植授权。 佳沛 zespri 亚洲水果 asiafruit" style="--acc:var(--s2)"><a class="n-title" href="https://asiafruitchina.net/33224.html" target="_blank" rel="noopener noreferrer">佳沛董事会批准Green146商业化，2027年4月发放350公顷授权</a><p class="n-sum">12月10日佳沛（Zespri）宣布，董事会正式批准向新西兰种植户授权全新绿果品种Green146。该品种在最大规模商业化前试验中产量高于现有绿果、更耐暖气候、口感更甜且更稳定，是佳沛首个实现商业化的雌雄同花（自花授粉）品种；公司将于2027年4月通过固定价格分配机制发放总计350公顷种植授权。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">佳沛 Zespri</span><span>亚洲水果 Asiafruit</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://asiafruitchina.net/33224.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="宜昌柑橘前11个月出口22.1万吨、同比增81.1%，远销36国 12月10日宜昌海关数据显示，今年前11个月宜昌柑橘类产品出口量达22.1万吨、货值11.34亿元，同比分别增长81.1%和70.1%，远销全球36个国家；当阳市王店镇蜜橘主要销往朝鲜、俄罗斯和东南亚，今年以来已销售400吨。 宜昌柑橘 宜昌市人民政府" style="--acc:var(--s3)"><a class="n-title" href="https://www.yichang.gov.cn/html/zhengwuyizhantong/zhengwuzixun/jinriyaowen/2026/1210/1081017.html" target="_blank" rel="noopener noreferrer">宜昌柑橘前11个月出口22.1万吨、同比增81.1%，远销36国</a><p class="n-sum">12月10日宜昌海关数据显示，今年前11个月宜昌柑橘类产品出口量达22.1万吨、货值11.34亿元，同比分别增长81.1%和70.1%，远销全球36个国家；当阳市王店镇蜜橘主要销往朝鲜、俄罗斯和东南亚，今年以来已销售400吨。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">宜昌柑橘</span><span>宜昌市人民政府</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://www.yichang.gov.cn/html/zhengwuyizhantong/zhengwuzixun/jinriyaowen/2026/1210/1081017.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="云南芒市9,300余亩冬季蓝莓进入采收期 12月10日新华社报道，云南德宏傣族景颇族自治州芒市9,300余亩冬季蓝莓陆续成熟，依托暖冬气候成熟期集中在12月至次年3月，鲜果销往北京、上海、广州等20多个城市。 芒市蓝莓 新华社（网易号）" style="--acc:var(--s3)"><a class="n-title" href="https://www.163.com/dy/article/LDPILVSU05346RC6.html" target="_blank" rel="noopener noreferrer">云南芒市9,300余亩冬季蓝莓进入采收期</a><p class="n-sum">12月10日新华社报道，云南德宏傣族景颇族自治州芒市9,300余亩冬季蓝莓陆续成熟，依托暖冬气候成熟期集中在12月至次年3月，鲜果销往北京、上海、广州等20多个城市。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">芒市蓝莓</span><span>新华社（网易号）</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://www.163.com/dy/article/LDPILVSU05346RC6.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="河南草莓种植20余万亩、全产业链产值破百亿元 12月10日《河南日报》报道，河南草莓种植面积达20余万亩、全产业链产值突破百亿元，在全国鲜果草莓市场占有重要地位；但存在“大而不强、多而不优”问题，下一步将加快“中莓”系列品种选育、健全脱毒种苗繁育体系、推进标准化生产并打造“中原草莓”区域公共品牌。 河南草莓 河南日报" style="--acc:var(--s3)"><a class="n-title" href="https://newpaper.dahe.cn/hnrb/html/2026-12/10/content_12_1823652.htm" target="_blank" rel="noopener noreferrer">河南草莓种植20余万亩、全产业链产值破百亿元</a><p class="n-sum">12月10日《河南日报》报道，河南草莓种植面积达20余万亩、全产业链产值突破百亿元，在全国鲜果草莓市场占有重要地位；但存在“大而不强、多而不优”问题，下一步将加快“中莓”系列品种选育、健全脱毒种苗繁育体系、推进标准化生产并打造“中原草莓”区域公共品牌。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">河南草莓</span><span>河南日报</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://newpaper.dahe.cn/hnrb/html/2026-12/10/content_12_1823652.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="二连浩特口岸前11个月出口果蔬17.84万吨，同比增13.3% 12月10日新华社报道，19辆冷藏集装箱货车满载香蕉、葡萄、芹菜、西蓝花等新鲜果蔬经二连浩特公路口岸出口蒙古国；今年1至11月二连海关累计监管出口果蔬17.84万吨、货值4.57亿元，同比分别增长13.3%和47%，海关“绿色通道”使农产品通关时间压缩30%。 二连浩特口岸 新华社（网易号）" style="--acc:var(--s3)"><a class="n-title" href="https://www.163.com/dy/article/LDQ6VTH405346RC6.html" target="_blank" rel="noopener noreferrer">二连浩特口岸前11个月出口果蔬17.84万吨，同比增13.3%</a><p class="n-sum">12月10日新华社报道，19辆冷藏集装箱货车满载香蕉、葡萄、芹菜、西蓝花等新鲜果蔬经二连浩特公路口岸出口蒙古国；今年1至11月二连海关累计监管出口果蔬17.84万吨、货值4.57亿元，同比分别增长13.3%和47%，海关“绿色通道”使农产品通关时间压缩30%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">二连浩特口岸</span><span>新华社（网易号）</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://www.163.com/dy/article/LDQ6VTH405346RC6.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-supermarket" data-title="🏪 商超" style="--acc:var(--s5)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s5)"></span>🏪 商超</div></div><div class="seg-list"><article class="n-card" data-seg="supermarket" data-region="国内" data-search="“秀山秀橙”首次产地直发胖东来超市供应链 12月9日报道，重庆秀山土家族苗族自治县石堤镇一批爱媛46号柑橘从高桥村发车，以产地直发方式首次进入胖东来超市供应链；胖东来对果蔬农残检测、果径糖度、溯源体系设全链条要求，每批次须检测合格方可上架，产品信息可追溯。 胖东来 中国日报网" style="--acc:var(--s5)"><a class="n-title" href="https://cnews.chinadaily.com.cn/a/202612/09/WS6b19184be4b0e14252fd069e.html" target="_blank" rel="noopener noreferrer">“秀山秀橙”首次产地直发胖东来超市供应链</a><p class="n-sum">12月9日报道，重庆秀山土家族苗族自治县石堤镇一批爱媛46号柑橘从高桥村发车，以产地直发方式首次进入胖东来超市供应链；胖东来对果蔬农残检测、果径糖度、溯源体系设全链条要求，每批次须检测合格方可上架，产品信息可追溯。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">胖东来</span><span>中国日报网</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://cnews.chinadaily.com.cn/a/202612/09/WS6b19184be4b0e14252fd069e.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-ecommerce" data-title="🛍️ 电商" style="--acc:var(--s6)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s6)"></span>🛍️ 电商</div></div><div class="seg-list"><article class="n-card" data-seg="ecommerce" data-region="国内" data-search="阿里乡村可持续农业大会：全国盒马村已超100个 12月9日消息，阿里公益联合盒马、天猫超市、淘宝天猫食品生鲜行业及飞猪举办乡村可持续农业大会，发布“年度优秀盒马村”“年度乡村臻选好物”“年度县域溯源好产地”名单；目前全国盒马村已超过100个，分布在23个省份、92个区县，其中32个为有机盒马村，过去十年淘天平台农产品销售额超2万亿元。 阿里巴巴/盒马 电商派" style="--acc:var(--s6)"><a class="n-title" href="https://www.pai.com.cn/news/01m9cxh80vw7gevwym2e3hw7sr" target="_blank" rel="noopener noreferrer">阿里乡村可持续农业大会：全国盒马村已超100个</a><p class="n-sum">12月9日消息，阿里公益联合盒马、天猫超市、淘宝天猫食品生鲜行业及飞猪举办乡村可持续农业大会，发布“年度优秀盒马村”“年度乡村臻选好物”“年度县域溯源好产地”名单；目前全国盒马村已超过100个，分布在23个省份、92个区县，其中32个为有机盒马村，过去十年淘天平台农产品销售额超2万亿元。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">阿里巴巴/盒马</span><span>电商派</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://www.pai.com.cn/news/01m9cxh80vw7gevwym2e3hw7sr" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="宁波首批海运车厘子到货，黄车一箱跌价超六成 12月10日宁波报道，首批海运黄车厘子（j级、8.8斤装）批发价660元/箱，当天一早到货后中午前后基本售罄；黄车“雷尼尔”2j刚上市时曾达2,000元/箱，海运同规格现约750元、跌幅约六成。商家预计12月13日下一船到港后价格有望进一步下探。 宁波车厘子市场 宁波晚报（网易号）" style="--acc:var(--s7)"><a class="n-title" href="https://www.163.com/dy/article/LDO2MGPT053469LG.html" target="_blank" rel="noopener noreferrer">宁波首批海运车厘子到货，黄车一箱跌价超六成</a><p class="n-sum">12月10日宁波报道，首批海运黄车厘子（J级、8.8斤装）批发价660元/箱，当天一早到货后中午前后基本售罄；黄车“雷尼尔”2J刚上市时曾达2,000元/箱，海运同规格现约750元、跌幅约六成。商家预计12月13日下一船到港后价格有望进一步下探。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">宁波车厘子市场</span><span>宁波晚报（网易号）</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://www.163.com/dy/article/LDO2MGPT053469LG.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="全国苹果冷库库存975.35万吨，周环比仅减4.94万吨 12月10日mysteel农产品数据显示，截至12月9日全国主产区苹果冷库库存975.35万吨，较上周减少4.94万吨，走货环比略有好转但各产区出库速度仍一般；山东库容比56.24%、陕西84.41%、甘肃94.67%，绝对库存仍处高位。 苹果冷库 东方财富网（mysteel）" style="--acc:var(--s7)"><a class="n-title" href="https://finance.eastmoney.com/a/202612103952120673.html" target="_blank" rel="noopener noreferrer">全国苹果冷库库存975.35万吨，周环比仅减4.94万吨</a><p class="n-sum">12月10日Mysteel农产品数据显示，截至12月9日全国主产区苹果冷库库存975.35万吨，较上周减少4.94万吨，走货环比略有好转但各产区出库速度仍一般；山东库容比56.24%、陕西84.41%、甘肃94.67%，绝对库存仍处高位。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">苹果冷库</span><span>东方财富网（Mysteel）</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://finance.eastmoney.com/a/202612103952120673.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="柑橘12月10日行情：全国销地均价6.07元/公斤，内地5.16元/公斤 12月10日农资与市场报价显示，全国97处销地柑橘均价6.07元/公斤、中位5.48元/公斤，剔除新疆后内地20省78处均价5.16元/公斤；砂糖橘最低4.00元/公斤（重庆潼南）、最高18.00元/公斤（新疆绿珠），脐橙最低2.90元/公斤，整体缺乏上涨动力。 柑橘 农资与市场" style="--acc:var(--s7)"><a class="n-title" href="https://www.enongzi.com/news/details?id=49fed3b6-858d-4190-9240-70799a738f79" target="_blank" rel="noopener noreferrer">柑橘12月10日行情：全国销地均价6.07元/公斤，内地5.16元/公斤</a><p class="n-sum">12月10日农资与市场报价显示，全国97处销地柑橘均价6.07元/公斤、中位5.48元/公斤，剔除新疆后内地20省78处均价5.16元/公斤；砂糖橘最低4.00元/公斤（重庆潼南）、最高18.00元/公斤（新疆绿珠），脐橙最低2.90元/公斤，整体缺乏上涨动力。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">柑橘</span><span>农资与市场</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://www.enongzi.com/news/details?id=49fed3b6-858d-4190-9240-70799a738f79" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="南非零关税成效初显，第三季度对华农产品出口同比增约48% 12月9日新华社报道，中国自2026年5月1日起对南非等非洲建交国实施零关税后，南非对华农产品出口明显增长：今年第三季度出口额约4.8亿美元、同比增长约48%，输华农产品包括柑橘、坚果、苹果、梨、羊毛和葡萄酒等；有中国水果进口商称南非柑橘进口量同比增长约50%、进口成本下降约10%。 南非农产品 新华社（云南网）" style="--acc:var(--s8)"><a class="n-title" href="http://news.yunnan.cn/system/2026/12/09/034213726.shtml" target="_blank" rel="noopener noreferrer">南非零关税成效初显，第三季度对华农产品出口同比增约48%</a><p class="n-sum">12月9日新华社报道，中国自2026年5月1日起对南非等非洲建交国实施零关税后，南非对华农产品出口明显增长：今年第三季度出口额约4.8亿美元、同比增长约48%，输华农产品包括柑橘、坚果、苹果、梨、羊毛和葡萄酒等；有中国水果进口商称南非柑橘进口量同比增长约50%、进口成本下降约10%。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">南非农产品</span><span>新华社（云南网）</span><span>·</span><span>2026-12-09</span><a class="n-link" href="http://news.yunnan.cn/system/2026/12/09/034213726.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="宜昌寒潮雨雪，200多万亩柑橘园开展涂白培土防冻 12月10日报道，宜昌遭遇寒潮雨雪天气，市、县农技专家深入夷陵区等柑橘基地指导冬季田间管理；宜昌柑橘种植面积200多万亩、年产量超400万吨，专家针对不同树龄和受冻程度讲解树干涂白高度、修剪刀口位置、树盘培土或盖秸秆保温，并要求彻底清理枯枝僵果落叶后打清园药。 宜昌柑橘 三峡宜昌网" style="--acc:var(--s9)"><a class="n-title" href="https://www.cn3x.com.cn/article/202612/10/c996594.html" target="_blank" rel="noopener noreferrer">宜昌寒潮雨雪，200多万亩柑橘园开展涂白培土防冻</a><p class="n-sum">12月10日报道，宜昌遭遇寒潮雨雪天气，市、县农技专家深入夷陵区等柑橘基地指导冬季田间管理；宜昌柑橘种植面积200多万亩、年产量超400万吨，专家针对不同树龄和受冻程度讲解树干涂白高度、修剪刀口位置、树盘培土或盖秸秆保温，并要求彻底清理枯枝僵果落叶后打清园药。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">宜昌柑橘</span><span>三峡宜昌网</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://www.cn3x.com.cn/article/202612/10/c996594.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国际" data-search="土耳其科赞柑橘产区气温降至-1℃，果农连夜防霜 12月10日土耳其媒体报道，阿达纳省科赞（kozan）气温降至-1℃，柑橘种植户夜间在果园值守、采取防霜措施，避免挂果受冻；科赞所在的丘库罗瓦地区是土耳其重要柑橘产区。 土耳其柑橘 karar（土耳其）" style="--acc:var(--s9)"><a class="n-title" href="https://www.karar.com/guncel-haberler/hava-1-dereceye-dustu-uretici-bahceye-kostu-kozanda-dona-karsi-portakal-2089311" target="_blank" rel="noopener noreferrer">土耳其科赞柑橘产区气温降至-1℃，果农连夜防霜</a><p class="n-sum">12月10日土耳其媒体报道，阿达纳省科赞（Kozan）气温降至-1℃，柑橘种植户夜间在果园值守、采取防霜措施，避免挂果受冻；科赞所在的丘库罗瓦地区是土耳其重要柑橘产区。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">土耳其柑橘</span><span>Karar（土耳其）</span><span>·</span><span>2026-12-10</span><a class="n-link" href="https://www.karar.com/guncel-haberler/hava-1-dereceye-dustu-uretici-bahceye-kostu-kozanda-dona-karsi-portakal-2089311" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-12-10 17:34 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>

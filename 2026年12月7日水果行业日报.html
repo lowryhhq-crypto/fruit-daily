@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.12.07</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.12.07</b> 星期一</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">10</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">7</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">6</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">4</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">10</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">12月7日，水果贸易端迎来标志性事件：全国首批2.2吨南非车厘子经上海浦东国际机场海关快速通关，南非车厘子自今年9月获准输华后正式进入中国市场，叠加5月起对53个非洲建交国零关税，冬季车厘子来源进一步多元化。海关数据显示，1—10月中国水果及制品出口73.3亿美元、同比增长10.7%，其中柑桔类增27.4%、苹果增12.3%。渠道端，鑫荣懋表示正关注阿根廷、南非产地以补位高端精品车厘子；双12前本来果坊联合果壳直播在上海仓推冬季鲜果专场。产区天气风险升温：赣南脐橙自12月7日晚起遭遇降温11—14℃并转入一周以上连阴雨；韩国济州西归浦6日遭罕见冰雹，露地柑橘受损过半。加工端，徐州丰县果汁厂投产月余销量破500万瓶，湖南宜章6000万元NFC橙汁厂进入试生产。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="鑫荣懋：关注阿根廷、南非车厘子产地，补位高端精品货源 12月7日界面新闻报道，在智利车厘子本季品质分化、出口预测下调的背景下，鑫荣懋表示正关注阿根廷、南非等产地，作为高端精品车厘子的市场补充；阿根廷车厘子凭借高海拔、强日照和大幅昼夜温差形成差异化品质。 鑫荣懋 界面新闻" style="--acc:var(--s1)"><a class="n-title" href="https://www.jiemian.com/article/15415245.html" target="_blank" rel="noopener noreferrer">鑫荣懋：关注阿根廷、南非车厘子产地，补位高端精品货源</a><p class="n-sum">12月7日界面新闻报道，在智利车厘子本季品质分化、出口预测下调的背景下，鑫荣懋表示正关注阿根廷、南非等产地，作为高端精品车厘子的市场补充；阿根廷车厘子凭借高海拔、强日照和大幅昼夜温差形成差异化品质。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">鑫荣懋</span><span>界面新闻</span><span>·</span><span>2026-12-07</span><a class="n-link" href="https://www.jiemian.com/article/15415245.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="秘鲁前10月水果出口：蓝莓20.44亿美元增10.8%，葡萄增33.8% 秘鲁外贸和旅游部12月7日数据显示，1—10月秘鲁出口936.69亿美元、同比增长28%，已超过2025年全年；农产品中蓝莓出口20.44亿美元（+10.8%）、葡萄11.48亿美元（+33.8%）、牛油果15.48亿美元（+6.7%）、石榴1.42亿美元。 agencia andina" style="--acc:var(--s2)"><a class="n-title" href="https://andina.pe/agencia/noticia-peru-exports-grow-28-to-93669-billion-in-janoct-2026-1102828.aspx" target="_blank" rel="noopener noreferrer">秘鲁前10月水果出口：蓝莓20.44亿美元增10.8%，葡萄增33.8%</a><p class="n-sum">秘鲁外贸和旅游部12月7日数据显示，1—10月秘鲁出口936.69亿美元、同比增长28%，已超过2025年全年；农产品中蓝莓出口20.44亿美元（+10.8%）、葡萄11.48亿美元（+33.8%）、牛油果15.48亿美元（+6.7%）、石榴1.42亿美元。</p><div class="n-meta"><span class="tag 国际">国际</span><span>Agencia Andina</span><span>·</span><span>2026-12-07</span><a class="n-link" href="https://andina.pe/agencia/noticia-peru-exports-grow-28-to-93669-billion-in-janoct-2026-1102828.aspx" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="延安出口水果注册果园达128个、11.95万亩，今年新增56个 延安日报12月7日报道，截至10月底延安市出口水果注册果园128个、包装厂35家，注册果园总面积11.95万亩；今年新增出境注册果园56个、包装厂11家，同比分别增长2倍和57.1%，部分主体已取得输澳大利亚、美国、智利资质，4个果园、5家包装厂获输泰资质。 延安苹果 延安日报" style="--acc:var(--s3)"><a class="n-title" href="https://app.yanews.cn/yarb/20261207/html/content_20261207001001.htm" target="_blank" rel="noopener noreferrer">延安出口水果注册果园达128个、11.95万亩，今年新增56个</a><p class="n-sum">延安日报12月7日报道，截至10月底延安市出口水果注册果园128个、包装厂35家，注册果园总面积11.95万亩；今年新增出境注册果园56个、包装厂11家，同比分别增长2倍和57.1%，部分主体已取得输澳大利亚、美国、智利资质，4个果园、5家包装厂获输泰资质。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">延安苹果</span><span>延安日报</span><span>·</span><span>2026-12-07</span><a class="n-link" href="https://app.yanews.cn/yarb/20261207/html/content_20261207001001.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="丰县臻果源果汁投产一个多月销量破500万瓶 12月7日淮海网报道，江苏臻果源食品今年10月在徐州丰县投产，单日处理鲜果100吨、日产果汁20万瓶，一个多月销量突破500万瓶；企业预计每年消耗苹果6000多万斤，优先采购本地果农优质果，已吸纳周边200余名村民就业。 臻果源食品 淮海网" style="--acc:var(--s4)"><a class="n-title" href="https://www.huaihai.tv/folder7147/folder7265/folder7268/2026-12-07/VIiPTjTia7iZjMHK.html" target="_blank" rel="noopener noreferrer">丰县臻果源果汁投产一个多月销量破500万瓶</a><p class="n-sum">12月7日淮海网报道，江苏臻果源食品今年10月在徐州丰县投产，单日处理鲜果100吨、日产果汁20万瓶，一个多月销量突破500万瓶；企业预计每年消耗苹果6000多万斤，优先采购本地果农优质果，已吸纳周边200余名村民就业。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">臻果源食品</span><span>淮海网</span><span>·</span><span>2026-12-07</span><a class="n-link" href="https://www.huaihai.tv/folder7147/folder7265/folder7268/2026-12-07/VIiPTjTia7iZjMHK.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="processing" data-region="国内" data-search="宜章6000万元脐橙果汁厂试生产，nfc线每小时加工6—7吨 12月7日宜章新闻网报道，郴州展翔绿色农业投入6000万元建设的脐橙果汁加工厂进入试生产，厂区6400多平方米，从上海引进nfc榨汁生产线，每小时加工鲜果6—7吨；全面投产后预计年收购脐橙2000万—3000万斤、年产值1亿元以上。 展翔绿色农业 宜章新闻网" style="--acc:var(--s4)"><a class="n-title" href="https://www.yizhangxww.cn/content/646056/99/16544636.html" target="_blank" rel="noopener noreferrer">宜章6000万元脐橙果汁厂试生产，NFC线每小时加工6—7吨</a><p class="n-sum">12月7日宜章新闻网报道，郴州展翔绿色农业投入6000万元建设的脐橙果汁加工厂进入试生产，厂区6400多平方米，从上海引进NFC榨汁生产线，每小时加工鲜果6—7吨；全面投产后预计年收购脐橙2000万—3000万斤、年产值1亿元以上。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">展翔绿色农业</span><span>宜章新闻网</span><span>·</span><span>2026-12-07</span><a class="n-link" href="https://www.yizhangxww.cn/content/646056/99/16544636.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-ecommerce" data-title="🛍️ 电商" style="--acc:var(--s6)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s6)"></span>🛍️ 电商</div></div><div class="seg-list"><article class="n-card" data-seg="ecommerce" data-region="国内" data-search="本来果坊双12水果直播12月8日进上海仓，平台与基地联合补贴 12月6日报道，本来果坊（前身为生鲜电商本来生活）将于12月8日配合双12，由果壳直播团队走进其上海仓举办水果年度专场，平台与基地共同补贴，商品覆盖云南蓝莓、陕西徐香猕猴桃、四川爱媛果冻橙、广西脆蜜金柑、阿克苏苹果及草莓、柿子等冬季鲜果。 本来果坊 itbear科技资讯" style="--acc:var(--s6)"><a class="n-title" href="https://www.itbear.com.cn/html/2026-12/1614794.html" target="_blank" rel="noopener noreferrer">本来果坊双12水果直播12月8日进上海仓，平台与基地联合补贴</a><p class="n-sum">12月6日报道，本来果坊（前身为生鲜电商本来生活）将于12月8日配合双12，由果壳直播团队走进其上海仓举办水果年度专场，平台与基地共同补贴，商品覆盖云南蓝莓、陕西徐香猕猴桃、四川爱媛果冻橙、广西脆蜜金柑、阿克苏苹果及草莓、柿子等冬季鲜果。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">本来果坊</span><span>ITBear科技资讯</span><span>·</span><span>2026-12-06</span><a class="n-link" href="https://www.itbear.com.cn/html/2026-12/1614794.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="首批2.2吨南非车厘子经上海浦东机场通关，正式进入中国市场 12月7日，全国首批2.2吨南非车厘子经上海浦东国际机场海关查验后快速通关，这是南非车厘子今年9月获准输华、海关总署发布检疫要求后的首批发货；南非产季早于南美主产区，可填补国内冬季车厘子供应空档。今年5月1日起中国对53个非洲建交国实施零关税，前10个月上海对非进出口1508.1亿元、同比增长23.2%。 南非车厘子 极目新闻（央视财经）" style="--acc:var(--s8)"><a class="n-title" href="https://www.ctdsb.net/c1666_202612/2924978.html" target="_blank" rel="noopener noreferrer">首批2.2吨南非车厘子经上海浦东机场通关，正式进入中国市场</a><p class="n-sum">12月7日，全国首批2.2吨南非车厘子经上海浦东国际机场海关查验后快速通关，这是南非车厘子今年9月获准输华、海关总署发布检疫要求后的首批发货；南非产季早于南美主产区，可填补国内冬季车厘子供应空档。今年5月1日起中国对53个非洲建交国实施零关税，前10个月上海对非进出口1508.1亿元、同比增长23.2%。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">南非车厘子</span><span>极目新闻（央视财经）</span><span>·</span><span>2026-12-07</span><a class="n-link" href="https://www.ctdsb.net/c1666_202612/2924978.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="relations" data-region="国际" data-search="1—10月水果及制品出口73.3亿美元，柑橘增27.4%、苹果增12.3% 海关统计显示，2026年1—10月中国水果及制品累计出口73.3亿美元、同比增长10.7%，占农产品出口总额8.1%；鲜水果增长14.2%，其中柑桔类、苹果分别增长27.4%和12.3%，葡萄、梨增长2.4%和7.8%；果汁、桔子罐头出口分别下降8.1%和9.3%。 食品伙伴网（海关统计）" style="--acc:var(--s8)"><a class="n-title" href="https://news.foodmate.net/2026/12/758800.html" target="_blank" rel="noopener noreferrer">1—10月水果及制品出口73.3亿美元，柑橘增27.4%、苹果增12.3%</a><p class="n-sum">海关统计显示，2026年1—10月中国水果及制品累计出口73.3亿美元、同比增长10.7%，占农产品出口总额8.1%；鲜水果增长14.2%，其中柑桔类、苹果分别增长27.4%和12.3%，葡萄、梨增长2.4%和7.8%；果汁、桔子罐头出口分别下降8.1%和9.3%。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span>食品伙伴网（海关统计）</span><span>·</span><span>2026-12-07</span><a class="n-link" href="https://news.foodmate.net/2026/12/758800.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国际" data-search="韩国济州西归浦遭罕见冰雹，露地柑橘受损过半 12月6日下午，济州西归浦市南原、表善、城山等地遭冰雹袭击，冰雹直径3—5厘米、局部达7—8厘米，持续约30分钟；未采收露地柑橘受损率约50%，尚未首次采收的果园达60—70%，南原礼来、表善加时等地温室大棚约99%薄膜破损，红香等晚熟柑橘面临水腐病等二次损害。 韩国农民新闻" style="--acc:var(--s9)"><a class="n-title" href="https://www.nongmin.com/article/20261207500200" target="_blank" rel="noopener noreferrer">韩国济州西归浦遭罕见冰雹，露地柑橘受损过半</a><p class="n-sum">12月6日下午，济州西归浦市南原、表善、城山等地遭冰雹袭击，冰雹直径3—5厘米、局部达7—8厘米，持续约30分钟；未采收露地柑橘受损率约50%，尚未首次采收的果园达60—70%，南原礼来、表善加时等地温室大棚约99%薄膜破损，红香等晚熟柑橘面临水腐病等二次损害。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span>韩国农民新闻</span><span>·</span><span>2026-12-07</span><a class="n-link" href="https://www.nongmin.com/article/20261207500200" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国内" data-search="赣南脐橙产区12月7日晚起强降温11—14℃，随后连阴雨一周 赣州气象部门预报，12月7日晚至10日受强冷空气影响，全市平均气温下降11—14℃，过程最低气温约8℃、高海拔山区约4℃；11—17日持续阴雨，18—23日仍无明显回暖。当前赣南脐橙正值成熟采摘期，低温阴雨拖慢糖分积累、降低耐储性，7级阵风造成的果实伤口易成病害入口。 赣南脐橙 澎湃新闻（赣州气象）" style="--acc:var(--s9)"><a class="n-title" href="https://m.thepaper.cn/newsDetail_forward_34642616" target="_blank" rel="noopener noreferrer">赣南脐橙产区12月7日晚起强降温11—14℃，随后连阴雨一周</a><p class="n-sum">赣州气象部门预报，12月7日晚至10日受强冷空气影响，全市平均气温下降11—14℃，过程最低气温约8℃、高海拔山区约4℃；11—17日持续阴雨，18—23日仍无明显回暖。当前赣南脐橙正值成熟采摘期，低温阴雨拖慢糖分积累、降低耐储性，7级阵风造成的果实伤口易成病害入口。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">赣南脐橙</span><span>澎湃新闻（赣州气象）</span><span>·</span><span>2026-12-07</span><a class="n-link" href="https://m.thepaper.cn/newsDetail_forward_34642616" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-12-07 17:36 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>

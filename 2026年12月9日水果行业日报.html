@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.12.09</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.12.09</b> 星期三</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">15</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">10</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">13</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">2</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">15</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">12月9日，智利2026/27产季首船海运车厘子约3,700吨到港后价格继续下探：北京新发地批发均价从10月20日170元/斤降至11月30日102.5元/斤，广州江南市场参考价从11月16日160元/公斤降至12月3日66元/公斤，业内预计低点在12月中旬至冬至前后。但智利早熟品种受厄尔尼诺降雨冰雹影响减产约20%，出口商预计春节前后到华货量偏紧。苹果销售承压，新季期初库存1,021.8万吨、同比增38.87%，甘肃静宁冷库主流报价跌至3.0—3.5元/斤。南非车厘子以零关税、空运“早鸟”切入12月空档，首批2.2吨已在沪上市；国内端永辉签约161家定向种养基地并首发“YH ROOTS”源头标准。南方寒潮带来柑橘冻害风险，WMO确认本轮厄尔尼诺为1950年以来最强。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="鲜丰水果：2200多家门店，提出供应链数字化与绿色冷链合作诉求 12月9日报道，杭州市生产性服务业促进会12月8日带队走访鲜丰水果，公司联合创始人王厚庆介绍现有2200多家门店、1.6万多个就业岗位；双方就数字服务、物流与商务服务、绿色冷链和降损增效、参与行业标准等方向座谈，中国银行杭州分行表示将围绕企业出海布局提供金融支持。 鲜丰水果 杭州市生产性服务业促进会（网易号）" style="--acc:var(--s1)"><a class="n-title" href="https://www.163.com/dy/article/LDN1TOHF0556E860.html" target="_blank" rel="noopener noreferrer">鲜丰水果：2200多家门店，提出供应链数字化与绿色冷链合作诉求</a><p class="n-sum">12月9日报道，杭州市生产性服务业促进会12月8日带队走访鲜丰水果，公司联合创始人王厚庆介绍现有2200多家门店、1.6万多个就业岗位；双方就数字服务、物流与商务服务、绿色冷链和降损增效、参与行业标准等方向座谈，中国银行杭州分行表示将围绕企业出海布局提供金融支持。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">鲜丰水果</span><span>杭州市生产性服务业促进会（网易号）</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://www.163.com/dy/article/LDN1TOHF0556E860.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="智利车厘子早熟品种减产约20%，春节前后对华供应或偏紧 12月9日国际果蔬报道，受厄尔尼诺引发的降雨和冰雹影响，截至第47周智利车厘子早熟品种产量较初步估计下降约20%，果实糖度多为13—15、包装出果率仅约70%；出口商rucaray预计本季将提前结束，2027年2月6日春节前后上市量可能低于最初预期，包装成本同时上升。 智利车厘子 国际果蔬报道（freshplaza中文）" style="--acc:var(--s2)"><a class="n-title" href="https://www.freshplaza.cn/article/9899454/zhi-li-yu-ji-chun-jie-qi-jian-che-li-zi-gong-ying-liang-jiang-jian-shao/" target="_blank" rel="noopener noreferrer">智利车厘子早熟品种减产约20%，春节前后对华供应或偏紧</a><p class="n-sum">12月9日国际果蔬报道，受厄尔尼诺引发的降雨和冰雹影响，截至第47周智利车厘子早熟品种产量较初步估计下降约20%，果实糖度多为13—15、包装出果率仅约70%；出口商Rucaray预计本季将提前结束，2027年2月6日春节前后上市量可能低于最初预期，包装成本同时上升。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">智利车厘子</span><span>国际果蔬报道（FreshPlaza中文）</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://www.freshplaza.cn/article/9899454/zhi-li-yu-ji-chun-jie-qi-jian-che-li-zi-gong-ying-liang-jiang-jian-shao/" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="福建顺昌洋墩柑橘出口东南亚，南平本产季出口量同比增112% 12月8日，福建南平顺昌县洋墩乡5个货柜、逾120吨芦柑发往菲律宾、马来西亚等国；南平海关统计，2026年10月新产季启动至11月27日累计监管出口柑橘3,998吨、同比增长112%，出口量创新高，核心产地顺昌预计本产季柑橘出口量突破8,000吨。 顺昌芦柑 中国新闻网（新浪财经）" style="--acc:var(--s3)"><a class="n-title" href="https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmqtf3058428.shtml" target="_blank" rel="noopener noreferrer">福建顺昌洋墩柑橘出口东南亚，南平本产季出口量同比增112%</a><p class="n-sum">12月8日，福建南平顺昌县洋墩乡5个货柜、逾120吨芦柑发往菲律宾、马来西亚等国；南平海关统计，2026年10月新产季启动至11月27日累计监管出口柑橘3,998吨、同比增长112%，出口量创新高，核心产地顺昌预计本产季柑橘出口量突破8,000吨。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">顺昌芦柑</span><span>中国新闻网（新浪财经）</span><span>·</span><span>2026-12-08</span><a class="n-link" href="https://finance.sina.com.cn/roll/2026-12-08/doc-inkcmqtf3058428.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="洛川苹果首次乘冷链专列出口尼泊尔 12月8日央视《中国三农报道》消息，洛川苹果首次通过冷链专列出口尼泊尔，为陕西苹果开拓南亚市场新增一条物流通道。 洛川苹果 央视《中国三农报道》" style="--acc:var(--s3)"><a class="n-title" href="https://tv.cctv.com/2026/12/08/VIDEeSENVe3eQJj8H7wLZYZf261208.shtml" target="_blank" rel="noopener noreferrer">洛川苹果首次乘冷链专列出口尼泊尔</a><p class="n-sum">12月8日央视《中国三农报道》消息，洛川苹果首次通过冷链专列出口尼泊尔，为陕西苹果开拓南亚市场新增一条物流通道。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">洛川苹果</span><span>央视《中国三农报道》</span><span>·</span><span>2026-12-08</span><a class="n-link" href="https://tv.cctv.com/2026/12/08/VIDEeSENVe3eQJj8H7wLZYZf261208.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="丹江口42万吨武当蜜桔集中采收，首条工厂化榨汁线日处理300吨 12月9日报道，丹江口30万亩橘园、42万吨武当蜜桔进入集中采收季；市国润食品柑橘榨汁厂11月26日启动首次工厂化榨汁，首条生产线日处理鲜果300吨、规划两条，配套1条hpp生产线、约8,400个库位冷冻库及1,000平方米冷藏库、100平方米急冻库，缓解丰产年鲜果销售压力。 国润食品 十堰市政府网（水都网）" style="--acc:var(--s4)"><a class="n-title" href="http://www.djk.gov.cn/xwzx/tpxw/202612/t20261209_5037787.shtml" target="_blank" rel="noopener noreferrer">丹江口42万吨武当蜜桔集中采收，首条工厂化榨汁线日处理300吨</a><p class="n-sum">12月9日报道，丹江口30万亩橘园、42万吨武当蜜桔进入集中采收季；市国润食品柑橘榨汁厂11月26日启动首次工厂化榨汁，首条生产线日处理鲜果300吨、规划两条，配套1条HPP生产线、约8,400个库位冷冻库及1,000平方米冷藏库、100平方米急冻库，缓解丰产年鲜果销售压力。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">国润食品</span><span>十堰市政府网（水都网）</span><span>·</span><span>2026-12-09</span><a class="n-link" href="http://www.djk.gov.cn/xwzx/tpxw/202612/t20261209_5037787.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="processing" data-region="国内" data-search="四川乡城苹果冻干首次出口 12月8日央视《正点财经》报道，四川甘孜州乡城县的苹果冻干产品实现首次出口，当地苹果深加工产品由此打开海外市场。 乡城苹果 央视《正点财经》" style="--acc:var(--s4)"><a class="n-title" href="https://tv.cctv.com/2026/12/08/VIDE0WaeOlr5Yu5YRYKIB4M5261208.shtml" target="_blank" rel="noopener noreferrer">四川乡城苹果冻干首次出口</a><p class="n-sum">12月8日央视《正点财经》报道，四川甘孜州乡城县的苹果冻干产品实现首次出口，当地苹果深加工产品由此打开海外市场。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">乡城苹果</span><span>央视《正点财经》</span><span>·</span><span>2026-12-08</span><a class="n-link" href="https://tv.cctv.com/2026/12/08/VIDE0WaeOlr5Yu5YRYKIB4M5261208.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-supermarket" data-title="🏪 商超" style="--acc:var(--s5)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s5)"></span>🏪 商超</div></div><div class="seg-list"><article class="n-card" data-seg="supermarket" data-region="国内" data-search="永辉超市签约161家定向种养基地，首发“yh roots”源头标准 12月9日永辉超市宣布与161家定向种养基地签约，打造321款商品，涵盖蔬菜、水果、肉禽蛋、水产等品类；同时在行业内首发“yh roots”源头标准，聚焦源头管理与品质把控，构建从源头到终端的全链路闭环管理体系。 永辉超市 证券时报·人民财讯" style="--acc:var(--s5)"><a class="n-title" href="https://stcn.com/article/detail/4373777.html" target="_blank" rel="noopener noreferrer">永辉超市签约161家定向种养基地，首发“YH ROOTS”源头标准</a><p class="n-sum">12月9日永辉超市宣布与161家定向种养基地签约，打造321款商品，涵盖蔬菜、水果、肉禽蛋、水产等品类；同时在行业内首发“YH ROOTS”源头标准，聚焦源头管理与品质把控，构建从源头到终端的全链路闭环管理体系。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">永辉超市</span><span>证券时报·人民财讯</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://stcn.com/article/detail/4373777.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="智利车厘子海运放量，广州江南参考价降至66元/公斤 12月9日人民日报、央广网报道，智利2026/27产季首船海运直航车厘子约3,700吨、200多柜靠泊广州南沙港；北京新发地批发均价从10月20日170元/斤降至11月30日102.5元/斤，广州江南市场参考价从11月16日160元/公斤降至12月3日66元/公斤。广州海关预计本季共19艘“车厘子快线”到港，业内预计主流行情低点在12月中旬至冬至前后。 人民日报（央广网）" style="--acc:var(--s7)"><a class="n-title" href="https://www.cnr.cn/mspd/zhsh/20261209/t20261209_527897606.shtml" target="_blank" rel="noopener noreferrer">智利车厘子海运放量，广州江南参考价降至66元/公斤</a><p class="n-sum">12月9日人民日报、央广网报道，智利2026/27产季首船海运直航车厘子约3,700吨、200多柜靠泊广州南沙港；北京新发地批发均价从10月20日170元/斤降至11月30日102.5元/斤，广州江南市场参考价从11月16日160元/公斤降至12月3日66元/公斤。广州海关预计本季共19艘“车厘子快线”到港，业内预计主流行情低点在12月中旬至冬至前后。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>人民日报（央广网）</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://www.cnr.cn/mspd/zhsh/20261209/t20261209_527897606.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="苹果产销区价格连续下滑，新季期初库存1,021.8万吨同比增38.87% 12月9日卓创资讯称，新季苹果销售偏慢，东莞市场甘肃庆阳80#以上毛批价从5.5元/斤降至4.1元/斤、跌24.45%；甘肃静宁冷库主流报价由开库时3.7—4.2元/斤降至3.0—3.5元/斤。2026年新季期初最大库存1,021.80万吨，同比增加286.03万吨、增幅38.87%，后期仍有下调压力。 卓创资讯（同花顺）" style="--acc:var(--s7)"><a class="n-title" href="https://stock.10jqka.com.cn/20261209/c682685189.shtml" target="_blank" rel="noopener noreferrer">苹果产销区价格连续下滑，新季期初库存1,021.8万吨同比增38.87%</a><p class="n-sum">12月9日卓创资讯称，新季苹果销售偏慢，东莞市场甘肃庆阳80#以上毛批价从5.5元/斤降至4.1元/斤、跌24.45%；甘肃静宁冷库主流报价由开库时3.7—4.2元/斤降至3.0—3.5元/斤。2026年新季期初最大库存1,021.80万吨，同比增加286.03万吨、增幅38.87%，后期仍有下调压力。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>卓创资讯（同花顺）</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://stock.10jqka.com.cn/20261209/c682685189.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="柑橘行情12月9日：上海砂糖橘批发价单日跌29.4% 12月9日农资与市场报价显示，上海农产品中心批发市场砂糖橘由12月8日8.50元/公斤降至6.00元/公斤、跌29.4%；北京新发地耙耙柑由7.90元/公斤降至6.50元/公斤、跌17.7%；当日脐橙1.85元/公斤、沃柑等多数持平，柑橘整体稳中偏弱。 农资与市场" style="--acc:var(--s7)"><a class="n-title" href="https://www.enongzi.com/news/details?id=a2fe3842-8444-4c66-97d8-6f64eb204c6d" target="_blank" rel="noopener noreferrer">柑橘行情12月9日：上海砂糖橘批发价单日跌29.4%</a><p class="n-sum">12月9日农资与市场报价显示，上海农产品中心批发市场砂糖橘由12月8日8.50元/公斤降至6.00元/公斤、跌29.4%；北京新发地耙耙柑由7.90元/公斤降至6.50元/公斤、跌17.7%；当日脐橙1.85元/公斤、沃柑等多数持平，柑橘整体稳中偏弱。</p><div class="n-meta"><span class="tag 国内">国内</span><span>农资与市场</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://www.enongzi.com/news/details?id=a2fe3842-8444-4c66-97d8-6f64eb204c6d" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="第49周进口水果行情：桑提娜5kg箱2j约300元，越南榴莲继续涨价 12月8日freshplaza第49周市场报告显示，智利桑提娜5kg箱j/2j/3j分别约260/300/350元，2j“二合一”包装约380元，整体低于往年同期；云南蓝莓18mm+约95—100元/箱，四川蓝莓130—170元/箱；越南金枕a3级约400—420元/箱，价格较上周继续上涨。 freshplaza" style="--acc:var(--s7)"><a class="n-title" href="https://www.freshplaza.com/latin-america/article/9899989/sea-freighted-chilean-cherries-arrive-as-sichuan-blueberry-market-remains-strong/" target="_blank" rel="noopener noreferrer">第49周进口水果行情：桑提娜5kg箱2J约300元，越南榴莲继续涨价</a><p class="n-sum">12月8日FreshPlaza第49周市场报告显示，智利桑提娜5kg箱J/2J/3J分别约260/300/350元，2J“二合一”包装约380元，整体低于往年同期；云南蓝莓18mm+约95—100元/箱，四川蓝莓130—170元/箱；越南金枕A3级约400—420元/箱，价格较上周继续上涨。</p><div class="n-meta"><span class="tag 国内">国内</span><span>FreshPlaza</span><span>·</span><span>2026-12-08</span><a class="n-link" href="https://www.freshplaza.com/latin-america/article/9899989/sea-freighted-chilean-cherries-arrive-as-sichuan-blueberry-market-remains-strong/" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="红颜草莓集中上市，批发价月内“腰斩”、零售降幅超40% 12月8日报道，红颜草莓进入集中上市期，一亩田数据显示11月26日产地批发均价24.5元/斤，较11月初的50元以上“腰斩”；盒马、小象超市300g标准装29.9元，较上市初期超50元/斤降超40%。丹东普通红颜批发价约25元/斤，业内预计12月中下旬大批量上市后价格还会下降。 中山发布（新浪财经）" style="--acc:var(--s7)"><a class="n-title" href="https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmzie5921695.shtml" target="_blank" rel="noopener noreferrer">红颜草莓集中上市，批发价月内“腰斩”、零售降幅超40%</a><p class="n-sum">12月8日报道，红颜草莓进入集中上市期，一亩田数据显示11月26日产地批发均价24.5元/斤，较11月初的50元以上“腰斩”；盒马、小象超市300g标准装29.9元，较上市初期超50元/斤降超40%。丹东普通红颜批发价约25元/斤，业内预计12月中下旬大批量上市后价格还会下降。</p><div class="n-meta"><span class="tag 国内">国内</span><span>中山发布（新浪财经）</span><span>·</span><span>2026-12-08</span><a class="n-link" href="https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmzie5921695.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="南非车厘子零关税“早鸟”入场，智利减产三成留出早季窗口 12月9日报道，首批2.2吨南非车厘子12月7日经上海浦东机场通关、享零关税，12月8日进入上海辉展市场，批发价120—140元/公斤；南非樱桃采收比智利早约3周，但海运需25—32天、现阶段只能空运。智利车厘子委员会12月2日已将本季出口预测下调至9,270万箱、约46.3万吨，较初估低30%，12月下旬海运大货到港前中国市场出现短暂供应窗口。 南非车厘子 城财瞭望（腾讯新闻）" style="--acc:var(--s8)"><a class="n-title" href="https://news.qq.com/rain/a/20261209A0D34K00" target="_blank" rel="noopener noreferrer">南非车厘子零关税“早鸟”入场，智利减产三成留出早季窗口</a><p class="n-sum">12月9日报道，首批2.2吨南非车厘子12月7日经上海浦东机场通关、享零关税，12月8日进入上海辉展市场，批发价120—140元/公斤；南非樱桃采收比智利早约3周，但海运需25—32天、现阶段只能空运。智利车厘子委员会12月2日已将本季出口预测下调至9,270万箱、约46.3万吨，较初估低30%，12月下旬海运大货到港前中国市场出现短暂供应窗口。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">南非车厘子</span><span>城财瞭望（腾讯新闻）</span><span>·</span><span>2026-12-09</span><a class="n-link" href="https://news.qq.com/rain/a/20261209A0D34K00" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="湖北寒潮雨雪，北部柑橘有冻害风险 12月8日湖北省气象台预报，7日以来全省平均气温下降8—14℃，8—9日鄂西北、宜昌、荆门、随州、孝感北部有雨夹雪或小到中雪，高海拔山区局地大雪或冻雨；北部最高气温2—5℃、最低-1—2℃，油菜、露地蔬菜、柑橘有冻害风险，需做好低温雨雪防御。 湖北柑橘 湖北省气象局" style="--acc:var(--s9)"><a class="n-title" href="https://hb.cma.gov.cn/xwzx/qxzt/2015mrtq/202612/t20261208_8181923.html" target="_blank" rel="noopener noreferrer">湖北寒潮雨雪，北部柑橘有冻害风险</a><p class="n-sum">12月8日湖北省气象台预报，7日以来全省平均气温下降8—14℃，8—9日鄂西北、宜昌、荆门、随州、孝感北部有雨夹雪或小到中雪，高海拔山区局地大雪或冻雨；北部最高气温2—5℃、最低-1—2℃，油菜、露地蔬菜、柑橘有冻害风险，需做好低温雨雪防御。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">湖北柑橘</span><span>湖北省气象局</span><span>·</span><span>2026-12-08</span><a class="n-link" href="https://hb.cma.gov.cn/xwzx/qxzt/2015mrtq/202612/t20261208_8181923.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国内" data-search="wmo：本轮厄尔尼诺为1950年以来最强，梅州柚园防“暖冬+寒潮”交替 12月8日梅州日报报道，世界气象组织12月3日预测本轮厄尔尼诺为1950年有观测记录以来最强，预计2026年12月至2027年1月达到峰值、至少持续至2027年3月；梅州今冬明春可能暖冬与寒潮交替，市农林科学院果树研究所提醒柚（柑橘）园控氮、熏烟、覆膜、培土刷白并清沟排水，既防暖冬旺长也防寒潮冻害。 梅州柚 梅州日报" style="--acc:var(--s9)"><a class="n-title" href="https://mzrb.meizhou.cn/html/2026-12/08/content_417819.htm" target="_blank" rel="noopener noreferrer">WMO：本轮厄尔尼诺为1950年以来最强，梅州柚园防“暖冬+寒潮”交替</a><p class="n-sum">12月8日梅州日报报道，世界气象组织12月3日预测本轮厄尔尼诺为1950年有观测记录以来最强，预计2026年12月至2027年1月达到峰值、至少持续至2027年3月；梅州今冬明春可能暖冬与寒潮交替，市农林科学院果树研究所提醒柚（柑橘）园控氮、熏烟、覆膜、培土刷白并清沟排水，既防暖冬旺长也防寒潮冻害。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">梅州柚</span><span>梅州日报</span><span>·</span><span>2026-12-08</span><a class="n-link" href="https://mzrb.meizhou.cn/html/2026-12/08/content_417819.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-12-09 17:36 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>

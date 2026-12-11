@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.12.06</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.12.06</b> 星期日</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">10</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">8</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">7</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">3</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">9</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">12月6日，国内水果市场进入年末备货与柑橘集中上市叠加期：2026奉节脐橙全球订货会在重庆启幕，现场签约果品超18万吨，十座城市分会场同步连线；海南冬交会借势签约11个重点农业项目、协议总投资28.84亿元，覆盖热带果蔬精深加工、冷链物流与种业创新。出口端，陕西城固26.6吨柑橘首次出口菲律宾，借RCEP零关税实现汉中柑橘在RCEP市场零的突破。企业与渠道端，农夫山泉17.5°鲜榨橙汁300ml×6小瓶装12月6日上架山姆，京东生鲜包圆直采新疆图木舒克100万斤沙漠苹果，抖音商城年终狂欢季12月5日启动并把时令生鲜列入重点补贴。天气上，四川12月5日发布强降温蓝色预警，6日傍晚起盆地日最高气温降8—10℃；世界气象组织通报本轮厄尔尼诺将持续至2027年春季；澳大利亚维州樱桃因暴雨供应量减半、价格预计上涨约两成。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="农夫山泉17.5°鲜榨橙汁小瓶装12月6日上架山姆 12月6日，农夫山泉17.5°鲜榨橙汁300ml×6小瓶装正式在山姆发售，配料仅含2026年产季新鲜脐橙，宣称36小时内完成采摘、榨汁、灌装；该产品2024年12月赣南脐橙采摘季曾以900ml×2规格首次进驻山姆。 农夫山泉 北京商报" style="--acc:var(--s1)"><a class="n-title" href="https://www.bbtnews.com.cn/2026/1206/613214.shtml" target="_blank" rel="noopener noreferrer">农夫山泉17.5°鲜榨橙汁小瓶装12月6日上架山姆</a><p class="n-sum">12月6日，农夫山泉17.5°鲜榨橙汁300ml×6小瓶装正式在山姆发售，配料仅含2026年产季新鲜脐橙，宣称36小时内完成采摘、榨汁、灌装；该产品2024年12月赣南脐橙采摘季曾以900ml×2规格首次进驻山姆。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">农夫山泉</span><span>北京商报</span><span>·</span><span>2026-12-06</span><a class="n-link" href="https://www.bbtnews.com.cn/2026/1206/613214.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="维州樱桃暴雨供应减半，圣诞前价格预计高两成 12月5日报道，澳大利亚维州樱桃产区上周末遭遇大雨，正值多数品种采收前几天，果实开裂、采摘中断，全国樱桃供应量减少约50%；koala cherries位于yarck的果园录得50毫米降雨并停采5天。业界预计价格比去年高约20%，圣诞前供应有望恢复。 koala cherries abc news" style="--acc:var(--s2)"><a class="n-title" href="https://www.abc.net.au/news/2026-12-05/rain-halves-cherry-supply-but-more-coming-for-christmas/107456360" target="_blank" rel="noopener noreferrer">维州樱桃暴雨供应减半，圣诞前价格预计高两成</a><p class="n-sum">12月5日报道，澳大利亚维州樱桃产区上周末遭遇大雨，正值多数品种采收前几天，果实开裂、采摘中断，全国樱桃供应量减少约50%；Koala Cherries位于Yarck的果园录得50毫米降雨并停采5天。业界预计价格比去年高约20%，圣诞前供应有望恢复。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">Koala Cherries</span><span>ABC News</span><span>·</span><span>2026-12-05</span><a class="n-link" href="https://www.abc.net.au/news/2026-12-05/rain-halves-cherry-supply-but-more-coming-for-christmas/107456360" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="奉节脐橙全球订货会签约超18万吨 12月5日，2026年奉节脐橙全球订货会在重庆启幕，现场达成果品采购订单超18万吨，30组项目集中签约，北京、上海、广州、西安等十座城市分会场同步连线；奉节脐橙品牌价值381.7亿元，产区获中国经济信息社授予“全国最大晚熟脐橙种植区”称号。 奉节脐橙 央广网" style="--acc:var(--s3)"><a class="n-title" href="https://cq.cnr.cn/tp/20261206/t20261206_527893949.shtml" target="_blank" rel="noopener noreferrer">奉节脐橙全球订货会签约超18万吨</a><p class="n-sum">12月5日，2026年奉节脐橙全球订货会在重庆启幕，现场达成果品采购订单超18万吨，30组项目集中签约，北京、上海、广州、西安等十座城市分会场同步连线；奉节脐橙品牌价值381.7亿元，产区获中国经济信息社授予“全国最大晚熟脐橙种植区”称号。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">奉节脐橙</span><span>央广网</span><span>·</span><span>2026-12-06</span><a class="n-link" href="https://cq.cnr.cn/tp/20261206/t20261206_527893949.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="海南冬交会签约11个农业项目，协议总投资28.84亿元 12月5日，借助第29届海南冬交会平台，海南签约11个重点农业项目，协议总投资28.84亿元，覆盖热带果蔬精深加工、现代渔业、冷链物流、种业创新等；本届冬交会12月3日至6日在海口举行。 海南冬交会 海南日报" style="--acc:var(--s3)"><a class="n-title" href="http://news.hndaily.cn/html/2026-12/05/content_58465_20079787.htm" target="_blank" rel="noopener noreferrer">海南冬交会签约11个农业项目，协议总投资28.84亿元</a><p class="n-sum">12月5日，借助第29届海南冬交会平台，海南签约11个重点农业项目，协议总投资28.84亿元，覆盖热带果蔬精深加工、现代渔业、冷链物流、种业创新等；本届冬交会12月3日至6日在海口举行。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">海南冬交会</span><span>海南日报</span><span>·</span><span>2026-12-05</span><a class="n-link" href="http://news.hndaily.cn/html/2026-12/05/content_58465_20079787.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="赣南脐橙进入采收旺季，寻乌24.5万亩年产超30万吨 12月6日新华社报道，赣南脐橙核心产区江西寻乌县种植面积24.5万亩、年产脐橙超30万吨，采收季挑果工人凌晨四点出发前往果园；信丰、龙南等产区也处于集中采摘上市期。 赣南脐橙 新华社（客家新闻网）" style="--acc:var(--s3)"><a class="n-title" href="https://www.newskj.com/news/system/2026/12/06/030827122.shtml" target="_blank" rel="noopener noreferrer">赣南脐橙进入采收旺季，寻乌24.5万亩年产超30万吨</a><p class="n-sum">12月6日新华社报道，赣南脐橙核心产区江西寻乌县种植面积24.5万亩、年产脐橙超30万吨，采收季挑果工人凌晨四点出发前往果园；信丰、龙南等产区也处于集中采摘上市期。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">赣南脐橙</span><span>新华社（客家新闻网）</span><span>·</span><span>2026-12-06</span><a class="n-link" href="https://www.newskj.com/news/system/2026/12/06/030827122.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-ecommerce" data-title="🛍️ 电商" style="--acc:var(--s6)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s6)"></span>🛍️ 电商</div></div><div class="seg-list"><article class="n-card" data-seg="ecommerce" data-region="国内" data-search="抖音商城年终狂欢季12月5日启动，时令生鲜列入重点补贴 抖音商城年终狂欢季12月5日至12月31日开启，分三个阶段；活动覆盖食品生鲜等全品类，后两个阶段平台将重点补贴时令生鲜、降温保暖及跨年礼赠消费。活动延续“立减折扣”（报名价基础上立减15%）和“一件直降”，并对中小商家提供最高30万元激励。 抖音电商 同花顺财经" style="--acc:var(--s6)"><a class="n-title" href="https://field.10jqka.com.cn/20261205/c682578005.shtml" target="_blank" rel="noopener noreferrer">抖音商城年终狂欢季12月5日启动，时令生鲜列入重点补贴</a><p class="n-sum">抖音商城年终狂欢季12月5日至12月31日开启，分三个阶段；活动覆盖食品生鲜等全品类，后两个阶段平台将重点补贴时令生鲜、降温保暖及跨年礼赠消费。活动延续“立减折扣”（报名价基础上立减15%）和“一件直降”，并对中小商家提供最高30万元激励。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">抖音电商</span><span>同花顺财经</span><span>·</span><span>2026-12-05</span><a class="n-link" href="https://field.10jqka.com.cn/20261205/c682578005.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="京东生鲜包圆直采图木舒克100万斤沙漠苹果 12月5日报道，京东生鲜联合新疆图木舒克市打造“图木舒克沙漠苹果”区域公用品牌，以包圆直采方式采购100万斤苹果，构建“京东直采+图木舒克鲜果+疆味必达”产销体系，依托京东供应链最快24小时直达全国消费者。 京东生鲜 北青网" style="--acc:var(--s7)"><a class="n-title" href="http://finance.ynet.com/2026/12/05/4068310t632.html" target="_blank" rel="noopener noreferrer">京东生鲜包圆直采图木舒克100万斤沙漠苹果</a><p class="n-sum">12月5日报道，京东生鲜联合新疆图木舒克市打造“图木舒克沙漠苹果”区域公用品牌，以包圆直采方式采购100万斤苹果，构建“京东直采+图木舒克鲜果+疆味必达”产销体系，依托京东供应链最快24小时直达全国消费者。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">京东生鲜</span><span>北青网</span><span>·</span><span>2026-12-05</span><a class="n-link" href="http://finance.ynet.com/2026/12/05/4068310t632.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="汉中城固柑橘首次出口菲律宾，rcep市场零突破 12月5日报道，经西安海关所属汉中海关监管，26.6吨城固柑橘首次出口菲律宾，实现汉中柑橘在rcep市场零的突破；菲律宾是rcep成员国，中国原产柑橘对菲出口可享零关税，较10%最惠国税率有明显成本优势。 汉中城固柑橘 三秦网" style="--acc:var(--s8)"><a class="n-title" href="https://www.sanqin.com/2026-12/05/content_20216376.html" target="_blank" rel="noopener noreferrer">汉中城固柑橘首次出口菲律宾，RCEP市场零突破</a><p class="n-sum">12月5日报道，经西安海关所属汉中海关监管，26.6吨城固柑橘首次出口菲律宾，实现汉中柑橘在RCEP市场零的突破；菲律宾是RCEP成员国，中国原产柑橘对菲出口可享零关税，较10%最惠国税率有明显成本优势。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">汉中城固柑橘</span><span>三秦网</span><span>·</span><span>2026-12-05</span><a class="n-link" href="https://www.sanqin.com/2026-12/05/content_20216376.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="四川发布强降温蓝色预警，盆地最高气温降8—10℃ 四川省气象台12月5日15时40分发布强降温蓝色预警：12月6日傍晚至9日，盆地大部日平均气温累计下降5—8℃，日最高气温下降8—10℃，盆地东北部局地降温8℃以上；6日傍晚至7日夜间有4—5级偏北风，局地阵风6—8级。 央广网" style="--acc:var(--s9)"><a class="n-title" href="https://sc.cnr.cn/scpd/jdt/20261205/t20261205_527893726.shtml" target="_blank" rel="noopener noreferrer">四川发布强降温蓝色预警，盆地最高气温降8—10℃</a><p class="n-sum">四川省气象台12月5日15时40分发布强降温蓝色预警：12月6日傍晚至9日，盆地大部日平均气温累计下降5—8℃，日最高气温下降8—10℃，盆地东北部局地降温8℃以上；6日傍晚至7日夜间有4—5级偏北风，局地阵风6—8级。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span>央广网</span><span>·</span><span>2026-12-05</span><a class="n-link" href="https://sc.cnr.cn/scpd/jdt/20261205/t20261205_527893726.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国际" data-search="wmo：史上最强厄尔尼诺将持续至2027年春季 12月5日《明报》报道，世界气象组织指出本轮厄尔尼诺为1950年有现代气象记录以来最强，预计持续至2027年春季，并警告到2027年底可能新增约4900万人陷入严重粮食不安全；高温、洪水、干旱和野火风险将在全球多地延续。 明报" style="--acc:var(--s9)"><a class="n-title" href="https://news.mingpao.com/pns/%E5%9C%8B%E9%9A%9B/article/20261205/s00014/1796401965386/%E8%B6%85%E7%B4%9A%E5%8E%84%E7%88%BE%E5%B0%BC%E8%AB%BE%E6%9C%AA%E5%AE%8C-%E6%81%90%E5%A4%9A4900%E8%90%AC%E4%BA%BA%E7%B3%A7%E9%A3%9F%E4%B8%8D%E8%B6%B3" target="_blank" rel="noopener noreferrer">WMO：史上最强厄尔尼诺将持续至2027年春季</a><p class="n-sum">12月5日《明报》报道，世界气象组织指出本轮厄尔尼诺为1950年有现代气象记录以来最强，预计持续至2027年春季，并警告到2027年底可能新增约4900万人陷入严重粮食不安全；高温、洪水、干旱和野火风险将在全球多地延续。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span>明报</span><span>·</span><span>2026-12-05</span><a class="n-link" href="https://news.mingpao.com/pns/%E5%9C%8B%E9%9A%9B/article/20261205/s00014/1796401965386/%E8%B6%85%E7%B4%9A%E5%8E%84%E7%88%BE%E5%B0%BC%E8%AB%BE%E6%9C%AA%E5%AE%8C-%E6%81%90%E5%A4%9A4900%E8%90%AC%E4%BA%BA%E7%B3%A7%E9%A3%9F%E4%B8%8D%E8%B6%B3" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-12-06 17:36 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>
