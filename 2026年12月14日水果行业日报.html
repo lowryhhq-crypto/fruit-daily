@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.12.14</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.12.14</b> 星期一</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">12</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">12</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">10</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">2</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">12</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">12月14日，海运智利车厘子大批量到货，长沙红星全球农批中心报价由空运尝鲜期约60—80元/斤降至30—50元/斤、近乎腰斩，但坏果比例偏高；全国农产品批发价格200指数116.01（比上周五+1.20点），重点监测6种水果均价6.89元/公斤、环比涨2.1%。苹果现货与期货同步走弱：新季苹果期初最大库存1021.80万吨、同比增38.87%，甘肃静宁冷库主流报价累计跌16.46%。国际关系方面，中国海关总署与印尼检疫局12月14日在北京签署印尼鲜食榴莲输华检疫和食品安全要求议定书，印尼整颗鲜榴莲正式获准入华；中老铁路冷链使东南亚水果运输时间由5—7天缩至约3天。国内产区进入柑橘、脐橙采收旺季：赣南脐橙一批100万斤将搭中欧班列出海，博览会签约11.48万吨；浙江柑橘深加工产能全国第一，台州一罐食品日产量由300吨提至470吨。气象端，中央气象台14日提示未来十天黄河以南至江南北部多低温雨雪冰冻，经济林果冻害风险较高；韩国济州12月6日冰雹致约1.5万吨柑橘受灾，16日起启动市场隔离。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="安德利果汁12月14日斥资374.88万元回购8万股a股 12月14日安德利果汁（02218.hk）公告，当日斥资374.88万元回购8万股a股，回购价46.38—47元/股；12月9日至14日累计回购207,100股a股，占期初已发行a股的0.077%，回购价区间43.55—47元/股，股份用于员工持股计划或股权激励。 安德利果汁 证券之星（公司公告）" style="--acc:var(--s1)"><a class="n-title" href="https://wap.stockstar.com/detail/IG2026121400023186" target="_blank" rel="noopener noreferrer">安德利果汁12月14日斥资374.88万元回购8万股A股</a><p class="n-sum">12月14日安德利果汁（02218.HK）公告，当日斥资374.88万元回购8万股A股，回购价46.38—47元/股；12月9日至14日累计回购207,100股A股，占期初已发行A股的0.077%，回购价区间43.55—47元/股，股份用于员工持股计划或股权激励。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">安德利果汁</span><span>证券之星（公司公告）</span><span>·</span><span>2026-12-14</span><a class="n-link" href="https://wap.stockstar.com/detail/IG2026121400023186" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="赣南脐橙采收季：100万斤将搭中欧班列出海，博览会签约11.48万吨 12月14日人民日报报道，赣南脐橙进入采收旺季，一批100万斤脐橙经龙南海关报关后将搭乘赣州国际陆港中欧班列出海；第五届赣南脐橙国际博览会首设“赣南脐橙出海馆”，28家企业现场签约11.48万吨（其中国外合约3000吨）。赣州已有605家企业获批使用赣南脐橙地理标志证明商标，13个产地冷链集配中心实现鲜果2小时内预冷锁鲜，会昌永记果业今年新开拓俄罗斯、新加坡市场。 赣南脐橙 人民日报" style="--acc:var(--s3)"><a class="n-title" href="http://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196178.html" target="_blank" rel="noopener noreferrer">赣南脐橙采收季：100万斤将搭中欧班列出海，博览会签约11.48万吨</a><p class="n-sum">12月14日人民日报报道，赣南脐橙进入采收旺季，一批100万斤脐橙经龙南海关报关后将搭乘赣州国际陆港中欧班列出海；第五届赣南脐橙国际博览会首设“赣南脐橙出海馆”，28家企业现场签约11.48万吨（其中国外合约3000吨）。赣州已有605家企业获批使用赣南脐橙地理标志证明商标，13个产地冷链集配中心实现鲜果2小时内预冷锁鲜，会昌永记果业今年新开拓俄罗斯、新加坡市场。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">赣南脐橙</span><span>人民日报</span><span>·</span><span>2026-12-14</span><a class="n-link" href="http://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196178.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="沂源苹果订单农业：32万亩年产7亿公斤，平台锁定订单3万余吨 12月14日齐鲁网报道，山东沂源32万亩苹果园推行标准化、数字化种植和订单农业：标准化种植使产量提高30%以上，数字化管理将优质果率提升至80%左右，优质果售价6元/斤、约为普通苹果两倍；农产品交易平台累计锁定苹果订单3万余吨。全县苹果年产量7亿公斤，产业总产值突破46亿元。 沂源苹果 齐鲁网·闪电新闻" style="--acc:var(--s3)"><a class="n-title" href="https://news.iqilu.com/shandong/yuanchuang/2026/1214/5971111.shtml" target="_blank" rel="noopener noreferrer">沂源苹果订单农业：32万亩年产7亿公斤，平台锁定订单3万余吨</a><p class="n-sum">12月14日齐鲁网报道，山东沂源32万亩苹果园推行标准化、数字化种植和订单农业：标准化种植使产量提高30%以上，数字化管理将优质果率提升至80%左右，优质果售价6元/斤、约为普通苹果两倍；农产品交易平台累计锁定苹果订单3万余吨。全县苹果年产量7亿公斤，产业总产值突破46亿元。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">沂源苹果</span><span>齐鲁网·闪电新闻</span><span>·</span><span>2026-12-14</span><a class="n-link" href="https://news.iqilu.com/shandong/yuanchuang/2026/1214/5971111.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="浙江柑橘靠深加工稳价：桔瓣罐头产能全国第一，台州一罐日产量提至470吨 12月14日报道，浙江有118万亩橘园、年产量187万吨，今年虽是柑橘大年，但广西砂糖橘、赣南脐橙田头收购价跌破1元/斤，四川爱媛最低跌至5角；浙江以深加工对冲——桔瓣罐头年加工能力居全国首位、产品远销20多个国家和地区，台州一罐食品日产量由300吨提高到470吨、出口量约占全国八分之一；衢州金明生物投产全球首条日产120吨柑橘囊胞智能化生产线，天子股份占国内柑橘囊胞约80%份额。象山红美人增产约23%、总产量超4万吨，统货田头价约8元/斤。 浙江柑橘 今日黄岩（黄岩新闻网）" style="--acc:var(--s4)"><a class="n-title" href="http://hynews.zjol.com.cn/hynews/system/2026/12/14/035354112.shtml" target="_blank" rel="noopener noreferrer">浙江柑橘靠深加工稳价：桔瓣罐头产能全国第一，台州一罐日产量提至470吨</a><p class="n-sum">12月14日报道，浙江有118万亩橘园、年产量187万吨，今年虽是柑橘大年，但广西砂糖橘、赣南脐橙田头收购价跌破1元/斤，四川爱媛最低跌至5角；浙江以深加工对冲——桔瓣罐头年加工能力居全国首位、产品远销20多个国家和地区，台州一罐食品日产量由300吨提高到470吨、出口量约占全国八分之一；衢州金明生物投产全球首条日产120吨柑橘囊胞智能化生产线，天子股份占国内柑橘囊胞约80%份额。象山红美人增产约23%、总产量超4万吨，统货田头价约8元/斤。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">浙江柑橘</span><span>今日黄岩（黄岩新闻网）</span><span>·</span><span>2026-12-14</span><a class="n-link" href="http://hynews.zjol.com.cn/hynews/system/2026/12/14/035354112.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="车厘子价格“腰斩”：长沙红星市场从60—80元/斤降至30—50元/斤 12月14日侃财邦报道，随着海运智利车厘子大批量到货，长沙红星全球农批中心车厘子报价由空运尝鲜阶段约60—80元/斤降至30—50元/斤，近乎腰斩；商户称五斤中出现一斤坏果并不少见，80元五斤的货甚至可能一半是坏果。湖南省商务厅第49周监测显示，全省水果零售均价10.29元/公斤、小幅回落0.5%，葡萄、梨、柑橘、苹果分别下行1.6%、1.2%、1.1%和0.3%。 红星全球农批中心 侃财邦（湘潭在线）" style="--acc:var(--s7)"><a class="n-title" href="https://www.xtol.cn/2026/12/14/99611687.html" target="_blank" rel="noopener noreferrer">车厘子价格“腰斩”：长沙红星市场从60—80元/斤降至30—50元/斤</a><p class="n-sum">12月14日侃财邦报道，随着海运智利车厘子大批量到货，长沙红星全球农批中心车厘子报价由空运尝鲜阶段约60—80元/斤降至30—50元/斤，近乎腰斩；商户称五斤中出现一斤坏果并不少见，80元五斤的货甚至可能一半是坏果。湖南省商务厅第49周监测显示，全省水果零售均价10.29元/公斤、小幅回落0.5%，葡萄、梨、柑橘、苹果分别下行1.6%、1.2%、1.1%和0.3%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">红星全球农批中心</span><span>侃财邦（湘潭在线）</span><span>·</span><span>2026-12-14</span><a class="n-link" href="https://www.xtol.cn/2026/12/14/99611687.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="苹果期现同步走弱：新季冷库库存1021.80万吨同比增38.87% 12月14日期货日报报道，苹果期货12月连收6根阴线后止跌，现货端压力仍大。卓创资讯数据显示，2026年新季苹果期初最大库存1021.80万吨，同比增加286.03万吨、增幅38.87%；甘肃静宁75#以上半商品果农货收购价由4.6—4.8元/斤跌至4.1—4.2元/斤，冷库主流报价3.0—3.5元/斤、累计跌幅16.46%；东莞市场甘肃庆阳80#以上毛批价由5.5元/斤跌至4.1元/斤、跌24.45%。 苹果 期货日报（建信期货转载）" style="--acc:var(--s7)"><a class="n-title" href="https://www.ccbfutures.com/main/a/20261214/80299.shtml?type=1&amp;headercatalogno=information_center" target="_blank" rel="noopener noreferrer">苹果期现同步走弱：新季冷库库存1021.80万吨同比增38.87%</a><p class="n-sum">12月14日期货日报报道，苹果期货12月连收6根阴线后止跌，现货端压力仍大。卓创资讯数据显示，2026年新季苹果期初最大库存1021.80万吨，同比增加286.03万吨、增幅38.87%；甘肃静宁75#以上半商品果农货收购价由4.6—4.8元/斤跌至4.1—4.2元/斤，冷库主流报价3.0—3.5元/斤、累计跌幅16.46%；东莞市场甘肃庆阳80#以上毛批价由5.5元/斤跌至4.1元/斤、跌24.45%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">苹果</span><span>期货日报（建信期货转载）</span><span>·</span><span>2026-12-14</span><a class="n-link" href="https://www.ccbfutures.com/main/a/20261214/80299.shtml?type=1&amp;headercatalogno=information_center" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="12月14日农产品批发价格200指数116.01，6种水果均价6.89元/公斤涨2.1% 据农业农村部监测，12月14日“农产品批发价格200指数”为116.01，比上周五上升1.20个点；“菜篮子”产品批发价格指数为116.40，上升1.39个点。重点监测的6种水果平均价格为6.89元/公斤，比上周五上升2.1%；28种蔬菜平均价格4.48元/公斤，上升2.5%。 农业农村部 中国农产品市场协会（农业农村部）" style="--acc:var(--s7)"><a class="n-title" href="http://www.chama.agri.cn/qbz/scfx/202612/t20261214_8890316.htm" target="_blank" rel="noopener noreferrer">12月14日农产品批发价格200指数116.01，6种水果均价6.89元/公斤涨2.1%</a><p class="n-sum">据农业农村部监测，12月14日“农产品批发价格200指数”为116.01，比上周五上升1.20个点；“菜篮子”产品批发价格指数为116.40，上升1.39个点。重点监测的6种水果平均价格为6.89元/公斤，比上周五上升2.1%；28种蔬菜平均价格4.48元/公斤，上升2.5%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">农业农村部</span><span>中国农产品市场协会（农业农村部）</span><span>·</span><span>2026-12-14</span><a class="n-link" href="http://www.chama.agri.cn/qbz/scfx/202612/t20261214_8890316.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="12月14日柑橘行情：全国销地均价5.93元/公斤，砂糖橘3.00—18.00元/公斤 12月14日农资与市场报价显示，全国105处销地柑橘均价5.93元/公斤、中位5.30元/公斤，内地17省83处5.09元/公斤、新疆22处9.11元/公斤；砂糖橘3.00—18.00元/公斤、脐橙4.70—14.00元/公斤、沃柑3.10—8.00元/公斤。产地端脐橙由1.85涨至2.05元/公斤（+10.8%），晚熟沃柑、耙耙柑价格回落。 柑橘 农资与市场" style="--acc:var(--s7)"><a class="n-title" href="https://www.enongzi.com/news/details?id=775e351b-5d7a-4ea1-a358-f4cd969a44af" target="_blank" rel="noopener noreferrer">12月14日柑橘行情：全国销地均价5.93元/公斤，砂糖橘3.00—18.00元/公斤</a><p class="n-sum">12月14日农资与市场报价显示，全国105处销地柑橘均价5.93元/公斤、中位5.30元/公斤，内地17省83处5.09元/公斤、新疆22处9.11元/公斤；砂糖橘3.00—18.00元/公斤、脐橙4.70—14.00元/公斤、沃柑3.10—8.00元/公斤。产地端脐橙由1.85涨至2.05元/公斤（+10.8%），晚熟沃柑、耙耙柑价格回落。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">柑橘</span><span>农资与市场</span><span>·</span><span>2026-12-14</span><a class="n-link" href="https://www.enongzi.com/news/details?id=775e351b-5d7a-4ea1-a358-f4cd969a44af" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="印尼鲜食榴莲正式获准输华：中印尼12月14日签署检疫和食品安全议定书 12月14日，印尼检疫局（barantin）局长阿卜杜勒·卡迪尔·卡尔丁与中国海关总署署长孙梅君在北京签署印尼鲜食榴莲输华检疫和食品安全要求议定书，印尼整颗鲜榴莲正式获得对华出口准入。印尼此前已于2025年5月获得冷冻榴莲输华准入，此次扩大到鲜食整果，进一步拓宽中国冬季榴莲供应来源。 印尼检疫局/海关总署 jpnn（印尼）" style="--acc:var(--s8)"><a class="n-title" href="https://www.jpnn.com/news/karding-ke-beijing-teken-protokol-durian-segar-indonesia-bisa-merambah-tiongkok" target="_blank" rel="noopener noreferrer">印尼鲜食榴莲正式获准输华：中印尼12月14日签署检疫和食品安全议定书</a><p class="n-sum">12月14日，印尼检疫局（Barantin）局长阿卜杜勒·卡迪尔·卡尔丁与中国海关总署署长孙梅君在北京签署印尼鲜食榴莲输华检疫和食品安全要求议定书，印尼整颗鲜榴莲正式获得对华出口准入。印尼此前已于2025年5月获得冷冻榴莲输华准入，此次扩大到鲜食整果，进一步拓宽中国冬季榴莲供应来源。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">印尼检疫局/海关总署</span><span>JPNN（印尼）</span><span>·</span><span>2026-12-14</span><a class="n-link" href="https://www.jpnn.com/news/karding-ke-beijing-teken-protokol-durian-segar-indonesia-bisa-merambah-tiongkok" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="relations" data-region="国内" data-search="多国榴莲接续上市：前10个月中国水果进口额186.6亿美元、同比增4.6% 12月14日报道，北京新发地水果批发市场榴莲已实现不同国家、不同产区接续上市，打破过去泰国榴莲产季结束后即进入淡季的格局；越南、菲律宾、马来西亚、老挝等国陆续获得输华准入，推动榴莲价格持续下探。今年前10个月中国水果进口额186.6亿美元、同比增长4.6%；中老铁路水果冷链专列将部分线路运输时间由公路的5—7天缩至约3天，单柜榴莲损耗率由15%降至最低5%以下。 新发地 中国报道杂志社（腾讯新闻）" style="--acc:var(--s8)"><a class="n-title" href="https://news.qq.com/rain/a/20261214A05IJ600" target="_blank" rel="noopener noreferrer">多国榴莲接续上市：前10个月中国水果进口额186.6亿美元、同比增4.6%</a><p class="n-sum">12月14日报道，北京新发地水果批发市场榴莲已实现不同国家、不同产区接续上市，打破过去泰国榴莲产季结束后即进入淡季的格局；越南、菲律宾、马来西亚、老挝等国陆续获得输华准入，推动榴莲价格持续下探。今年前10个月中国水果进口额186.6亿美元、同比增长4.6%；中老铁路水果冷链专列将部分线路运输时间由公路的5—7天缩至约3天，单柜榴莲损耗率由15%降至最低5%以下。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">新发地</span><span>中国报道杂志社（腾讯新闻）</span><span>·</span><span>2026-12-14</span><a class="n-link" href="https://news.qq.com/rain/a/20261214A05IJ600" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="中央气象台：未来十天黄河以南至江南北部多低温雨雪冰冻，经济林果冻害风险较高 12月14日中央气象台农业气象提示，预计未来10天我国大部地区平均气温较常年同期偏低2—4℃，西北地区东南部、江汉、江淮、江南西部及河南、贵州等地部分地区偏低5—7℃；14—15日及17—19日西北地区东部、黄淮、江汉、江淮、江南西部和北部等地有降雪或雨夹雪、部分地区大到暴雪，湖北、湖南、贵州等地部分地区有冻雨。湖北、湖南、贵州等地油菜晚弱苗、露地蔬菜和经济林果冻害风险较高，江南、华南部分地区中到大雨不利经济林果成熟采收。 中央气象台 中国气象局（中央气象台）" style="--acc:var(--s9)"><a class="n-title" href="https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xtpxw/202612/t20261214_8191022.html" target="_blank" rel="noopener noreferrer">中央气象台：未来十天黄河以南至江南北部多低温雨雪冰冻，经济林果冻害风险较高</a><p class="n-sum">12月14日中央气象台农业气象提示，预计未来10天我国大部地区平均气温较常年同期偏低2—4℃，西北地区东南部、江汉、江淮、江南西部及河南、贵州等地部分地区偏低5—7℃；14—15日及17—19日西北地区东部、黄淮、江汉、江淮、江南西部和北部等地有降雪或雨夹雪、部分地区大到暴雪，湖北、湖南、贵州等地部分地区有冻雨。湖北、湖南、贵州等地油菜晚弱苗、露地蔬菜和经济林果冻害风险较高，江南、华南部分地区中到大雨不利经济林果成熟采收。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">中央气象台</span><span>中国气象局（中央气象台）</span><span>·</span><span>2026-12-14</span><a class="n-link" href="https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xtpxw/202612/t20261214_8191022.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国际" data-search="韩国济州柑橘遭冰雹：约1.5万吨受损，16日起市场隔离、每公斤补贴210韩元 12月14日韩国《农民新闻》报道，12月6日济州中文洞至城山邑一带降下直径3—5厘米冰雹，正值采收期的露地柑橘受损，预计受灾量1.5万吨；济州道投入32亿韩元预备费，自12月16日起受理申请，按受损柑橘每公斤210韩元补贴农户，并自14日起联合海军、海警和济州农协帮助清运落果、整理果园至24日。 济州柑橘 韩国农民新闻（nongmin.com）" style="--acc:var(--s9)"><a class="n-title" href="https://nongmin.com/article/20261214500288" target="_blank" rel="noopener noreferrer">韩国济州柑橘遭冰雹：约1.5万吨受损，16日起市场隔离、每公斤补贴210韩元</a><p class="n-sum">12月14日韩国《农民新闻》报道，12月6日济州中文洞至城山邑一带降下直径3—5厘米冰雹，正值采收期的露地柑橘受损，预计受灾量1.5万吨；济州道投入32亿韩元预备费，自12月16日起受理申请，按受损柑橘每公斤210韩元补贴农户，并自14日起联合海军、海警和济州农协帮助清运落果、整理果园至24日。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">济州柑橘</span><span>韩国农民新闻（Nongmin.com）</span><span>·</span><span>2026-12-14</span><a class="n-link" href="https://nongmin.com/article/20261214500288" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-12-14 17:34 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.12.12</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.12.12</b> 星期六</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">11</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">10</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">8</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">3</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">10</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">12月12日，海运智利车厘子集中到港，价格同比跌超20%：广州江南市场12月9日参考价62元/公斤、较去年同期降约26%，较空运价降约50%；智利车厘子委员会已将本季发运预估下调30%至9,270万箱（约46.3万吨），供给扩张与品质分化并行。国产果同步放量，12月12日内地砂糖橘批发价多在5.5—8.5元/公斤，富士苹果洛川批发价5.69元/公斤、广州江南7.30元/公斤。产区出口端，甘肃庆阳苹果75吨首次发往菲律宾、进入东盟市场，广西融安金桔年产量31万吨、产值超56亿元并远销东盟与美加俄阿联酋。企业端，宏辉果蔬披露前三季度归母净利240.79万元、同比降77.66%；智利驻华大使称本季产量略低于去年，但80%以上仍将供应中国。气象端，12日起中东部大范围雨雪冰冻上线、14—15日最强，16日0℃线南压至贵州东部至苏皖中部；秘鲁受厄尔尼诺重创，农业产出连续两月下滑、利马食品通胀升至六年新高。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="宏辉果蔬q3业绩说明会：前三季度归母净利240.79万元、同比降77.66% 12月11日宏辉果蔬（603336）召开2026年第三季度业绩说明会，披露前三季度归母净利润240.79万元、同比下降77.66%，第三季度归母净利润-276.11万元、同比下降171.62%；亏损主要因仅持有施美药业41.128%股份、标的利润大部分计入少数股东损益，并购贷款利息由上市公司承担，叠加果蔬业务收入下滑。前三季度经营活动现金流净额9,051.57万元、同比下降46.34%。 宏辉果蔬 金融界" style="--acc:var(--s1)"><a class="n-title" href="https://finance.jrj.com.cn/2026/12/11174459466260.shtml" target="_blank" rel="noopener noreferrer">宏辉果蔬Q3业绩说明会：前三季度归母净利240.79万元、同比降77.66%</a><p class="n-sum">12月11日宏辉果蔬（603336）召开2026年第三季度业绩说明会，披露前三季度归母净利润240.79万元、同比下降77.66%，第三季度归母净利润-276.11万元、同比下降171.62%；亏损主要因仅持有施美药业41.128%股份、标的利润大部分计入少数股东损益，并购贷款利息由上市公司承担，叠加果蔬业务收入下滑。前三季度经营活动现金流净额9,051.57万元、同比下降46.34%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">宏辉果蔬</span><span>金融界</span><span>·</span><span>2026-12-11</span><a class="n-link" href="https://finance.jrj.com.cn/2026/12/11174459466260.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="dole、fresh del monte业绩承压：香蕉销量下滑叠加关税与天气成本 12月11日demeter公共公司简报显示，dole与fresh del monte均将业绩走弱归因于香蕉销量下降，并叠加关税、厄尔尼诺相关不利天气以及中东局势推高的燃料与运输成本；fresh del monte还计提了哥斯达黎加病害防控的增量成本。 dole / fresh del monte demeter data" style="--acc:var(--s2)"><a class="n-title" href="https://demeterdata.ag/research/demeter-public-companies-briefing-primary-production-2026-12" target="_blank" rel="noopener noreferrer">Dole、Fresh Del Monte业绩承压：香蕉销量下滑叠加关税与天气成本</a><p class="n-sum">12月11日Demeter公共公司简报显示，Dole与Fresh Del Monte均将业绩走弱归因于香蕉销量下降，并叠加关税、厄尔尼诺相关不利天气以及中东局势推高的燃料与运输成本；Fresh Del Monte还计提了哥斯达黎加病害防控的增量成本。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">Dole / Fresh Del Monte</span><span>Demeter Data</span><span>·</span><span>2026-12-11</span><a class="n-link" href="https://demeterdata.ag/research/demeter-public-companies-briefing-primary-production-2026-12" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="庆阳苹果首次出口东盟：75吨发往菲律宾 12月11日报道，12月8日庆阳市举行2026产季苹果出口发车仪式，当天2吨庆阳苹果发往国家体育总局训练局、75吨发往菲律宾，这是庆阳苹果首次进入东盟市场。庆阳是“中国优质苹果之乡”，本次发车同时承担国家队备战保障产品供应。 庆阳苹果 甘肃经济信息网（甘肃日报）" style="--acc:var(--s3)"><a class="n-title" href="http://www.gsei.com.cn/html/1659/2026-12-11/content-721587.html" target="_blank" rel="noopener noreferrer">庆阳苹果首次出口东盟：75吨发往菲律宾</a><p class="n-sum">12月11日报道，12月8日庆阳市举行2026产季苹果出口发车仪式，当天2吨庆阳苹果发往国家体育总局训练局、75吨发往菲律宾，这是庆阳苹果首次进入东盟市场。庆阳是“中国优质苹果之乡”，本次发车同时承担国家队备战保障产品供应。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">庆阳苹果</span><span>甘肃经济信息网（甘肃日报）</span><span>·</span><span>2026-12-11</span><a class="n-link" href="http://www.gsei.com.cn/html/1659/2026-12-11/content-721587.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="广西融安金桔：23.5万亩、年产31万吨，产值超56亿元 12月11日报道，融安县介绍当前金桔种植面积23.5万亩、产量31万吨、产值超56亿元，带动10多万人从业，种植户人均年收入超2.3万元；金桔已形成种植、加工、品牌运营、跨境外销的完整链条，产品远销东盟国家及美国、加拿大、俄罗斯、阿联酋等地，今年上市前已有海外订单。 融安金桔 中国新闻网（搜狐转载）" style="--acc:var(--s3)"><a class="n-title" href="https://www.sohu.com/a/1113326824_123753" target="_blank" rel="noopener noreferrer">广西融安金桔：23.5万亩、年产31万吨，产值超56亿元</a><p class="n-sum">12月11日报道，融安县介绍当前金桔种植面积23.5万亩、产量31万吨、产值超56亿元，带动10多万人从业，种植户人均年收入超2.3万元；金桔已形成种植、加工、品牌运营、跨境外销的完整链条，产品远销东盟国家及美国、加拿大、俄罗斯、阿联酋等地，今年上市前已有海外订单。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">融安金桔</span><span>中国新闻网（搜狐转载）</span><span>·</span><span>2026-12-11</span><a class="n-link" href="https://www.sohu.com/a/1113326824_123753" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="百亿车厘子江湖：价格同比跌超20%，供给扩张与品质分化并行 12月12日第一财经报道，12月9日广州江南市场进口智利车厘子参考价62元/公斤，较去年同期下降约26%、较此前空运价格下降约50%；上海辉展市场海运桑提娜约50元/斤、空运斯凯拉雷约200元/斤。智利车厘子种植面积由2019年约3.8万公顷增至2025年约8万公顷，车厘子委员会已将2026/27产季发运预估下调30%至9,270万箱（约46.3万吨）；2015—2025年中国自智利进口鲜樱桃由7.43万吨增至57.88万吨，进口量增长约678.9%。 智利车厘子 第一财经" style="--acc:var(--s7)"><a class="n-title" href="https://www.yicai.com/news/103478790.html" target="_blank" rel="noopener noreferrer">百亿车厘子江湖：价格同比跌超20%，供给扩张与品质分化并行</a><p class="n-sum">12月12日第一财经报道，12月9日广州江南市场进口智利车厘子参考价62元/公斤，较去年同期下降约26%、较此前空运价格下降约50%；上海辉展市场海运桑提娜约50元/斤、空运斯凯拉雷约200元/斤。智利车厘子种植面积由2019年约3.8万公顷增至2025年约8万公顷，车厘子委员会已将2026/27产季发运预估下调30%至9,270万箱（约46.3万吨）；2015—2025年中国自智利进口鲜樱桃由7.43万吨增至57.88万吨，进口量增长约678.9%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">智利车厘子</span><span>第一财经</span><span>·</span><span>2026-12-12</span><a class="n-link" href="https://www.yicai.com/news/103478790.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="12月12日全国砂糖橘批发价：内地多在5.5—8.5元/公斤 12月12日农业农村部信息中心数据显示，全国主要批发市场砂糖橘价格内地多在5.5—8.5元/公斤：天津碧城6.40、上海农产品中心6.00、河南万邦7.50、长沙马王堆11.00；新疆因运距远价格明显偏高，乌鲁木齐北园春17.00、新疆绿珠九鼎18.00。 砂糖橘 证券之星（农业农村部信息中心）" style="--acc:var(--s7)"><a class="n-title" href="http://futures.stockstar.com/IG2026121200008059.shtml" target="_blank" rel="noopener noreferrer">12月12日全国砂糖橘批发价：内地多在5.5—8.5元/公斤</a><p class="n-sum">12月12日农业农村部信息中心数据显示，全国主要批发市场砂糖橘价格内地多在5.5—8.5元/公斤：天津碧城6.40、上海农产品中心6.00、河南万邦7.50、长沙马王堆11.00；新疆因运距远价格明显偏高，乌鲁木齐北园春17.00、新疆绿珠九鼎18.00。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">砂糖橘</span><span>证券之星（农业农村部信息中心）</span><span>·</span><span>2026-12-12</span><a class="n-link" href="http://futures.stockstar.com/IG2026121200008059.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="12月12日全国富士苹果批发价：洛川5.69元/公斤、广州江南7.30元/公斤 12月12日农业农村部信息中心数据显示，全国主要批发市场富士苹果价格分化：国家级洛川苹果批发市场5.69元/公斤、广州江南果菜批发市场7.30元/公斤、北京京丰岳各庄7.00元/公斤、上海农产品中心9.80元/公斤，最高西藏领峰农副产品16.00元/公斤。 富士苹果 证券之星（农业农村部信息中心）" style="--acc:var(--s7)"><a class="n-title" href="http://futures.stockstar.com/IG2026121200007934.shtml" target="_blank" rel="noopener noreferrer">12月12日全国富士苹果批发价：洛川5.69元/公斤、广州江南7.30元/公斤</a><p class="n-sum">12月12日农业农村部信息中心数据显示，全国主要批发市场富士苹果价格分化：国家级洛川苹果批发市场5.69元/公斤、广州江南果菜批发市场7.30元/公斤、北京京丰岳各庄7.00元/公斤、上海农产品中心9.80元/公斤，最高西藏领峰农副产品16.00元/公斤。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">富士苹果</span><span>证券之星（农业农村部信息中心）</span><span>·</span><span>2026-12-12</span><a class="n-link" href="http://futures.stockstar.com/IG2026121200007934.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="新华指数：进口香蕉价格指数连续持平，国产蕉与销地批发价下行 12月11日新华指数监测显示，截至12月4日新华-进口香蕉价格指数报595.19点、较11月27日环比持平，较基期下跌404.81点、跌幅40.48%；同期国产香蕉产地价格指数、皇帝蕉产地价格指数和销地批发价格指数均环比下跌，多产区供货充裕。 香蕉 新华财经" style="--acc:var(--s7)"><a class="n-title" href="https://m.cnfin.com/cy-lb//zixun/20261211/4507766_1.html" target="_blank" rel="noopener noreferrer">新华指数：进口香蕉价格指数连续持平，国产蕉与销地批发价下行</a><p class="n-sum">12月11日新华指数监测显示，截至12月4日新华-进口香蕉价格指数报595.19点、较11月27日环比持平，较基期下跌404.81点、跌幅40.48%；同期国产香蕉产地价格指数、皇帝蕉产地价格指数和销地批发价格指数均环比下跌，多产区供货充裕。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">香蕉</span><span>新华财经</span><span>·</span><span>2026-12-11</span><a class="n-link" href="https://m.cnfin.com/cy-lb//zixun/20261211/4507766_1.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="智利驻华大使：本季车厘子产量略低于去年，80%以上仍供中国 12月11日智利驻华大使在北京商超新产季车厘子上市活动现场表示，受厄尔尼诺影响，本季智利车厘子产量略低于去年，但仍将重点布局中国市场，计划将80%以上总产量供应中国；目前输华车厘子已实现线上证书核验。 智利车厘子 北京日报（都视频）" style="--acc:var(--s8)"><a class="n-title" href="https://xinwen.bjd.com.cn/content/s6b1c9c31e4b0e42f8f040bb4.html" target="_blank" rel="noopener noreferrer">智利驻华大使：本季车厘子产量略低于去年，80%以上仍供中国</a><p class="n-sum">12月11日智利驻华大使在北京商超新产季车厘子上市活动现场表示，受厄尔尼诺影响，本季智利车厘子产量略低于去年，但仍将重点布局中国市场，计划将80%以上总产量供应中国；目前输华车厘子已实现线上证书核验。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">智利车厘子</span><span>北京日报（都视频）</span><span>·</span><span>2026-12-12</span><a class="n-link" href="https://xinwen.bjd.com.cn/content/s6b1c9c31e4b0e42f8f040bb4.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="12日起中东部大范围雨雪冰冻，14—15日最强、16日0℃线南压 12月12日中央气象台预计，12日起中东部出现大范围低温雨雪冰冻，未来10天全国大部气温偏低2—4℃、部分地区偏低4—6℃，局地接近或突破历史同期最低；14—15日为本轮降雪和冰冻最强时段，陕西、山东、河南、湖北、苏皖等地部分地区有大到暴雪，湖北、湖南、贵州、重庆部分地区有冻雨或冰粒；16日最低气温0℃线位于贵州东部、湖南南部至苏皖中部一带。 柑橘/果蔬产区 中国气象局（腾讯新闻）" style="--acc:var(--s9)"><a class="n-title" href="https://news.qq.com/rain/a/20261212A061CD00" target="_blank" rel="noopener noreferrer">12日起中东部大范围雨雪冰冻，14—15日最强、16日0℃线南压</a><p class="n-sum">12月12日中央气象台预计，12日起中东部出现大范围低温雨雪冰冻，未来10天全国大部气温偏低2—4℃、部分地区偏低4—6℃，局地接近或突破历史同期最低；14—15日为本轮降雪和冰冻最强时段，陕西、山东、河南、湖北、苏皖等地部分地区有大到暴雪，湖北、湖南、贵州、重庆部分地区有冻雨或冰粒；16日最低气温0℃线位于贵州东部、湖南南部至苏皖中部一带。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">柑橘/果蔬产区</span><span>中国气象局（腾讯新闻）</span><span>·</span><span>2026-12-12</span><a class="n-link" href="https://news.qq.com/rain/a/20261212A061CD00" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国际" data-search="厄尔尼诺重创秘鲁农业：产出连续两月下滑，利马食品通胀升至6.27% 12月11日报道，受超强厄尔尼诺影响，秘鲁农业产出9月、10月同比分别下降9%和15%，橄榄、蓝莓、香蕉、芒果、柠檬等作物受冲击最重；11月利马年通胀升至6.27%、为六年来最高，秘鲁央行维持基准利率4.50%不变。 秘鲁水果 24econews" style="--acc:var(--s9)"><a class="n-title" href="https://www.24econews.com/peru/2026-12-11-bcrp-holds-rates-as-el-nino-pushes-food-inflation-to-six" target="_blank" rel="noopener noreferrer">厄尔尼诺重创秘鲁农业：产出连续两月下滑，利马食品通胀升至6.27%</a><p class="n-sum">12月11日报道，受超强厄尔尼诺影响，秘鲁农业产出9月、10月同比分别下降9%和15%，橄榄、蓝莓、香蕉、芒果、柠檬等作物受冲击最重；11月利马年通胀升至6.27%、为六年来最高，秘鲁央行维持基准利率4.50%不变。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">秘鲁水果</span><span>24EcoNews</span><span>·</span><span>2026-12-11</span><a class="n-link" href="https://www.24econews.com/peru/2026-12-11-bcrp-holds-rates-as-el-nino-pushes-food-inflation-to-six" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-12-12 17:35 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>
