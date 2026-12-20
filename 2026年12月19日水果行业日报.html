@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.12.19</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.12.19</b> 星期六</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">16</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">15</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">12</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">4</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">15</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">12月18日，多家期货机构援引卓创资讯数据称全国主产区苹果冷库库存达1008.83万吨、同比增加296.13万吨，创近五年同期新高、去库缓慢；智利海运车厘子集中到货，近一个月批发价降幅超一半，品质问题货占比升至约70%，智利樱桃委员会已将2026/27产季出口预估下调至约9270万箱（约46.3万吨）。企业端，安德利果汁拟1.18亿元出售礼泉安德利100%股权、预计处置收益约1280万元；地扪集团（Del Monte）宣布关闭哥斯达黎加11个香蕉种植场（涉约4000公顷、约3000名固定员工），并任命Mohammed Abbas为首席执行官、2027年1月4日生效。贸易与通道方面，全国首批2.2吨南非樱桃经上海口岸入境，前11个月上海口岸进口水果等农产品超2856.8亿元；澜湄合作知名人士考察团12月17—18日访蓉，关注中老泰班列与榴莲冷链通道。气象方面，19日起强冷空气影响广东，中北部大范围5℃以下、粤北有冻雨和霜冰冻；厄尔尼诺持续冲击拉美水果出口，秘鲁蓝莓新季出口预估下调21%、2027年牛油果或减产45%。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="安德利果汁拟1.18亿元出售礼泉安德利100%股权，预计处置收益约1280万元 12月18日安德利公告，公司全资子公司白水安德利果蔬汁有限公司拟将礼泉安德利果蔬汁有限公司100%股权转让给烟台联发水产有限公司，交易价格为1.18亿元；本次交易系公司根据浓缩果汁主业发展战略和业务布局调整作出的安排，股权转让完成后礼泉安德利不再纳入合并报表范围，处置股权产生的收益约1280万元将计入投资收益。 安德利果汁/白水安德利 证券之星（智通财经）" style="--acc:var(--s1)"><a class="n-title" href="https://stock.stockstar.com/notice/IG2026121800034655.shtml" target="_blank" rel="noopener noreferrer">安德利果汁拟1.18亿元出售礼泉安德利100%股权，预计处置收益约1280万元</a><p class="n-sum">12月18日安德利公告，公司全资子公司白水安德利果蔬汁有限公司拟将礼泉安德利果蔬汁有限公司100%股权转让给烟台联发水产有限公司，交易价格为1.18亿元；本次交易系公司根据浓缩果汁主业发展战略和业务布局调整作出的安排，股权转让完成后礼泉安德利不再纳入合并报表范围，处置股权产生的收益约1280万元将计入投资收益。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">安德利果汁/白水安德利</span><span>证券之星（智通财经）</span><span>·</span><span>2026-12-18</span><a class="n-link" href="https://stock.stockstar.com/notice/IG2026121800034655.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="地扪集团（del monte）关闭哥斯达黎加11个香蕉种植场，影响约4000公顷、近3000名固定员工 12月18日 freshplaza 报道，del monte 于12月14日宣布永久关闭哥斯达黎加11个香蕉种植场，涉及约4000公顷香蕉种植面积、约3000名固定员工；公司称因种植成本上升、持续高湿导致黑条叶斑病加重及汇率等因素影响农场盈利，此前今年5月已关闭4个农场。 del monte（地扪集团） freshplaza" style="--acc:var(--s2)"><a class="n-title" href="https://www.freshplaza.com/africa/article/9902868/del-monte-closes-11-banana-farms-in-costa-rica-affecting-about-3-000-jobs/" target="_blank" rel="noopener noreferrer">地扪集团（Del Monte）关闭哥斯达黎加11个香蕉种植场，影响约4000公顷、近3000名固定员工</a><p class="n-sum">12月18日 FreshPlaza 报道，Del Monte 于12月14日宣布永久关闭哥斯达黎加11个香蕉种植场，涉及约4000公顷香蕉种植面积、约3000名固定员工；公司称因种植成本上升、持续高湿导致黑条叶斑病加重及汇率等因素影响农场盈利，此前今年5月已关闭4个农场。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">Del Monte（地扪集团）</span><span>FreshPlaza</span><span>·</span><span>2026-12-18</span><a class="n-link" href="https://www.freshplaza.com/africa/article/9902868/del-monte-closes-11-banana-farms-in-costa-rica-affecting-about-3-000-jobs/" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="overseas" data-region="国际" data-search="地扪集团任命mohammed abbas为首席执行官，2027年1月4日起生效 12月18日 del monte corporation（nyse: dmc）提交8-k公告，mohammad abu-ghazaleh 辞去首席执行官及董事长职务、获任荣誉董事长；董事会批准现任总裁兼首席运营官 mohammed abbas 自2027年1月4日起担任首席执行官，首席独立董事 michael berthelot 将接任董事长。 del monte（地扪集团） 证券之星（金吾财讯）" style="--acc:var(--s2)"><a class="n-title" href="https://stock.stockstar.com/IG2026121800039983.shtml" target="_blank" rel="noopener noreferrer">地扪集团任命Mohammed Abbas为首席执行官，2027年1月4日起生效</a><p class="n-sum">12月18日 Del Monte Corporation（NYSE: DMC）提交8-K公告，Mohammad Abu-Ghazaleh 辞去首席执行官及董事长职务、获任荣誉董事长；董事会批准现任总裁兼首席运营官 Mohammed Abbas 自2027年1月4日起担任首席执行官，首席独立董事 Michael Berthelot 将接任董事长。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">Del Monte（地扪集团）</span><span>证券之星（金吾财讯）</span><span>·</span><span>2026-12-18</span><a class="n-link" href="https://stock.stockstar.com/IG2026121800039983.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="大连大樱桃首次实现冬季出口：750公斤“美早”通关发往海外 12月14日，大连凯恒伟生态农业有限公司750公斤新鲜采摘的“美早”樱桃经大连海关所属大连长兴岛海关查检合格后通关放行，这是大连大樱桃首次实现冬季出口、较往年初春出口期提前近三个月；今年1—11月大连海关共监管出口鲜樱桃393吨、货值4139.4万元，同比分别增长46.6%、89.9%。 大连大樱桃/凯恒伟农业 东北新闻网" style="--acc:var(--s3)"><a class="n-title" href="http://nongye.nen.com.cn/network/nypd/scmy/2026/12/18/988388368083588869.shtml" target="_blank" rel="noopener noreferrer">大连大樱桃首次实现冬季出口：750公斤“美早”通关发往海外</a><p class="n-sum">12月14日，大连凯恒伟生态农业有限公司750公斤新鲜采摘的“美早”樱桃经大连海关所属大连长兴岛海关查检合格后通关放行，这是大连大樱桃首次实现冬季出口、较往年初春出口期提前近三个月；今年1—11月大连海关共监管出口鲜樱桃393吨、货值4139.4万元，同比分别增长46.6%、89.9%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">大连大樱桃/凯恒伟农业</span><span>东北新闻网</span><span>·</span><span>2026-12-18</span><a class="n-link" href="http://nongye.nen.com.cn/network/nypd/scmy/2026/12/18/988388368083588869.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="“赵县雪花梨”地理标志证明商标获海关知识产权保护备案，为河北首个 12月19日报道，“赵县雪花梨”地理标志证明商标通过海关总署知识产权保护备案核准，成为河北省首个获此备案的地理标志证明商标，合规企业出口可享快速通关；今年前11个月，石家庄海关所属鹿泉海关累计监管出口鲜梨3.2亿元、同比增长14.3%。 赵县雪花梨 河北广播电视台" style="--acc:var(--s3)"><a class="n-title" href="https://www.hebtv.com/19/19js/zx/tt/12652501.shtml" target="_blank" rel="noopener noreferrer">“赵县雪花梨”地理标志证明商标获海关知识产权保护备案，为河北首个</a><p class="n-sum">12月19日报道，“赵县雪花梨”地理标志证明商标通过海关总署知识产权保护备案核准，成为河北省首个获此备案的地理标志证明商标，合规企业出口可享快速通关；今年前11个月，石家庄海关所属鹿泉海关累计监管出口鲜梨3.2亿元、同比增长14.3%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">赵县雪花梨</span><span>河北广播电视台</span><span>·</span><span>2026-12-19</span><a class="n-link" href="https://www.hebtv.com/19/19js/zx/tt/12652501.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="浙江建德本土草莓新品种“粉霞”正式上市 12月19日新华社报道，由浙江省农业科学院与建德市农业技术推广中心联合选育、建德本土冠名的草莓新品种“粉霞”正式上市，凭借独特外观、清甜风味成为今冬当地草莓季的一抹亮色。 建德草莓/浙江省农科院 新华社（新华网浙江）" style="--acc:var(--s3)"><a class="n-title" href="http://www.zj.xinhuanet.com/20261219/92ec7954a27e45bebd92f6e84c690539/c.html" target="_blank" rel="noopener noreferrer">浙江建德本土草莓新品种“粉霞”正式上市</a><p class="n-sum">12月19日新华社报道，由浙江省农业科学院与建德市农业技术推广中心联合选育、建德本土冠名的草莓新品种“粉霞”正式上市，凭借独特外观、清甜风味成为今冬当地草莓季的一抹亮色。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">建德草莓/浙江省农科院</span><span>新华社（新华网浙江）</span><span>·</span><span>2026-12-19</span><a class="n-link" href="http://www.zj.xinhuanet.com/20261219/92ec7954a27e45bebd92f6e84c690539/c.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="永春柑橘首次实现“云上出海”：22.5吨柑橘经远程视频查检发往印尼 12月16日，永春聚富果品有限公司一批22.5吨柑橘经泉州海关远程视频查检合格后发往印度尼西亚，这是泉州海关首次在出口新鲜水果品类中应用远程查检监管模式，企业等待查检时间缩短约80%；本产季自11月26日启动以来，截至12月16日泉州海关共监管永春柑橘1.7万吨。 永春柑橘/聚富果品 泉州晚报" style="--acc:var(--s3)"><a class="n-title" href="https://www.qzwb.com/gb/content/2026-12/18/content_9267700.htm" target="_blank" rel="noopener noreferrer">永春柑橘首次实现“云上出海”：22.5吨柑橘经远程视频查检发往印尼</a><p class="n-sum">12月16日，永春聚富果品有限公司一批22.5吨柑橘经泉州海关远程视频查检合格后发往印度尼西亚，这是泉州海关首次在出口新鲜水果品类中应用远程查检监管模式，企业等待查检时间缩短约80%；本产季自11月26日启动以来，截至12月16日泉州海关共监管永春柑橘1.7万吨。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">永春柑橘/聚富果品</span><span>泉州晚报</span><span>·</span><span>2026-12-18</span><a class="n-link" href="https://www.qzwb.com/gb/content/2026-12/18/content_9267700.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="武鸣沃柑精深加工迎榨季：冰客食品15条果汁线，本榨季计划收购加工沃柑约2万吨 12月18日南宁市工信局消息，武鸣沃柑精深加工龙头企业广西冰客食品有限公司布局15条专业化果汁生产线，拥有国内单机产能最大的hpp果汁加工线，全部产线投产后年产能超5万吨、年产值可达8亿元；本榨季新增快速降温锁鲜工艺，可日产果汁100吨、消耗鲜果约200吨，计划收购加工沃柑约2万吨、较去年增加8000吨，沃柑汁订单同比增长约70%，产品计划出口印度尼西亚、马来西亚、泰国。 广西冰客食品/武鸣沃柑 南宁市工业和信息化局" style="--acc:var(--s4)"><a class="n-title" href="http://gxj.nanning.gov.cn/qxdt/t6791459.html" target="_blank" rel="noopener noreferrer">武鸣沃柑精深加工迎榨季：冰客食品15条果汁线，本榨季计划收购加工沃柑约2万吨</a><p class="n-sum">12月18日南宁市工信局消息，武鸣沃柑精深加工龙头企业广西冰客食品有限公司布局15条专业化果汁生产线，拥有国内单机产能最大的HPP果汁加工线，全部产线投产后年产能超5万吨、年产值可达8亿元；本榨季新增快速降温锁鲜工艺，可日产果汁100吨、消耗鲜果约200吨，计划收购加工沃柑约2万吨、较去年增加8000吨，沃柑汁订单同比增长约70%，产品计划出口印度尼西亚、马来西亚、泰国。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">广西冰客食品/武鸣沃柑</span><span>南宁市工业和信息化局</span><span>·</span><span>2026-12-18</span><a class="n-link" href="http://gxj.nanning.gov.cn/qxdt/t6791459.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="processing" data-region="国内" data-search="江西宁都：赣南脐橙智能分选加工忙，精准测糖与ai辨形替代人工分拣 12月19日人民网报道，江西赣州宁都县果蔬智能集散中心内智能选果设备有序运转，当地许多果业企业、合作社通过设备更新，采用精准测糖及脐橙内外品质ai辨形技术进行标准化分选，替代人工分拣，提升作业效率和赣南脐橙选果质量。 赣南脐橙/宁都果蔬智能集散中心 人民网江西频道" style="--acc:var(--s4)"><a class="n-title" href="http://jx.people.com.cn/n2/2026/1219/c190260-41783892.html" target="_blank" rel="noopener noreferrer">江西宁都：赣南脐橙智能分选加工忙，精准测糖与AI辨形替代人工分拣</a><p class="n-sum">12月19日人民网报道，江西赣州宁都县果蔬智能集散中心内智能选果设备有序运转，当地许多果业企业、合作社通过设备更新，采用精准测糖及脐橙内外品质AI辨形技术进行标准化分选，替代人工分拣，提升作业效率和赣南脐橙选果质量。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">赣南脐橙/宁都果蔬智能集散中心</span><span>人民网江西频道</span><span>·</span><span>2026-12-19</span><a class="n-link" href="http://jx.people.com.cn/n2/2026/1219/c190260-41783892.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-retail" data-title="🛒 鲜果供应链" style="--acc:var(--s7)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s7)"></span>🛒 鲜果供应链</div></div><div class="seg-list"><article class="n-card" data-seg="retail" data-region="国内" data-search="全国苹果冷库库存1008.83万吨、同比增加296.13万吨，创近五年同期新高 12月18日同花顺研报观点汇总显示，截至12月17日全国主产区苹果冷库库存量为1008.83万吨，环比下降5.23万吨、同比增加296.13万吨；冷库库存创近五年同期新高，市场出货速度平缓、冷库货源积压明显，柑橘等替代水果分流消费。 苹果 同花顺财经（研报观点）" style="--acc:var(--s7)"><a class="n-title" href="http://goodsfu.10jqka.com.cn/20261218/c683035811.shtml" target="_blank" rel="noopener noreferrer">全国苹果冷库库存1008.83万吨、同比增加296.13万吨，创近五年同期新高</a><p class="n-sum">12月18日同花顺研报观点汇总显示，截至12月17日全国主产区苹果冷库库存量为1008.83万吨，环比下降5.23万吨、同比增加296.13万吨；冷库库存创近五年同期新高，市场出货速度平缓、冷库货源积压明显，柑橘等替代水果分流消费。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">苹果</span><span>同花顺财经（研报观点）</span><span>·</span><span>2026-12-18</span><a class="n-link" href="http://goodsfu.10jqka.com.cn/20261218/c683035811.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="车厘子近一个月降价超一半：品质问题货占比约70%，智利新产季出口预估下调至46.3万吨 12月18日上观新闻报道，智利海运车厘子集中到货后价格大幅回落，市场上能卖上好价的货约占两成，存在裂口、偏软等品质问题的货约占70%（往年20%—30%）；智利樱桃委员会近期将2026/27产季出口预估下调至约9270万箱、约46.3万吨，较最初预期低约三成，西郊国际近期每天车厘子进场约40吨、同比增加约5%。 智利车厘子 上观新闻（中华网）" style="--acc:var(--s7)"><a class="n-title" href="https://news.china.com/socialgd/10000169/20261218/50058538_1.html" target="_blank" rel="noopener noreferrer">车厘子近一个月降价超一半：品质问题货占比约70%，智利新产季出口预估下调至46.3万吨</a><p class="n-sum">12月18日上观新闻报道，智利海运车厘子集中到货后价格大幅回落，市场上能卖上好价的货约占两成，存在裂口、偏软等品质问题的货约占70%（往年20%—30%）；智利樱桃委员会近期将2026/27产季出口预估下调至约9270万箱、约46.3万吨，较最初预期低约三成，西郊国际近期每天车厘子进场约40吨、同比增加约5%。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">智利车厘子</span><span>上观新闻（中华网）</span><span>·</span><span>2026-12-18</span><a class="n-link" href="https://news.china.com/socialgd/10000169/20261218/50058538_1.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="retail" data-region="国内" data-search="二连浩特口岸果蔬出口累计104.6万吨，今年1—11月同比增13.3% 12月18日内蒙古自治区政府网消息，今年1—11月二连海关累计监管出口果蔬17.84万吨、货值4.57亿元，同比分别增长13.3%和47%；自2018年开通中蒙农产品“绿色通道”以来，截至今年11月底二连浩特公路口岸累计出口果蔬104.6万吨、货值21.99亿元，出口品种含苹果、西瓜、香蕉等10余种水果。 二连浩特口岸 内蒙古自治区人民政府（北方新报）" style="--acc:var(--s7)"><a class="n-title" href="https://www.nmg.gov.cn/zwyw/gzdt/msdt/202612/t20261218_2992252.html" target="_blank" rel="noopener noreferrer">二连浩特口岸果蔬出口累计104.6万吨，今年1—11月同比增13.3%</a><p class="n-sum">12月18日内蒙古自治区政府网消息，今年1—11月二连海关累计监管出口果蔬17.84万吨、货值4.57亿元，同比分别增长13.3%和47%；自2018年开通中蒙农产品“绿色通道”以来，截至今年11月底二连浩特公路口岸累计出口果蔬104.6万吨、货值21.99亿元，出口品种含苹果、西瓜、香蕉等10余种水果。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">二连浩特口岸</span><span>内蒙古自治区人民政府（北方新报）</span><span>·</span><span>2026-12-18</span><a class="n-link" href="https://www.nmg.gov.cn/zwyw/gzdt/msdt/202612/t20261218_2992252.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="澜湄合作知名人士考察团访蓉：走进成都国际铁路港和玉湖冷链，关注榴莲等农产品冷链通道 12月17日至18日，澜湄合作知名人士考察团访问成都，走进成都国际铁路港、玉湖冷链（成都）交易中心；满载榴莲、山竹的班列从澜湄流域国家驶向成都，成都国际铁路港开行中老、中老泰、中越班列及钦州铁海联运；泰方代表表示泰国很多农产品需要仓储和冷链，冷链设施与通道衔接可节省时间和成本，柬方提出希望打通成都至柬埔寨重要口岸、扩大市场准入。 成都国际铁路港/玉湖冷链 国际蓉（搜狐）" style="--acc:var(--s8)"><a class="n-title" href="https://www.sohu.com/a/1116743373_121106884" target="_blank" rel="noopener noreferrer">澜湄合作知名人士考察团访蓉：走进成都国际铁路港和玉湖冷链，关注榴莲等农产品冷链通道</a><p class="n-sum">12月17日至18日，澜湄合作知名人士考察团访问成都，走进成都国际铁路港、玉湖冷链（成都）交易中心；满载榴莲、山竹的班列从澜湄流域国家驶向成都，成都国际铁路港开行中老、中老泰、中越班列及钦州铁海联运；泰方代表表示泰国很多农产品需要仓储和冷链，冷链设施与通道衔接可节省时间和成本，柬方提出希望打通成都至柬埔寨重要口岸、扩大市场准入。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">成都国际铁路港/玉湖冷链</span><span>国际蓉（搜狐）</span><span>·</span><span>2026-12-18</span><a class="n-link" href="https://www.sohu.com/a/1116743373_121106884" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="relations" data-region="国内" data-search="全国首批2.2吨南非樱桃经上海口岸入境，前11月上海口岸进口水果等农产品超2856.8亿元 12月19日报道，全国首批2.2吨南非樱桃经上海浦东国际机场海关验放进入国内市场；今年前11个月上海口岸累计进口水果等农产品超2856.8亿元，占全国进口总量约两成；自首届进博会以来已有40余个国家的100余种水果新获输华准入。 上海口岸/南非樱桃 上观新闻/新民晚报（网易）" style="--acc:var(--s8)"><a class="n-title" href="https://www.163.com/dy/article/LEH4Q9F5055040N3.html" target="_blank" rel="noopener noreferrer">全国首批2.2吨南非樱桃经上海口岸入境，前11月上海口岸进口水果等农产品超2856.8亿元</a><p class="n-sum">12月19日报道，全国首批2.2吨南非樱桃经上海浦东国际机场海关验放进入国内市场；今年前11个月上海口岸累计进口水果等农产品超2856.8亿元，占全国进口总量约两成；自首届进博会以来已有40余个国家的100余种水果新获输华准入。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">上海口岸/南非樱桃</span><span>上观新闻/新民晚报（网易）</span><span>·</span><span>2026-12-19</span><a class="n-link" href="https://www.163.com/dy/article/LEH4Q9F5055040N3.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="19日起强冷空气影响广东：中北部大范围5℃以下，粤北有冻雨、霜冰冻，柑橘需适时采收 广东省气候中心12月18日农业气象旬报显示，19—21日受强冷空气影响广东气温明显下降，中北部将出现大范围5℃以下低温，19日粤北部分高海拔山区有冻雨或雨夹雪，20—21日早晨粤北部分市县有0℃以下低温和冰（霜）冻；本周农业气象条件评价为较差，建议加强冬季果园管理、适时采收成熟柑橘等果实。 广东柑橘 广东省气候中心（广东天气网）" style="--acc:var(--s9)"><a class="n-title" href="https://www.gd121.cn/tq/nyqx/nyqxxb/ff8080819d565bda01a2885a22871a67.shtml" target="_blank" rel="noopener noreferrer">19日起强冷空气影响广东：中北部大范围5℃以下，粤北有冻雨、霜冰冻，柑橘需适时采收</a><p class="n-sum">广东省气候中心12月18日农业气象旬报显示，19—21日受强冷空气影响广东气温明显下降，中北部将出现大范围5℃以下低温，19日粤北部分高海拔山区有冻雨或雨夹雪，20—21日早晨粤北部分市县有0℃以下低温和冰（霜）冻；本周农业气象条件评价为较差，建议加强冬季果园管理、适时采收成熟柑橘等果实。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">广东柑橘</span><span>广东省气候中心（广东天气网）</span><span>·</span><span>2026-12-18</span><a class="n-link" href="https://www.gd121.cn/tq/nyqx/nyqxxb/ff8080819d565bda01a2885a22871a67.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国际" data-search="厄尔尼诺持续冲击拉美水果出口：秘鲁蓝莓新季出口预估下调21%，2027年牛油果或减产45% 12月18日 freshplaza 报道，wmo估计厄尔尼诺条件在2027年3—5月持续概率达80%；秘鲁2026/27产季蓝莓出口预估由40.4万吨下调至30.4万吨、同比降21%，芒果出口预计约13.5万吨、同比降近40%，prohass预计2027年牛油果产量或因花期热胁迫下降至多45%；智利因降雨和冰雹将樱桃出口预估由1.32亿箱下调至9270万箱（5公斤箱）、同比降18.6%。 秘鲁蓝莓/智利樱桃/牛油果 freshplaza" style="--acc:var(--s9)"><a class="n-title" href="https://www.freshplaza.com/europe/article/9904097/el-nino-threatens-latin-american-fruit-exports-into-2027/" target="_blank" rel="noopener noreferrer">厄尔尼诺持续冲击拉美水果出口：秘鲁蓝莓新季出口预估下调21%，2027年牛油果或减产45%</a><p class="n-sum">12月18日 FreshPlaza 报道，WMO估计厄尔尼诺条件在2027年3—5月持续概率达80%；秘鲁2026/27产季蓝莓出口预估由40.4万吨下调至30.4万吨、同比降21%，芒果出口预计约13.5万吨、同比降近40%，ProHass预计2027年牛油果产量或因花期热胁迫下降至多45%；智利因降雨和冰雹将樱桃出口预估由1.32亿箱下调至9270万箱（5公斤箱）、同比降18.6%。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">秘鲁蓝莓/智利樱桃/牛油果</span><span>FreshPlaza</span><span>·</span><span>2026-12-18</span><a class="n-link" href="https://www.freshplaza.com/europe/article/9904097/el-nino-threatens-latin-american-fruit-exports-into-2027/" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-12-19 17:36 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果行业日报 2026.12.20</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+@media (prefers-color-scheme:dark){
+ :root:where(:not([data-theme="light"])){color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+}
+:root[data-theme="dark"]{color-scheme:dark;
+ --page:#0d0d0d; --surface:#1a1a19; --surface-2:#222221;
+ --text-1:#fff; --text-2:#c3c2b7; --text-3:#898781;
+ --grid:#2c2c2a; --baseline:#383835; --border:rgba(255,255,255,.10);
+ --up:#e66767; --down:#3987e5;
+ --s1:#3987e5; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --s6:#008300; --s7:#9085e9; --s8:#e66767; --s9:#14b8a6;}
+:root[data-theme="light"]{color-scheme:light;
+ --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#ffffff;
+ --text-1:#0b0b0b; --text-2:#52514e; --text-3:#898781;
+ --grid:#e1e0d9; --baseline:#c3c2b7; --border:rgba(11,11,11,.10);
+ --up:#e34948; --down:#2a78d6;
+ --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#4a3aa7; --s8:#e34948; --s9:#0d9488;}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ background:var(--page);color:var(--text-1);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1280px;margin:0 auto;padding:28px 20px 60px}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.hd-left{display:flex;gap:14px;align-items:center}
+.logo{font-size:34px;line-height:1}
+h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.sub{color:var(--text-2);font-size:13px;margin-top:2px}
+.hd-right{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--text-2)}
+.pill b{color:var(--text-1)}
+.btn{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--text-2);cursor:pointer}
+.btn:hover{border-color:var(--text-3)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+.kpi .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--text-2);margin-top:4px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:20px}
+.card h2{font-size:17px;margin-bottom:12px}
+.note{font-size:12px;color:var(--text-3);margin-bottom:8px}
+/* ===== 板块区块 ===== */
+.seg-section{margin-bottom:30px}
+.seg-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;
+ background:var(--surface);border:1px solid var(--border);border-left:5px solid var(--acc);border-radius:12px;margin-bottom:12px}
+.seg-title{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.seg-dot{width:10px;height:10px;border-radius:3px;flex:none}
+/* ===== 搜索栏 ===== */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:8px 16px;margin-bottom:20px;max-width:560px}
+.searchbar .sicon{font-size:15px;opacity:.7}
+.searchbar input{flex:1;border:none;outline:none;background:transparent;color:var(--text-1);font-size:14px;font-family:inherit}
+.searchbar input::placeholder{color:var(--text-3)}
+/* ===== 板块区块（纵向铺开，无 Tab；空板块不渲染） ===== */
+.seg-list{display:flex;flex-direction:column;gap:9px}
+/* ===== 新闻卡片（紧凑） ===== */
+.n-card{background:var(--surface-2);border:1px solid var(--border);border-left:3px solid var(--acc);border-radius:9px;padding:10px 11px;margin-bottom:9px;transition:border-color .15s,box-shadow .15s}
+.n-card:hover{border-color:var(--acc);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.n-title{color:var(--text-1);font-size:13.5px;font-weight:600;text-decoration:none;line-height:1.45}
+.n-title:hover{text-decoration:underline}
+.n-sum{color:var(--text-2);font-size:12px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.n-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:11px;color:var(--text-3)}
+.tag{font-size:10px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-2)}
+.tag.国内{color:var(--s3);border-color:var(--s3)}
+.tag.国际{color:var(--s1);border-color:var(--s1)}
+.enp{font-size:10px;color:var(--text-2);background:var(--page);border:1px solid var(--border);border-radius:999px;padding:1px 7px;white-space:nowrap}
+.n-link{color:var(--text-3);font-size:11px;text-decoration:none;white-space:nowrap;margin-left:auto;font-weight:600}
+.n-link:hover{color:var(--text-2);text-decoration:underline}
+.imp{font-size:10px;color:var(--s7);border:1px solid var(--s7);border-radius:999px;padding:1px 7px;font-weight:600;white-space:nowrap}
+/* ===== 今日概览（按板块纵向排列） ===== */
+.ov{list-style:none;margin:0;padding:0}
+.ov li{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--grid)}
+.ov li:last-child{border-bottom:none}
+.ov-emoji{flex:none;font-size:15px}
+.ov b{flex:none;white-space:nowrap;font-size:13.5px}
+.ov .t{color:var(--text-2);font-size:13px;line-height:1.6}
+.ov-text{color:var(--text-1);font-size:14px;line-height:1.9;text-align:justify;letter-spacing:.2px}
+footer{color:var(--text-3);font-size:12px;border-top:1px solid var(--grid);padding-top:16px;margin-top:8px}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="hd-left"><span class="logo">🍎</span><div><h1>水果行业日报</h1><p class="sub">产业板块 · 当日动态集中呈现（无新闻板块自动收起）</p></div></div>
+  <div class="hd-right"><span class="pill">🗓 <b>2026.12.20</b> 星期日</span><button class="btn" id="theme" onclick="toggleTheme()">🌙 深色</button></div>
+</header>
+
+<div class="searchbar"><span class="sicon">🔍</span><input id="q" type="text" placeholder="搜索新闻 / 企业 / 来源… 输入后按板块实时过滤"></div>
+
+<div class="kpis">
+<div class="kpi"><div class="v">14</div><div class="l">今日新闻</div></div>
+<div class="kpi"><div class="v">14</div><div class="l">覆盖企业家</div></div>
+<div class="kpi"><div class="v">10</div><div class="l">国内动态</div></div>
+<div class="kpi"><div class="v">4</div><div class="l">国际动态</div></div>
+<div class="kpi"><div class="v">14</div><div class="l">数据来源家</div></div>
+</div>
+
+<section class="card"><h2>📌 今日概览</h2><div class="ov-text">12月19—20日，中东部雨雪冰冻天气持续影响柑橘产区：湖北秭归正处采摘期的“九月红”脐橙被冰雪覆盖，太坪村5000多亩脐橙组织党员突击队抢收并出动8台无人机吊运；广西南宁武鸣区气象台19日发布霜冻蓝色预警，未来三天局部最低气温将降至4℃以下。中央气象台全球天气公报显示，巴西中南部、秘鲁西北部、阿根廷北部等南美产区出现中到大雨、局地暴雨，未来三天厄瓜多尔、秘鲁、智利南部等地仍有较强降雨，澳大利亚大部有37℃以上高温。国内产区与出口方面，浙江玉环首批600箱文旦发往加拿大、四川攀枝花晚熟芒果预计产量约65万吨、资中血橙大会24家客商签约4.7万吨、广西武鸣沃柑新销售季开市；深加工端漳州举办荔枝深加工产业投资推介会。外贸准入方面，前10个月越南榴莲出口额达40亿美元、前9个月近96%流向中国；缅甸牛油果输华议定书已签署、技术准入程序已提交中国海关总署，预计2027年获批。企业端，百果园独家首发南京溧水草莓新品“零零莓”；海外牛油果巨头Mission Produce 2026财年四季度营收4.551亿美元、同比增43%。</div></section>
+
+<section class="seg-section" id="seg-domestic" data-title="🏭 国内" style="--acc:var(--s1)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s1)"></span>🏭 国内</div></div><div class="seg-list"><article class="n-card" data-seg="domestic" data-region="国内" data-search="百果园独家首发南京溧水草莓新品“零零莓”，主打零化学激素、零农残 12月19日，南京市溧水区东屏街道金色庄园发布草莓新品“零零莓”，主打“零化学激素、零农残”，为白草莓品种；该品种本月底将在南京全面上市，并将在百果园渠道独家首发。 百果园/金色庄园 南京日报（新浪财经）" style="--acc:var(--s1)"><a class="n-title" href="https://finance.sina.cn/2026-12-20/detail-inkeufmw9096757.d.html" target="_blank" rel="noopener noreferrer">百果园独家首发南京溧水草莓新品“零零莓”，主打零化学激素、零农残</a><p class="n-sum">12月19日，南京市溧水区东屏街道金色庄园发布草莓新品“零零莓”，主打“零化学激素、零农残”，为白草莓品种；该品种本月底将在南京全面上市，并将在百果园渠道独家首发。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">百果园/金色庄园</span><span>南京日报（新浪财经）</span><span>·</span><span>2026-12-20</span><a class="n-link" href="https://finance.sina.cn/2026-12-20/detail-inkeufmw9096757.d.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-overseas" data-title="🌍 海外" style="--acc:var(--s2)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s2)"></span>🌍 海外</div></div><div class="seg-list"><article class="n-card" data-seg="overseas" data-region="国际" data-search="mission produce 2026财年四季度营收4.551亿美元、同比增43%，牛油果销量增50% 12月19日发布的财报电话会记录显示，mission produce截至10月31日的2026财年第四季度营收4.551亿美元、同比增长43%，牛油果销量2.723亿磅、同比增长50%，调整后ebitda为5750万美元，增长主要来自收购calavo及牛油果销量提升；公司同时提示厄尔尼诺将对秘鲁种植业务带来不利影响。 mission produce mitrade（财报电话会记录）" style="--acc:var(--s2)"><a class="n-title" href="https://www.mitrade.com/ae-en/insights/news/live-news/article-8-2325485-20261219" target="_blank" rel="noopener noreferrer">Mission Produce 2026财年四季度营收4.551亿美元、同比增43%，牛油果销量增50%</a><p class="n-sum">12月19日发布的财报电话会记录显示，Mission Produce截至10月31日的2026财年第四季度营收4.551亿美元、同比增长43%，牛油果销量2.723亿磅、同比增长50%，调整后EBITDA为5750万美元，增长主要来自收购Calavo及牛油果销量提升；公司同时提示厄尔尼诺将对秘鲁种植业务带来不利影响。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">Mission Produce</span><span>Mitrade（财报电话会记录）</span><span>·</span><span>2026-12-19</span><a class="n-link" href="https://www.mitrade.com/ae-en/insights/news/live-news/article-8-2325485-20261219" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-production" data-title="🌱 种植" style="--acc:var(--s3)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s3)"></span>🌱 种植</div></div><div class="seg-list"><article class="n-card" data-seg="production" data-region="国内" data-search="浙江玉环2026年首批600箱文旦出口加拿大，上架价较国内翻番 12月19日下午，浙江台州玉环市2026年首批出口文旦集中装车，600箱精挑细选的优质文旦运往广东深圳后转口加拿大市场，预计20多天后抵达，上架后较国内市场价翻番；本批优先挑选露天种植果，后续计划进军中东、俄罗斯等市场。 玉环文旦 中新网（新浪财经）" style="--acc:var(--s3)"><a class="n-title" href="https://finance.sina.com.cn/roll/2026-12-20/doc-inketzcy9140197.shtml" target="_blank" rel="noopener noreferrer">浙江玉环2026年首批600箱文旦出口加拿大，上架价较国内翻番</a><p class="n-sum">12月19日下午，浙江台州玉环市2026年首批出口文旦集中装车，600箱精挑细选的优质文旦运往广东深圳后转口加拿大市场，预计20多天后抵达，上架后较国内市场价翻番；本批优先挑选露天种植果，后续计划进军中东、俄罗斯等市场。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">玉环文旦</span><span>中新网（新浪财经）</span><span>·</span><span>2026-12-20</span><a class="n-link" href="https://finance.sina.com.cn/roll/2026-12-20/doc-inketzcy9140197.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="攀枝花晚熟芒果投产面积85万亩，今年预计产量约65万吨、产值37亿元 新华社12月20日报道，攀枝花市农业农村局数据显示，全市3.5万果农种植芒果，今年投产面积达85万亩，预计产量约65万吨，产值37亿元、同比增长9%左右；当地通过新品种迭代、深加工延链和农文旅融合增值，攀枝花芒果品牌价值达42.53亿元。 攀枝花芒果 新华社（新浪财经）" style="--acc:var(--s3)"><a class="n-title" href="https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeumtu9013971.shtml" target="_blank" rel="noopener noreferrer">攀枝花晚熟芒果投产面积85万亩，今年预计产量约65万吨、产值37亿元</a><p class="n-sum">新华社12月20日报道，攀枝花市农业农村局数据显示，全市3.5万果农种植芒果，今年投产面积达85万亩，预计产量约65万吨，产值37亿元、同比增长9%左右；当地通过新品种迭代、深加工延链和农文旅融合增值，攀枝花芒果品牌价值达42.53亿元。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">攀枝花芒果</span><span>新华社（新浪财经）</span><span>·</span><span>2026-12-20</span><a class="n-link" href="https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeumtu9013971.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="四川眉山百亩南瓜柑首次出口，正装2万斤发往哥伦比亚 12月20日报道，眉山市东坡区永寿镇100亩南瓜柑进入成熟采摘期，预计总产量30万斤，今年果园批发价为每斤5.5元；今年首次接到国外订单，正装运2万斤发往哥伦比亚。 眉山南瓜柑 微东坡（搜狐）" style="--acc:var(--s3)"><a class="n-title" href="https://www.sohu.com/a/1117290287_100152387" target="_blank" rel="noopener noreferrer">四川眉山百亩南瓜柑首次出口，正装2万斤发往哥伦比亚</a><p class="n-sum">12月20日报道，眉山市东坡区永寿镇100亩南瓜柑进入成熟采摘期，预计总产量30万斤，今年果园批发价为每斤5.5元；今年首次接到国外订单，正装运2万斤发往哥伦比亚。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">眉山南瓜柑</span><span>微东坡（搜狐）</span><span>·</span><span>2026-12-20</span><a class="n-link" href="https://www.sohu.com/a/1117290287_100152387" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="2026年草莓产业发展振兴大会在南通开幕，全市草莓种植面积近4万亩 12月19日，草莓产业发展振兴大会在江苏南通通州开幕，围绕品种、技术、标准、品牌、销售等环节共商草莓全产业链提质增效；目前南通全市草莓种植面积近4万亩，产品已进驻山姆、盒马等平台，并布局直播带货、社区团购等新零售渠道。 南通草莓 我苏（江苏广电）" style="--acc:var(--s3)"><a class="n-title" href="https://m.ourjiangsu.com/news/2026/12/20/1584232639785439232.html" target="_blank" rel="noopener noreferrer">2026年草莓产业发展振兴大会在南通开幕，全市草莓种植面积近4万亩</a><p class="n-sum">12月19日，草莓产业发展振兴大会在江苏南通通州开幕，围绕品种、技术、标准、品牌、销售等环节共商草莓全产业链提质增效；目前南通全市草莓种植面积近4万亩，产品已进驻山姆、盒马等平台，并布局直播带货、社区团购等新零售渠道。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">南通草莓</span><span>我苏（江苏广电）</span><span>·</span><span>2026-12-20</span><a class="n-link" href="https://m.ourjiangsu.com/news/2026/12/20/1584232639785439232.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="资中血橙产业发展大会签约4.7万吨，全县血橙全产业链产值突破93亿元 12月19日，2026年资中血橙产业发展大会在四川资中开幕，24家客商与资中血橙协会及果企签订血橙销售订单4.7万吨；资中血橙种植面积近20万亩、年产量达40万吨，全产业链产值突破93亿元。 资中血橙 封面新闻（网易）" style="--acc:var(--s3)"><a class="n-title" href="https://www.163.com/dy/article/LEI28J7K0514D3UH.html" target="_blank" rel="noopener noreferrer">资中血橙产业发展大会签约4.7万吨，全县血橙全产业链产值突破93亿元</a><p class="n-sum">12月19日，2026年资中血橙产业发展大会在四川资中开幕，24家客商与资中血橙协会及果企签订血橙销售订单4.7万吨；资中血橙种植面积近20万亩、年产量达40万吨，全产业链产值突破93亿元。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">资中血橙</span><span>封面新闻（网易）</span><span>·</span><span>2026-12-19</span><a class="n-link" href="https://www.163.com/dy/article/LEI28J7K0514D3UH.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="production" data-region="国内" data-search="2026/2027销售季武鸣沃柑开市活动12月20日在南宁北农产品交易中心举行 12月20日，2026/2027年销售季武鸣沃柑开市活动在南宁北农产品交易中心主会场举行，包含开市仪式、产销签约、产业推介、销售洽谈及特色水果展销等环节。 武鸣沃柑 武鸣信息网（微信公众号）" style="--acc:var(--s3)"><a class="n-title" href="https://mp.weixin.qq.com/s/amtt6fe4XXm7vZ23Wt9sEw" target="_blank" rel="noopener noreferrer">2026/2027销售季武鸣沃柑开市活动12月20日在南宁北农产品交易中心举行</a><p class="n-sum">12月20日，2026/2027年销售季武鸣沃柑开市活动在南宁北农产品交易中心主会场举行，包含开市仪式、产销签约、产业推介、销售洽谈及特色水果展销等环节。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">武鸣沃柑</span><span>武鸣信息网（微信公众号）</span><span>·</span><span>2026-12-20</span><a class="n-link" href="https://mp.weixin.qq.com/s/amtt6fe4XXm7vZ23Wt9sEw" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-processing" data-title="🧃 加工" style="--acc:var(--s4)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s4)"></span>🧃 加工</div></div><div class="seg-list"><article class="n-card" data-seg="processing" data-region="国内" data-search="漳州荔枝深加工产业投资推介会举行，以荔枝酒为主载体推动全链增值 12月18日，品牌企业新品发布会暨漳州荔枝深加工产业投资推介会在漳州三馆举办，活动以荔枝酒为主产品和合作载体，围绕荔枝白兰地研发、荔枝鲜果贸易等开展推介，中粮集团举办新品发布活动；现场举行集中签约仪式，聚焦供采协议、渠道合作等达成一批合作成果。 中粮集团/漳州荔枝产业协会 闽南日报（漳州新闻网）" style="--acc:var(--s4)"><a class="n-title" href="http://www.zznews.cn/system/2026/12/19/031419744.shtml" target="_blank" rel="noopener noreferrer">漳州荔枝深加工产业投资推介会举行，以荔枝酒为主载体推动全链增值</a><p class="n-sum">12月18日，品牌企业新品发布会暨漳州荔枝深加工产业投资推介会在漳州三馆举办，活动以荔枝酒为主产品和合作载体，围绕荔枝白兰地研发、荔枝鲜果贸易等开展推介，中粮集团举办新品发布活动；现场举行集中签约仪式，聚焦供采协议、渠道合作等达成一批合作成果。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">中粮集团/漳州荔枝产业协会</span><span>闽南日报（漳州新闻网）</span><span>·</span><span>2026-12-19</span><a class="n-link" href="http://www.zznews.cn/system/2026/12/19/031419744.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-relations" data-title="🌐 国际关系" style="--acc:var(--s8)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s8)"></span>🌐 国际关系</div></div><div class="seg-list"><article class="n-card" data-seg="relations" data-region="国际" data-search="前10个月越南榴莲出口额达40亿美元，前9个月近96%流向中国 12月20日国际在线援引越南《越南快讯》12月上旬报道，今年前10个月越南榴莲出口额达40亿美元（约合268亿元人民币），超过2025年全年38.6亿美元的纪录，其中前9个月近96%的出口流向中国；自2022年获准进入中国市场以来，越南榴莲对华出口规模已增长9倍。 越南榴莲 中央广电总台国际在线" style="--acc:var(--s8)"><a class="n-title" href="https://news.cri.cn/20261220/b1944e7b-c0f0-4198-bd38-458c93abb0af.html" target="_blank" rel="noopener noreferrer">前10个月越南榴莲出口额达40亿美元，前9个月近96%流向中国</a><p class="n-sum">12月20日国际在线援引越南《越南快讯》12月上旬报道，今年前10个月越南榴莲出口额达40亿美元（约合268亿元人民币），超过2025年全年38.6亿美元的纪录，其中前9个月近96%的出口流向中国；自2022年获准进入中国市场以来，越南榴莲对华出口规模已增长9倍。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="imp">⭐ 重要</span><span class="enp">越南榴莲</span><span>中央广电总台国际在线</span><span>·</span><span>2026-12-20</span><a class="n-link" href="https://news.cri.cn/20261220/b1944e7b-c0f0-4198-bd38-458c93abb0af.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="relations" data-region="国际" data-search="缅甸牛油果输华议定书已签署，技术准入程序已提交中国海关总署，预计2027年获批 12月19日缅华网报道，缅甸与中国已就牛油果出口签署必要议定书，相关技术市场准入（tma）程序也已完成并提交中国海关总署（gacc）；缅甸农业部门表示，待相关程序完成并签署必要文件后，预计缅甸牛油果将于2027年内获得对华出口许可。 缅甸牛油果 缅华网" style="--acc:var(--s8)"><a class="n-title" href="http://www.mhwmm.com/index.php/miandianxinwen/87527.html" target="_blank" rel="noopener noreferrer">缅甸牛油果输华议定书已签署，技术准入程序已提交中国海关总署，预计2027年获批</a><p class="n-sum">12月19日缅华网报道，缅甸与中国已就牛油果出口签署必要议定书，相关技术市场准入（TMA）程序也已完成并提交中国海关总署（GACC）；缅甸农业部门表示，待相关程序完成并签署必要文件后，预计缅甸牛油果将于2027年内获得对华出口许可。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">缅甸牛油果</span><span>缅华网</span><span>·</span><span>2026-12-19</span><a class="n-link" href="http://www.mhwmm.com/index.php/miandianxinwen/87527.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+<section class="seg-section" id="seg-weather" data-title="⛈️ 气象" style="--acc:var(--s9)"><div class="seg-head"><div class="seg-title"><span class="seg-dot" style="background:var(--s9)"></span>⛈️ 气象</div></div><div class="seg-list"><article class="n-card" data-seg="weather" data-region="国内" data-search="冰雪橙园抢收接力：湖北秭归“九月红”脐橙冒雪抢收，8台无人机吊运助力 12月20日央视新闻报道，湖北秭归县正值采摘期的“九月红”脐橙被雨雪冰冻覆盖，两河口镇太坪村5000多亩脐橙分布在方圆13公里的山坳里，村里组织党员突击队和村民分区分片抢收，并出动8台无人机吊运脐橙出山。 秭归脐橙 央视新闻（荆楚网）" style="--acc:var(--s9)"><a class="n-title" href="http://news.cnhubei.com/content/2026-12/20/content_20348174.html" target="_blank" rel="noopener noreferrer">冰雪橙园抢收接力：湖北秭归“九月红”脐橙冒雪抢收，8台无人机吊运助力</a><p class="n-sum">12月20日央视新闻报道，湖北秭归县正值采摘期的“九月红”脐橙被雨雪冰冻覆盖，两河口镇太坪村5000多亩脐橙分布在方圆13公里的山坳里，村里组织党员突击队和村民分区分片抢收，并出动8台无人机吊运脐橙出山。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="imp">⭐ 重要</span><span class="enp">秭归脐橙</span><span>央视新闻（荆楚网）</span><span>·</span><span>2026-12-20</span><a class="n-link" href="http://news.cnhubei.com/content/2026-12/20/content_20348174.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国内" data-search="南宁武鸣区发布霜冻蓝色预警：未来三天局部最低气温将降至4℃以下 12月19日12时10分，广西南宁市武鸣区气象台发布霜冻蓝色预警信号，预计未来三天武鸣区及东盟经开区局部最低气温将下降到4℃以下且可能出现霜冻，将对农业产生影响。 武鸣区气象台 东方天气（武鸣区气象台）" style="--acc:var(--s9)"><a class="n-title" href="https://tianqi.eastday.com/alarmnews/2612191245011041.html" target="_blank" rel="noopener noreferrer">南宁武鸣区发布霜冻蓝色预警：未来三天局部最低气温将降至4℃以下</a><p class="n-sum">12月19日12时10分，广西南宁市武鸣区气象台发布霜冻蓝色预警信号，预计未来三天武鸣区及东盟经开区局部最低气温将下降到4℃以下且可能出现霜冻，将对农业产生影响。</p><div class="n-meta"><span class="tag 国内">国内</span><span class="enp">武鸣区气象台</span><span>东方天气（武鸣区气象台）</span><span>·</span><span>2026-12-19</span><a class="n-link" href="https://tianqi.eastday.com/alarmnews/2612191245011041.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article><article class="n-card" data-seg="weather" data-region="国际" data-search="中央气象台全球天气公报：南美多产区强降雨，澳大利亚大部高温超37℃ 中央气象台12月19日全球天气公报显示，过去24小时巴西中南部、秘鲁西北部、阿根廷北部、巴拉圭等地部分地区出现中到大雨、局地暴雨或大暴雨；未来三天厄瓜多尔、哥伦比亚、秘鲁、巴拉圭、玻利维亚、巴西南部、阿根廷东北部、智利南部等地仍有中到大雨、局地暴雨，澳大利亚大部地区有37℃以上高温、西部局地最高气温可达42℃以上。 南美水果产区/澳大利亚产区 中央气象台（新浪财经）" style="--acc:var(--s9)"><a class="n-title" href="https://finance.sina.cn/2026-12-19/detail-inkeshtn0158666.d.html?vt=4" target="_blank" rel="noopener noreferrer">中央气象台全球天气公报：南美多产区强降雨，澳大利亚大部高温超37℃</a><p class="n-sum">中央气象台12月19日全球天气公报显示，过去24小时巴西中南部、秘鲁西北部、阿根廷北部、巴拉圭等地部分地区出现中到大雨、局地暴雨或大暴雨；未来三天厄瓜多尔、哥伦比亚、秘鲁、巴拉圭、玻利维亚、巴西南部、阿根廷东北部、智利南部等地仍有中到大雨、局地暴雨，澳大利亚大部地区有37℃以上高温、西部局地最高气温可达42℃以上。</p><div class="n-meta"><span class="tag 国际">国际</span><span class="enp">南美水果产区/澳大利亚产区</span><span>中央气象台（新浪财经）</span><span>·</span><span>2026-12-19</span><a class="n-link" href="https://finance.sina.cn/2026-12-19/detail-inkeshtn0158666.d.html?vt=4" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></article></div></section>
+
+<footer>
+  <p>生成时间：2026-12-20 17:49 ｜ 数据来源：公开网络新闻（见各条链接）｜ 新闻按影响力重要性排序（imp 字段）</p>
+  <p>板块色：🏭国内 蓝 / 🌍海外 橙 / 🌱种植 青 / 🧃加工 黄 / 🏪商超 粉 / 🛍️电商 绿 / 🛒鲜果供应链 紫 / 🌐国际关系 红 / ⛈️气象 青绿</p>
+  <p>本日报由 <b>/水果日报</b> 技能自动汇总生成，新闻摘要基于公开报道整理，仅供内部参考。</p>
+</footer>
+</div>
+<script>
+function toggleTheme(){var h=document.documentElement;var c=h.getAttribute("data-theme");
+h.setAttribute("data-theme",c==="dark"?"light":"dark");
+document.getElementById("theme").textContent=h.getAttribute("data-theme")==="dark"?"☀️ 亮色":"🌙 深色";}
+/* 搜索：按板块就地过滤（页面无 Tab、九板块纵向铺开） */
+function applyFilters(){
+var q=(document.getElementById("q").value||"").trim().toLowerCase();
+var hasQ=q!=="";
+document.querySelectorAll(".seg-section").forEach(function(section){
+var cards=Array.prototype.slice.call(section.querySelectorAll(".n-card"));
+if(!hasQ){
+section.style.display="";
+cards.forEach(function(c){c.style.display="";});
+return;
+}
+var hits=cards.filter(function(c){return (c.getAttribute("data-search")||"").indexOf(q)>-1;});
+cards.forEach(function(c){c.style.display="none";});
+hits.forEach(function(c){c.style.display="";});
+section.style.display=hits.length?"":"none";
+});
+}
+document.getElementById("q").addEventListener("input",applyFilters);
+applyFilters();
+
+</script>
+</body>
+</html>
